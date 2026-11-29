@@ -27,6 +27,16 @@ request `main` -> `phosh`. Merge it with a merge commit. Conflicts are
 resolved on a branch from `phosh`. When upstream changed `Cargo.lock`,
 the vendored cargo sources must be regenerated on such a branch as well
 ([Flatpak build and releases](flatpak.md#keeping-the-crates-in-step)).
+GitHub starts no workflows for a pull request opened with the
+workflow's own token, so the sync pull request shows no checks at all.
+Review it by merging `main` into a branch from `phosh`: run
+`build-aux/update-cargo-sources.sh --check`, upstream's rustfmt on the
+fork's code (`cargo +nightly-<RUST_NIGHTLY_VERSION from .gitlab-ci.yml>
+fmt --all -- --check`; upstream reformats its code with new nightlies)
+and check the fork's files (`src/unifiedpush/`, `src/feedback/`) against
+API changes of upstream's crate upgrades. If anything needs a commit,
+that branch becomes the merge pull request and gets the CI runs; the
+sync pull request closes as merged with it.
 The pull request carries the label `no-changelog`: upstream's commits
 have no changelog fragment. After a merge that brought in an upstream
 release, the next fork pull request adds a fragment naming it

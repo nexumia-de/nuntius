@@ -1,5 +1,8 @@
 # Directory Update Log
 
+## 2026-11-29
+* **Fix**: [Fork workflow](fork-workflow.md), [bundled dependencies](dependencies.md): upstream merge of #22 (matrix-sdk 0.20, ruma 0.18 from crates.io, new rustfmt) on a branch: `build-aux/nuntius-cargo-sources.json` regenerated (568 crates, no git sources), `src/unifiedpush/pusher.rs` takes the `reqwest::Client` through `HttpClient::raw()` (matrix-sdk 0.20 wraps it), fork comments rewrapped for upstream's rustfmt; the sync pull request gets no CI runs, so the fork workflow describes how to review it.
+
 ## 2026-11-22
 * **Fix**: [Flatpak build and releases](flatpak.md): `build-aux/nuntius-cargo-sources.json` regenerated; the upstream merge #13 changed `Cargo.lock` (e.g. `mime` 0.3.18) without it, so the offline Flatpak build failed.
 * **Creation**: [Report a problem](feedback.md): **Report a Problem…** in the main menu (`src/feedback/`, along phosh-toolkit's feedback guideline), the About dialog's issue link opens the filled-in bug form, issue forms `bug.yml` and `feature.yml`; [fork workflow](fork-workflow.md) lists the touched upstream files.

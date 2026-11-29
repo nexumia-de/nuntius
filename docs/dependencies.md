@@ -52,8 +52,9 @@ The versions are the ones upstream's development manifest
 
 # Rust crates
 
-`build-aux/nuntius-cargo-sources.json` (from `Cargo.lock`, 565 crates
-from crates.io and two git repositories, matrix-rust-sdk and ruma) and
+`build-aux/nuntius-cargo-sources.json` (from `Cargo.lock`, 568 crates
+from crates.io; since upstream's 2026-11-26 upgrade matrix-rust-sdk and
+ruma come from crates.io too, no git repositories) and
 `build-aux/grass-cargo-sources.json` (grass' `Cargo.lock`) vendor the
 crates, so the build needs no network. Upstream allows only these crate
 licences (`deny.toml`, checked by its CI with cargo-deny)[^deny]:

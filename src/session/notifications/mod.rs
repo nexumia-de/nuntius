@@ -162,8 +162,8 @@ impl Notifications {
     ) {
         let settings = self.settings();
 
-        // The account setting is only loaded after the first sync, but this can be
-        // called during the first sync, so wait for it.
+        // The account setting is only loaded after the first sync, but this can
+        // be called during the first sync, so wait for it.
         if settings.session_enabled() && !settings.is_loaded() {
             let notifier = OneshotNotifier::<()>::new("Notifications::show_push");
             let receiver = notifier.listen();

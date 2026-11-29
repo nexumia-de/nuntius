@@ -407,13 +407,14 @@ mod imp {
                     .await;
             });
 
-            // A restored session resumes from its sync token, so the first sync only
-            // contains new events, like the one that woke us up through UnifiedPush.
-            // Listen to notifications before it starts, or they would be missed.
+            // A restored session resumes from its sync token, so the first sync
+            // only contains new events, like the one that woke us up through
+            // UnifiedPush. Listen to notifications before it starts, or they
+            // would be missed.
             //
-            // Without a sync token, the first sync is a full initial sync with the
-            // recent history of every room, which should not trigger notifications,
-            // so we wait for it to finish.
+            // Without a sync token, the first sync is a full initial sync with
+            // the recent history of every room, which should not trigger
+            // notifications, so we wait for it to finish.
             if self.has_sync_token().await {
                 self.init_notifications().await;
             }
