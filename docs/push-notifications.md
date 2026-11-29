@@ -67,10 +67,11 @@ closed most of the time, so messages arrive unnoticed.
 
 ## matrix-rust-sdk's notification client
 
-Fractal pins `matrix-sdk` and `matrix-sdk-ui` 0.19.1 at git commit
-`2d6248ed` (`Cargo.lock`). Read in the crates.io release 0.19.1 of
-`matrix-sdk-ui` (`src/notification_client.rs`); the pinned commit may
-differ in details.
+Fractal uses `matrix-sdk` and `matrix-sdk-ui` 0.20.0 from crates.io
+(`Cargo.lock`, since the upstream merge of 2026-11-29; before, 0.19.1
+at a git commit). Read in the release 0.19.1 of `matrix-sdk-ui`
+(`src/notification_client.rs`); checked again in 0.20.0: the process
+setups and `ClientBuilder::cross_process_store_config` are unchanged.
 
 - `NotificationClient::new(client, setup)` with
   `NotificationProcessSetup::MultipleProcesses` (own process, as iOS'

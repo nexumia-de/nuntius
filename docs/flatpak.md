@@ -55,7 +55,7 @@ is out of date.
 
 Upstream merges: the daily pull request `main` -> `phosh` cannot carry
 the regenerated files (its head is the mirror). When upstream changed
-`Cargo.lock`, *Cargo sources* and the builds fail on it; then merge
+`Cargo.lock` (no checks run on it to show this, see the fork workflow), merge
 `main` into a branch from `phosh`, run the script, commit, and open
 that branch as the merge pull request instead
 ([fork workflow](fork-workflow.md)).

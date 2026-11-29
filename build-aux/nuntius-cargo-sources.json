@@ -1,17 +1,5 @@
 [
     {
-        "type": "git",
-        "url": "https://github.com/matrix-org/matrix-rust-sdk",
-        "commit": "2d6248ed00e5ddbac3d016200021ec9c733412e1",
-        "dest": "flatpak-cargo/git/matrix-rust-sdk-2d6248e"
-    },
-    {
-        "type": "git",
-        "url": "https://github.com/ruma/ruma",
-        "commit": "f99fc5c53a7ee3057a9203f76a0ad12839d67be6",
-        "dest": "flatpak-cargo/git/ruma-f99fc5c"
-    },
-    {
         "type": "archive",
         "archive-type": "tar-gzip",
         "url": "https://static.crates.io/crates/accessory/accessory-2.1.1.crate",
@@ -79,14 +67,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/allocator-api2/allocator-api2-0.2.21.crate",
-        "sha256": "683d7910e743518b0e34f1186f92494becacb047c7b6bf616c96772180fef923",
-        "dest": "cargo/vendor/allocator-api2-0.2.21"
+        "url": "https://static.crates.io/crates/allocator-api2/allocator-api2-0.2.22.crate",
+        "sha256": "57b212daf2e827b1ccdd778b7eb48ba433e58cb0e4f27b43cd6b7a608425a014",
+        "dest": "cargo/vendor/allocator-api2-0.2.22"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"683d7910e743518b0e34f1186f92494becacb047c7b6bf616c96772180fef923\", \"files\": {}}",
-        "dest": "cargo/vendor/allocator-api2-0.2.21",
+        "contents": "{\"package\": \"57b212daf2e827b1ccdd778b7eb48ba433e58cb0e4f27b43cd6b7a608425a014\", \"files\": {}}",
+        "dest": "cargo/vendor/allocator-api2-0.2.22",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -105,14 +93,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/anyhow/anyhow-1.0.104.crate",
-        "sha256": "330a5ed07fa54e4702c9d6c4174f74427fc0ef6e214bbd677ae50a5099946470",
-        "dest": "cargo/vendor/anyhow-1.0.104"
+        "url": "https://static.crates.io/crates/anyhow/anyhow-1.0.105.crate",
+        "sha256": "2cb931c189b85683d69a5cfad41d4d418671e1ac413dd209f3f2fc31e3cfd902",
+        "dest": "cargo/vendor/anyhow-1.0.105"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"330a5ed07fa54e4702c9d6c4174f74427fc0ef6e214bbd677ae50a5099946470\", \"files\": {}}",
-        "dest": "cargo/vendor/anyhow-1.0.104",
+        "contents": "{\"package\": \"2cb931c189b85683d69a5cfad41d4d418671e1ac413dd209f3f2fc31e3cfd902\", \"files\": {}}",
+        "dest": "cargo/vendor/anyhow-1.0.105",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -183,14 +171,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/ashpd/ashpd-0.14.0.crate",
-        "sha256": "8ba377f1fb1e3972907220f1f8e7c0a45164580905c981d872c1fb90d921cbcc",
-        "dest": "cargo/vendor/ashpd-0.14.0"
+        "url": "https://static.crates.io/crates/ashpd/ashpd-0.14.3.crate",
+        "sha256": "b60a01f4fbcba6a522ec4d285893bd0ce36f5987a8b3bf636e6aeb2d2acdf8ac",
+        "dest": "cargo/vendor/ashpd-0.14.3"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"8ba377f1fb1e3972907220f1f8e7c0a45164580905c981d872c1fb90d921cbcc\", \"files\": {}}",
-        "dest": "cargo/vendor/ashpd-0.14.0",
+        "contents": "{\"package\": \"b60a01f4fbcba6a522ec4d285893bd0ce36f5987a8b3bf636e6aeb2d2acdf8ac\", \"files\": {}}",
+        "dest": "cargo/vendor/ashpd-0.14.3",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -209,14 +197,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/async-compression/async-compression-0.4.52.crate",
-        "sha256": "6ad47a740fb906fffdd891e8b6d5fde2511600f7bfaebd68939fa08a14999459",
-        "dest": "cargo/vendor/async-compression-0.4.52"
+        "url": "https://static.crates.io/crates/async-compression/async-compression-0.4.54.crate",
+        "sha256": "0c31224bd2c09447484a1143f2fc1d871eb405789859c8e5470a3e7f95f40a18",
+        "dest": "cargo/vendor/async-compression-0.4.54"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"6ad47a740fb906fffdd891e8b6d5fde2511600f7bfaebd68939fa08a14999459\", \"files\": {}}",
-        "dest": "cargo/vendor/async-compression-0.4.52",
+        "contents": "{\"package\": \"0c31224bd2c09447484a1143f2fc1d871eb405789859c8e5470a3e7f95f40a18\", \"files\": {}}",
+        "dest": "cargo/vendor/async-compression-0.4.54",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -547,14 +535,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/bumpalo/bumpalo-3.20.3.crate",
-        "sha256": "72f5acc6cb2ba439de613abc23857ec3d78374d8ed5ac84e9d11336e87da8649",
-        "dest": "cargo/vendor/bumpalo-3.20.3"
+        "url": "https://static.crates.io/crates/bumpalo/bumpalo-3.20.4.crate",
+        "sha256": "87a0cf66fd1eb2fb7b822cb78370d82303750809bc6ba855f3f58e517d3238db",
+        "dest": "cargo/vendor/bumpalo-3.20.4"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"72f5acc6cb2ba439de613abc23857ec3d78374d8ed5ac84e9d11336e87da8649\", \"files\": {}}",
-        "dest": "cargo/vendor/bumpalo-3.20.3",
+        "contents": "{\"package\": \"87a0cf66fd1eb2fb7b822cb78370d82303750809bc6ba855f3f58e517d3238db\", \"files\": {}}",
+        "dest": "cargo/vendor/bumpalo-3.20.4",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -586,14 +574,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/bytes/bytes-1.12.1.crate",
-        "sha256": "fc652a48c352aef3ea3aed32080501cf3ef6ed5da78602a020c991775b0aff04",
-        "dest": "cargo/vendor/bytes-1.12.1"
+        "url": "https://static.crates.io/crates/bytes/bytes-1.12.2.crate",
+        "sha256": "776dfebd015e2d8732c684a2c71003674ccb49457b539b9e82151ba38e96dd7c",
+        "dest": "cargo/vendor/bytes-1.12.2"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"fc652a48c352aef3ea3aed32080501cf3ef6ed5da78602a020c991775b0aff04\", \"files\": {}}",
-        "dest": "cargo/vendor/bytes-1.12.1",
+        "contents": "{\"package\": \"776dfebd015e2d8732c684a2c71003674ccb49457b539b9e82151ba38e96dd7c\", \"files\": {}}",
+        "dest": "cargo/vendor/bytes-1.12.2",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -612,14 +600,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/cairo-rs/cairo-rs-0.22.9.crate",
-        "sha256": "df683f1d30b457964673a5541a4603208ef95ab6873d2a55871895cf310f3b56",
-        "dest": "cargo/vendor/cairo-rs-0.22.9"
+        "url": "https://static.crates.io/crates/cairo-rs/cairo-rs-0.22.11.crate",
+        "sha256": "62bf7f026ae17fe688938438ec1da2b69f69832f1428a17258f6ee9a7f6e1815",
+        "dest": "cargo/vendor/cairo-rs-0.22.11"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"df683f1d30b457964673a5541a4603208ef95ab6873d2a55871895cf310f3b56\", \"files\": {}}",
-        "dest": "cargo/vendor/cairo-rs-0.22.9",
+        "contents": "{\"package\": \"62bf7f026ae17fe688938438ec1da2b69f69832f1428a17258f6ee9a7f6e1815\", \"files\": {}}",
+        "dest": "cargo/vendor/cairo-rs-0.22.11",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -651,27 +639,27 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/cc/cc-1.11.1.crate",
-        "sha256": "4ff2a8126fff0f8c839080d619675a585e61720bb12d2baceae45769fd66f155",
-        "dest": "cargo/vendor/cc-1.11.1"
+        "url": "https://static.crates.io/crates/cc/cc-1.11.3.crate",
+        "sha256": "02f0e023adb368345ce0ca6cdfc0f24a06554468d0e8503e14a0841de79bfa69",
+        "dest": "cargo/vendor/cc-1.11.3"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"4ff2a8126fff0f8c839080d619675a585e61720bb12d2baceae45769fd66f155\", \"files\": {}}",
-        "dest": "cargo/vendor/cc-1.11.1",
+        "contents": "{\"package\": \"02f0e023adb368345ce0ca6cdfc0f24a06554468d0e8503e14a0841de79bfa69\", \"files\": {}}",
+        "dest": "cargo/vendor/cc-1.11.3",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/cfg-expr/cfg-expr-0.20.10.crate",
-        "sha256": "9ba9e9ec16c447027685b1f897b720e18e9a8afd00bd7332c483537e38086c9f",
-        "dest": "cargo/vendor/cfg-expr-0.20.10"
+        "url": "https://static.crates.io/crates/cfg-expr/cfg-expr-0.20.11.crate",
+        "sha256": "edd44d82755fb9210fb10d9daf8dd7e522da0efe1d5f263cffc5db07725663ff",
+        "dest": "cargo/vendor/cfg-expr-0.20.11"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"9ba9e9ec16c447027685b1f897b720e18e9a8afd00bd7332c483537e38086c9f\", \"files\": {}}",
-        "dest": "cargo/vendor/cfg-expr-0.20.10",
+        "contents": "{\"package\": \"edd44d82755fb9210fb10d9daf8dd7e522da0efe1d5f263cffc5db07725663ff\", \"files\": {}}",
+        "dest": "cargo/vendor/cfg-expr-0.20.11",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -794,14 +782,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/compression-codecs/compression-codecs-0.4.47.crate",
-        "sha256": "84f840cff84d10085260e460023934d0af699e71212b09b2a41452e8bd9cda43",
-        "dest": "cargo/vendor/compression-codecs-0.4.47"
+        "url": "https://static.crates.io/crates/compression-codecs/compression-codecs-0.4.49.crate",
+        "sha256": "f938fc0d88fbe2c8d6f0e1ba96ba1165d89ff698e98468cd019d92cff2ecd367",
+        "dest": "cargo/vendor/compression-codecs-0.4.49"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"84f840cff84d10085260e460023934d0af699e71212b09b2a41452e8bd9cda43\", \"files\": {}}",
-        "dest": "cargo/vendor/compression-codecs-0.4.47",
+        "contents": "{\"package\": \"f938fc0d88fbe2c8d6f0e1ba96ba1165d89ff698e98468cd019d92cff2ecd367\", \"files\": {}}",
+        "dest": "cargo/vendor/compression-codecs-0.4.49",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -820,14 +808,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/const-oid/const-oid-0.10.2.crate",
-        "sha256": "a6ef517f0926dd24a1582492c791b6a4818a4d94e789a334894aa15b0d12f55c",
-        "dest": "cargo/vendor/const-oid-0.10.2"
+        "url": "https://static.crates.io/crates/const-oid/const-oid-0.10.3.crate",
+        "sha256": "be95d4a884358a21a199689323c29e9256b4a1b315e22f183d155422041d3a9a",
+        "dest": "cargo/vendor/const-oid-0.10.3"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"a6ef517f0926dd24a1582492c791b6a4818a4d94e789a334894aa15b0d12f55c\", \"files\": {}}",
-        "dest": "cargo/vendor/const-oid-0.10.2",
+        "contents": "{\"package\": \"be95d4a884358a21a199689323c29e9256b4a1b315e22f183d155422041d3a9a\", \"files\": {}}",
+        "dest": "cargo/vendor/const-oid-0.10.3",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -924,14 +912,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/crc32fast/crc32fast-1.5.4.crate",
-        "sha256": "5f97d3416d5337d15c4b0d78c8c91df922ca143f57ec20e2d1c188333047ef04",
-        "dest": "cargo/vendor/crc32fast-1.5.4"
+        "url": "https://static.crates.io/crates/crc32fast/crc32fast-1.5.6.crate",
+        "sha256": "fd9ae8fcb3ea71b0b26338b4ffb13006bb175de8fd07921089a906ce7e5e6945",
+        "dest": "cargo/vendor/crc32fast-1.5.6"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"5f97d3416d5337d15c4b0d78c8c91df922ca143f57ec20e2d1c188333047ef04\", \"files\": {}}",
-        "dest": "cargo/vendor/crc32fast-1.5.4",
+        "contents": "{\"package\": \"fd9ae8fcb3ea71b0b26338b4ffb13006bb175de8fd07921089a906ce7e5e6945\", \"files\": {}}",
+        "dest": "cargo/vendor/crc32fast-1.5.6",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -1067,14 +1055,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/decancer/decancer-3.3.3.crate",
-        "sha256": "a9244323129647178bf41ac861a2cdb9d9c81b9b09d3d0d1de9cd302b33b8a1d",
-        "dest": "cargo/vendor/decancer-3.3.3"
+        "url": "https://static.crates.io/crates/decancer/decancer-4.0.0.crate",
+        "sha256": "453589e364ce786381e7bcbf0d659088ff7e4d3e77f948dd1cf861344acf7a86",
+        "dest": "cargo/vendor/decancer-4.0.0"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"a9244323129647178bf41ac861a2cdb9d9c81b9b09d3d0d1de9cd302b33b8a1d\", \"files\": {}}",
-        "dest": "cargo/vendor/decancer-3.3.3",
+        "contents": "{\"package\": \"453589e364ce786381e7bcbf0d659088ff7e4d3e77f948dd1cf861344acf7a86\", \"files\": {}}",
+        "dest": "cargo/vendor/decancer-4.0.0",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -1314,14 +1302,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/errno/errno-0.3.14.crate",
-        "sha256": "39cab71617ae0d63f51a36d69f866391735b51691dbda63cf6f96d042b63efeb",
-        "dest": "cargo/vendor/errno-0.3.14"
+        "url": "https://static.crates.io/crates/errno/errno-0.3.15.crate",
+        "sha256": "e35d6e78f4cebb90e51d543db8fe41528851d6deeef6ef21ebd4bfdc1e784776",
+        "dest": "cargo/vendor/errno-0.3.15"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"39cab71617ae0d63f51a36d69f866391735b51691dbda63cf6f96d042b63efeb\", \"files\": {}}",
-        "dest": "cargo/vendor/errno-0.3.14",
+        "contents": "{\"package\": \"e35d6e78f4cebb90e51d543db8fe41528851d6deeef6ef21ebd4bfdc1e784776\", \"files\": {}}",
+        "dest": "cargo/vendor/errno-0.3.15",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -1509,14 +1497,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/form_urlencoded/form_urlencoded-1.2.2.crate",
-        "sha256": "cb4cb245038516f5f85277875cdaa4f7d2c9a0fa0468de06ed190163b1581fcf",
-        "dest": "cargo/vendor/form_urlencoded-1.2.2"
+        "url": "https://static.crates.io/crates/form_urlencoded/form_urlencoded-1.2.3.crate",
+        "sha256": "afa489199eaffb1211795df1c6236ce1ad0d41a6fa45250add73e3b02420f06e",
+        "dest": "cargo/vendor/form_urlencoded-1.2.3"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"cb4cb245038516f5f85277875cdaa4f7d2c9a0fa0468de06ed190163b1581fcf\", \"files\": {}}",
-        "dest": "cargo/vendor/form_urlencoded-1.2.2",
+        "contents": "{\"package\": \"afa489199eaffb1211795df1c6236ce1ad0d41a6fa45250add73e3b02420f06e\", \"files\": {}}",
+        "dest": "cargo/vendor/form_urlencoded-1.2.3",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -1691,14 +1679,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/gdk-pixbuf/gdk-pixbuf-0.22.0.crate",
-        "sha256": "25f420376dbee041b2db374ce4573892a36222bb3f6c0c43e24f0d67eae9b646",
-        "dest": "cargo/vendor/gdk-pixbuf-0.22.0"
+        "url": "https://static.crates.io/crates/gdk-pixbuf/gdk-pixbuf-0.22.11.crate",
+        "sha256": "aabb44971913eb9f7bf6747f6e88889386007d8ce8cfd1ca2735751b664e7079",
+        "dest": "cargo/vendor/gdk-pixbuf-0.22.11"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"25f420376dbee041b2db374ce4573892a36222bb3f6c0c43e24f0d67eae9b646\", \"files\": {}}",
-        "dest": "cargo/vendor/gdk-pixbuf-0.22.0",
+        "contents": "{\"package\": \"aabb44971913eb9f7bf6747f6e88889386007d8ce8cfd1ca2735751b664e7079\", \"files\": {}}",
+        "dest": "cargo/vendor/gdk-pixbuf-0.22.11",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -1860,66 +1848,66 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/gio/gio-0.22.10.crate",
-        "sha256": "4620fbafdf19dba814473e19f18e75290cb3338662f6ae35f0402affd3b2b699",
-        "dest": "cargo/vendor/gio-0.22.10"
+        "url": "https://static.crates.io/crates/gio/gio-0.22.11.crate",
+        "sha256": "536990682bab3b8bf68a78d298ccae69702a114290b096edf2bec6eb2e4013b3",
+        "dest": "cargo/vendor/gio-0.22.11"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"4620fbafdf19dba814473e19f18e75290cb3338662f6ae35f0402affd3b2b699\", \"files\": {}}",
-        "dest": "cargo/vendor/gio-0.22.10",
+        "contents": "{\"package\": \"536990682bab3b8bf68a78d298ccae69702a114290b096edf2bec6eb2e4013b3\", \"files\": {}}",
+        "dest": "cargo/vendor/gio-0.22.11",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/gio-sys/gio-sys-0.22.9.crate",
-        "sha256": "6c28739f914c15b87a9856000bed9cbd5b3a8afbca5e982d9a299e1601422cb5",
-        "dest": "cargo/vendor/gio-sys-0.22.9"
+        "url": "https://static.crates.io/crates/gio-sys/gio-sys-0.22.11.crate",
+        "sha256": "b9c253490f9a475047f109bf6ccb68c407e9d186b7bfab01849188f4e669e669",
+        "dest": "cargo/vendor/gio-sys-0.22.11"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"6c28739f914c15b87a9856000bed9cbd5b3a8afbca5e982d9a299e1601422cb5\", \"files\": {}}",
-        "dest": "cargo/vendor/gio-sys-0.22.9",
+        "contents": "{\"package\": \"b9c253490f9a475047f109bf6ccb68c407e9d186b7bfab01849188f4e669e669\", \"files\": {}}",
+        "dest": "cargo/vendor/gio-sys-0.22.11",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/glib/glib-0.22.10.crate",
-        "sha256": "e4cf9e5bd8713f1990a92c422998826e0fb34824277b46bc59757373483c6694",
-        "dest": "cargo/vendor/glib-0.22.10"
+        "url": "https://static.crates.io/crates/glib/glib-0.22.11.crate",
+        "sha256": "c9c4cbf1972a07741ae5ce9b23a582a90efc69745fc713f8b037b8d962f604da",
+        "dest": "cargo/vendor/glib-0.22.11"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"e4cf9e5bd8713f1990a92c422998826e0fb34824277b46bc59757373483c6694\", \"files\": {}}",
-        "dest": "cargo/vendor/glib-0.22.10",
+        "contents": "{\"package\": \"c9c4cbf1972a07741ae5ce9b23a582a90efc69745fc713f8b037b8d962f604da\", \"files\": {}}",
+        "dest": "cargo/vendor/glib-0.22.11",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/glib-macros/glib-macros-0.22.9.crate",
-        "sha256": "c9597c68fa7bdf4154a3079642cd21c4dccac0b0bdd2897d82861523bf91e7b9",
-        "dest": "cargo/vendor/glib-macros-0.22.9"
+        "url": "https://static.crates.io/crates/glib-macros/glib-macros-0.22.11.crate",
+        "sha256": "d4014e54e2049108c93cf278b64e89f490849402e09b455a25dfa2098cc35093",
+        "dest": "cargo/vendor/glib-macros-0.22.11"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"c9597c68fa7bdf4154a3079642cd21c4dccac0b0bdd2897d82861523bf91e7b9\", \"files\": {}}",
-        "dest": "cargo/vendor/glib-macros-0.22.9",
+        "contents": "{\"package\": \"d4014e54e2049108c93cf278b64e89f490849402e09b455a25dfa2098cc35093\", \"files\": {}}",
+        "dest": "cargo/vendor/glib-macros-0.22.11",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/glib-sys/glib-sys-0.22.9.crate",
-        "sha256": "99b38907e67e40dec9b60f858bcada952598719cb512a13eb13d6cdcd16f8295",
-        "dest": "cargo/vendor/glib-sys-0.22.9"
+        "url": "https://static.crates.io/crates/glib-sys/glib-sys-0.22.11.crate",
+        "sha256": "8b01e8b94529c2698b98f765b887f1e001b76195c1e25d1139aa9336019e745d",
+        "dest": "cargo/vendor/glib-sys-0.22.11"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"99b38907e67e40dec9b60f858bcada952598719cb512a13eb13d6cdcd16f8295\", \"files\": {}}",
-        "dest": "cargo/vendor/glib-sys-0.22.9",
+        "contents": "{\"package\": \"8b01e8b94529c2698b98f765b887f1e001b76195c1e25d1139aa9336019e745d\", \"files\": {}}",
+        "dest": "cargo/vendor/glib-sys-0.22.11",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -1951,27 +1939,27 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/gloo-timers/gloo-timers-0.4.0.crate",
-        "sha256": "482ce8a491a501da4cd806bd190275363d674f2845005c6ddbd5d3e1dd54495d",
-        "dest": "cargo/vendor/gloo-timers-0.4.0"
+        "url": "https://static.crates.io/crates/gloo-timers/gloo-timers-0.4.1.crate",
+        "sha256": "a4460540da666acdb5722b2a62ac47d18f627fcfc0c728d04dc7226b3f6d40a7",
+        "dest": "cargo/vendor/gloo-timers-0.4.1"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"482ce8a491a501da4cd806bd190275363d674f2845005c6ddbd5d3e1dd54495d\", \"files\": {}}",
-        "dest": "cargo/vendor/gloo-timers-0.4.0",
+        "contents": "{\"package\": \"a4460540da666acdb5722b2a62ac47d18f627fcfc0c728d04dc7226b3f6d40a7\", \"files\": {}}",
+        "dest": "cargo/vendor/gloo-timers-0.4.1",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/gloo-utils/gloo-utils-0.3.0.crate",
-        "sha256": "4202275d95a142fa209a1e35e91c250a710c5600731372cd3464a39ed01573d6",
-        "dest": "cargo/vendor/gloo-utils-0.3.0"
+        "url": "https://static.crates.io/crates/gloo-utils/gloo-utils-0.3.1.crate",
+        "sha256": "b49e445aecd7ad851e4a3704f370f53ae7b267ace62d17be3ec4fac5024eec0e",
+        "dest": "cargo/vendor/gloo-utils-0.3.1"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"4202275d95a142fa209a1e35e91c250a710c5600731372cd3464a39ed01573d6\", \"files\": {}}",
-        "dest": "cargo/vendor/gloo-utils-0.3.0",
+        "contents": "{\"package\": \"b49e445aecd7ad851e4a3704f370f53ae7b267ace62d17be3ec4fac5024eec0e\", \"files\": {}}",
+        "dest": "cargo/vendor/gloo-utils-0.3.1",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -2276,14 +2264,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/h2/h2-0.4.20.crate",
-        "sha256": "7d29020232d6aa3fb1daca64c1127cf662cf97f254ae16c18c05b8ab635fc118",
-        "dest": "cargo/vendor/h2-0.4.20"
+        "url": "https://static.crates.io/crates/h2/h2-0.4.21.crate",
+        "sha256": "b634322c4924093fe6a6e05ecbe5717cd3c6014934455f4ae8e5cf14ba3264a8",
+        "dest": "cargo/vendor/h2-0.4.21"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"7d29020232d6aa3fb1daca64c1127cf662cf97f254ae16c18c05b8ab635fc118\", \"files\": {}}",
-        "dest": "cargo/vendor/h2-0.4.20",
+        "contents": "{\"package\": \"b634322c4924093fe6a6e05ecbe5717cd3c6014934455f4ae8e5cf14ba3264a8\", \"files\": {}}",
+        "dest": "cargo/vendor/h2-0.4.21",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -2302,14 +2290,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/hashbrown/hashbrown-0.17.1.crate",
-        "sha256": "ed5909b6e89a2db4456e54cd5f673791d7eca6732202bbf2a9cc504fe2f9b84a",
-        "dest": "cargo/vendor/hashbrown-0.17.1"
+        "url": "https://static.crates.io/crates/hashbrown/hashbrown-0.17.2.crate",
+        "sha256": "735eaa21a6a5ffb2e84362faaeb90c05ba8e19797ca30428478cb6ea3a4921bc",
+        "dest": "cargo/vendor/hashbrown-0.17.2"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"ed5909b6e89a2db4456e54cd5f673791d7eca6732202bbf2a9cc504fe2f9b84a\", \"files\": {}}",
-        "dest": "cargo/vendor/hashbrown-0.17.1",
+        "contents": "{\"package\": \"735eaa21a6a5ffb2e84362faaeb90c05ba8e19797ca30428478cb6ea3a4921bc\", \"files\": {}}",
+        "dest": "cargo/vendor/hashbrown-0.17.2",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -2510,14 +2498,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/hyper/hyper-1.12.0.crate",
-        "sha256": "2c3e324da4c95177d6291d4c8730197c0d1822f8a9766814a4a44fa5ab797c9c",
-        "dest": "cargo/vendor/hyper-1.12.0"
+        "url": "https://static.crates.io/crates/hyper/hyper-1.13.0.crate",
+        "sha256": "229c6ff5584df4c6becbfe00567128bac768c8cd32ebc8a8366bd81ed072e8f3",
+        "dest": "cargo/vendor/hyper-1.13.0"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"2c3e324da4c95177d6291d4c8730197c0d1822f8a9766814a4a44fa5ab797c9c\", \"files\": {}}",
-        "dest": "cargo/vendor/hyper-1.12.0",
+        "contents": "{\"package\": \"229c6ff5584df4c6becbfe00567128bac768c8cd32ebc8a8366bd81ed072e8f3\", \"files\": {}}",
+        "dest": "cargo/vendor/hyper-1.13.0",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -2770,19 +2758,6 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/itertools/itertools-0.14.0.crate",
-        "sha256": "2b192c782037fadd9cfa75548310488aabdbf3d2da73885b31bd0abd03351285",
-        "dest": "cargo/vendor/itertools-0.14.0"
-    },
-    {
-        "type": "inline",
-        "contents": "{\"package\": \"2b192c782037fadd9cfa75548310488aabdbf3d2da73885b31bd0abd03351285\", \"files\": {}}",
-        "dest": "cargo/vendor/itertools-0.14.0",
-        "dest-filename": ".cargo-checksum.json"
-    },
-    {
-        "type": "archive",
-        "archive-type": "tar-gzip",
         "url": "https://static.crates.io/crates/itertools/itertools-0.15.0.crate",
         "sha256": "8b4baf93f58d4425749ca49a51c50ebab072c5df6994d08fed93541c331481dc",
         "dest": "cargo/vendor/itertools-0.15.0"
@@ -2796,14 +2771,53 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/itoa/itoa-1.0.18.crate",
-        "sha256": "8f42a60cbdf9a97f5d2305f08a87dc4e09308d1276d28c869c684d7777685682",
-        "dest": "cargo/vendor/itoa-1.0.18"
+        "url": "https://static.crates.io/crates/itoa/itoa-1.0.19.crate",
+        "sha256": "3bd1574e617a9a6c1f8f8181bd7e841e1f20e4277607ef28945765188d6284d4",
+        "dest": "cargo/vendor/itoa-1.0.19"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"8f42a60cbdf9a97f5d2305f08a87dc4e09308d1276d28c869c684d7777685682\", \"files\": {}}",
-        "dest": "cargo/vendor/itoa-1.0.18",
+        "contents": "{\"package\": \"3bd1574e617a9a6c1f8f8181bd7e841e1f20e4277607ef28945765188d6284d4\", \"files\": {}}",
+        "dest": "cargo/vendor/itoa-1.0.19",
+        "dest-filename": ".cargo-checksum.json"
+    },
+    {
+        "type": "archive",
+        "archive-type": "tar-gzip",
+        "url": "https://static.crates.io/crates/jiff/jiff-1.0.3.crate",
+        "sha256": "107f2e89536b6818514025f6787b0d94d819e54fe3b40365275fc753de485b3f",
+        "dest": "cargo/vendor/jiff-1.0.3"
+    },
+    {
+        "type": "inline",
+        "contents": "{\"package\": \"107f2e89536b6818514025f6787b0d94d819e54fe3b40365275fc753de485b3f\", \"files\": {}}",
+        "dest": "cargo/vendor/jiff-1.0.3",
+        "dest-filename": ".cargo-checksum.json"
+    },
+    {
+        "type": "archive",
+        "archive-type": "tar-gzip",
+        "url": "https://static.crates.io/crates/jiff-core/jiff-core-1.0.2.crate",
+        "sha256": "d44c923edf2bf456a982253f1a9ee1f6e89e421dffd0065d9b9a581da0def58f",
+        "dest": "cargo/vendor/jiff-core-1.0.2"
+    },
+    {
+        "type": "inline",
+        "contents": "{\"package\": \"d44c923edf2bf456a982253f1a9ee1f6e89e421dffd0065d9b9a581da0def58f\", \"files\": {}}",
+        "dest": "cargo/vendor/jiff-core-1.0.2",
+        "dest-filename": ".cargo-checksum.json"
+    },
+    {
+        "type": "archive",
+        "archive-type": "tar-gzip",
+        "url": "https://static.crates.io/crates/jiff-static/jiff-static-1.0.3.crate",
+        "sha256": "4996f71e569e3a3e32b925c28ef8f0027dc30bb1d594b33eeda409eea185f5c8",
+        "dest": "cargo/vendor/jiff-static-1.0.3"
+    },
+    {
+        "type": "inline",
+        "contents": "{\"package\": \"4996f71e569e3a3e32b925c28ef8f0027dc30bb1d594b33eeda409eea185f5c8\", \"files\": {}}",
+        "dest": "cargo/vendor/jiff-static-1.0.3",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -3095,14 +3109,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/libsqlite3-sys/libsqlite3-sys-0.38.2.crate",
-        "sha256": "f1d20bef17f513b9b3004532233187769cd072d790971f4e4da0e346eb6401e8",
-        "dest": "cargo/vendor/libsqlite3-sys-0.38.2"
+        "url": "https://static.crates.io/crates/libsqlite3-sys/libsqlite3-sys-0.39.1.crate",
+        "sha256": "14a5f01b87b92705d07b433c06f96cbc764637d81a0bffb5734ce17cf0f9a2b3",
+        "dest": "cargo/vendor/libsqlite3-sys-0.39.1"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"f1d20bef17f513b9b3004532233187769cd072d790971f4e4da0e346eb6401e8\", \"files\": {}}",
-        "dest": "cargo/vendor/libsqlite3-sys-0.38.2",
+        "contents": "{\"package\": \"14a5f01b87b92705d07b433c06f96cbc764637d81a0bffb5734ce17cf0f9a2b3\", \"files\": {}}",
+        "dest": "cargo/vendor/libsqlite3-sys-0.39.1",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -3121,14 +3135,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/linkify/linkify-0.11.0.crate",
-        "sha256": "92f9ae2f3d31697697311f016320fe984127e636b45cf5eb5c175b7eb103dadb",
-        "dest": "cargo/vendor/linkify-0.11.0"
+        "url": "https://static.crates.io/crates/linkify/linkify-0.12.0.crate",
+        "sha256": "19ddb16a872aaef460efdefe77da5f20e12226d220580952710c4a9d60e1aa7c",
+        "dest": "cargo/vendor/linkify-0.12.0"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"92f9ae2f3d31697697311f016320fe984127e636b45cf5eb5c175b7eb103dadb\", \"files\": {}}",
-        "dest": "cargo/vendor/linkify-0.11.0",
+        "contents": "{\"package\": \"19ddb16a872aaef460efdefe77da5f20e12226d220580952710c4a9d60e1aa7c\", \"files\": {}}",
+        "dest": "cargo/vendor/linkify-0.12.0",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -3199,14 +3213,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/loom/loom-0.7.2.crate",
-        "sha256": "419e0dc8046cb947daa77eb95ae174acfbddb7673b4151f56d1eed8e93fbfaca",
-        "dest": "cargo/vendor/loom-0.7.2"
+        "url": "https://static.crates.io/crates/loom/loom-0.7.3.crate",
+        "sha256": "f1611ddbf89dc6ae42cfbd51fc207836140130257646eab8d6d2fb16577db2d2",
+        "dest": "cargo/vendor/loom-0.7.3"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"419e0dc8046cb947daa77eb95ae174acfbddb7673b4151f56d1eed8e93fbfaca\", \"files\": {}}",
-        "dest": "cargo/vendor/loom-0.7.2",
+        "contents": "{\"package\": \"f1611ddbf89dc6ae42cfbd51fc207836140130257646eab8d6d2fb16577db2d2\", \"files\": {}}",
+        "dest": "cargo/vendor/loom-0.7.3",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -3431,165 +3445,120 @@
         "dest-filename": ".cargo-checksum.json"
     },
     {
-        "type": "shell",
-        "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/matrix-rust-sdk-2d6248e/crates/matrix-sdk\" \"cargo/vendor/matrix-sdk\""
-        ]
+        "type": "archive",
+        "archive-type": "tar-gzip",
+        "url": "https://static.crates.io/crates/matrix-sdk/matrix-sdk-0.20.0.crate",
+        "sha256": "7c85e754bb692451d5bbd9658d8a1901d3b9095db0cde5093f51873ea2b3a0b9",
+        "dest": "cargo/vendor/matrix-sdk-0.20.0"
     },
     {
         "type": "inline",
-        "contents": "[package]\nauthors = [\"Damir Jeli\u0107 <poljar@termina.org.uk>\"]\ndescription = \"A high level Matrix client-server library.\"\nedition = \"2024\"\nkeywords = [\"matrix\", \"chat\", \"messaging\", \"ruma\", \"nio\"]\nlicense = \"Apache-2.0\"\nname = \"matrix-sdk\"\nrepository = \"https://github.com/matrix-org/matrix-rust-sdk\"\nrust-version = \"1.96\"\nversion = \"0.19.1\"\ninclude = [\".cargo/mermaid.html\", \"**/*.rs\", \"**/*.md\"]\n\n[package.metadata.docs.rs]\nfeatures = [\"docsrs\"]\nrustdoc-args = [\"--cfg\", \"docsrs\", \"--generate-link-to-definition\"]\n\n[features]\ndefault = [\"e2e-encryption\", \"automatic-room-key-forwarding\", \"sqlite\", \"rustls-aws-lc-rs\", \"unstable-msc4388\"]\ntesting = [\"matrix-sdk-sqlite?/testing\", \"matrix-sdk-indexeddb?/testing\", \"matrix-sdk-base/testing\", \"wiremock\", \"matrix-sdk-test\", \"strass\", \"dep:regex\"]\ne2e-encryption = [\"matrix-sdk-base/e2e-encryption\", \"matrix-sdk-sqlite?/crypto-store\", \"matrix-sdk-indexeddb?/e2e-encryption\"]\njs = [\"matrix-sdk-common/js\", \"matrix-sdk-base/js\"]\nsqlite = [\"dep:matrix-sdk-sqlite\", \"matrix-sdk-sqlite?/state-store\", \"matrix-sdk-sqlite?/event-cache-store\", \"matrix-sdk-sqlite?/media-store\"]\nbundled-sqlite = [\"sqlite\", \"matrix-sdk-sqlite?/bundled\"]\nindexeddb = [\"matrix-sdk-indexeddb/state-store\", \"matrix-sdk-indexeddb/event-cache-store\", \"matrix-sdk-indexeddb/media-store\"]\nrustls-aws-lc-rs = [\"reqwest/rustls\"]\nqrcode = [\"e2e-encryption\", \"matrix-sdk-base/qrcode\"]\nautomatic-room-key-forwarding = [\"e2e-encryption\", \"matrix-sdk-base/automatic-room-key-forwarding\"]\nexperimental-send-custom-to-device = [\"e2e-encryption\", \"matrix-sdk-base/experimental-send-custom-to-device\"]\nexperimental-encrypted-state-events = [\"e2e-encryption\", \"matrix-sdk-base/experimental-encrypted-state-events\", \"matrix-sdk-sqlite/experimental-encrypted-state-events\", \"matrix-sdk-test?/experimental-encrypted-state-events\"]\nexperimental-push-secrets = [\"e2e-encryption\", \"matrix-sdk-base/experimental-push-secrets\", \"matrix-sdk-sqlite?/experimental-push-secrets\", \"matrix-sdk-indexeddb?/experimental-push-secrets\", \"ruma/unstable-msc4385\"]\nmarkdown = [\"ruma/markdown\"]\nsocks = [\"reqwest/socks\"]\nlocal-server = [\"dep:axum\", \"dep:rand\", \"dep:tower\"]\nsso-login = [\"local-server\"]\nfederation-api = [\"ruma/federation-api-c\"]\nuniffi = [\"dep:uniffi\", \"matrix-sdk-base/uniffi\", \"dep:matrix-sdk-ffi-macros\"]\nexperimental-widgets = [\"dep:urlencoding\", \"dep:uuid\", \"experimental-send-custom-to-device\"]\ndocsrs = [\"e2e-encryption\", \"sqlite\", \"indexeddb\", \"sso-login\", \"qrcode\", \"federation-api\"]\nunstable-msc4274 = [\"ruma/unstable-msc4274\", \"matrix-sdk-base/unstable-msc4274\"]\nunstable-msc4354 = [\"matrix-sdk-base/unstable-msc4354\"]\nunstable-msc4388 = []\nunstable-msc4426 = [\"matrix-sdk-base/unstable-msc4426\"]\nexperimental-search = [\"matrix-sdk-search\"]\nexperimental-element-recent-emojis = [\"matrix-sdk-base/experimental-element-recent-emojis\"]\nexperimental-x509-identity-verification = [\"e2e-encryption\", \"matrix-sdk-base/experimental-x509-identity-verification\"]\n\n[dependencies]\nevent-listener = \"5.4.2\"\nhex = \"0.4.3\"\njs_int = \"0.2.2\"\nlanguage-tags = \"0.3.2\"\nmime2ext = \"0.1.54\"\npercent-encoding = \"2.3.2\"\nsha2 = \"0.11.0\"\ntokio-util = \"0.7.19\"\nzeroize = \"1.9.0\"\n\n[dependencies.anyhow]\noptional = true\nversion = \"1.0.104\"\ndefault-features = false\n\n[dependencies.anymap3]\nversion = \"1.1.0\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dependencies.as_variant]\nversion = \"1.3.0\"\ndefault-features = false\n\n[dependencies.async-stream]\nversion = \"0.3.6\"\ndefault-features = false\n\n[dependencies.async-trait]\nversion = \"0.1.92\"\ndefault-features = false\n\n[dependencies.axum]\nversion = \"0.8.9\"\noptional = true\n\n[dependencies.bytes]\nversion = \"1.12.1\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dependencies.bytesize]\nversion = \"2.7.0\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dependencies.eyeball]\nversion = \"0.8.8\"\ndefault-features = false\nfeatures = [\"tracing\"]\n\n[dependencies.eyeball-im]\nversion = \"0.9.1\"\ndefault-features = false\nfeatures = [\"tracing\"]\n\n[dependencies.eyre]\nversion = \"0.6.14\"\noptional = true\n\n[dependencies.futures-core]\nversion = \"0.3.34\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dependencies.futures-util]\nfeatures = [\"async-await-macro\", \"std\"]\nversion = \"0.3.34\"\ndefault-features = false\n\n[dependencies.http]\nversion = \"1.5.0\"\ndefault-features = false\n\n[dependencies.imbl]\nfeatures = [\"serde\"]\nversion = \"7.0.2\"\ndefault-features = false\n\n[dependencies.indexmap]\nversion = \"2.14.2\"\ndefault-features = false\n\n[dependencies.itertools]\nversion = \"0.15.0\"\ndefault-features = false\nfeatures = [\"use_std\"]\n\n[dependencies.matrix-sdk-base]\npath = \"crates/matrix-sdk-base\"\nversion = \"0.19.1\"\n\n[dependencies.matrix-sdk-common]\npath = \"crates/matrix-sdk-common\"\nversion = \"0.19.1\"\n\n[dependencies.matrix-sdk-ffi-macros]\noptional = true\npath = \"bindings/matrix-sdk-ffi-macros\"\nversion = \"0.7.0\"\n\n[dependencies.matrix-sdk-indexeddb]\noptional = true\npath = \"crates/matrix-sdk-indexeddb\"\nversion = \"0.19.1\"\ndefault-features = false\n\n[dependencies.matrix-sdk-search]\noptional = true\npath = \"crates/matrix-sdk-search\"\nversion = \"0.19.1\"\n\n[dependencies.matrix-sdk-sqlite]\noptional = true\npath = \"crates/matrix-sdk-sqlite\"\nversion = \"0.19.1\"\ndefault-features = false\n\n[dependencies.matrix-sdk-test]\noptional = true\npath = \"testing/matrix-sdk-test\"\nversion = \"0.19.1\"\n\n[dependencies.mime]\nversion = \"0.3.17\"\ndefault-features = false\n\n[dependencies.oauth2]\nversion = \"5.0.0\"\ndefault-features = false\nfeatures = [\"timing-resistant-secret-traits\"]\n\n[dependencies.oauth2-reqwest]\nversion = \"0.1.0-alpha.3\"\ndefault-features = false\n\n[dependencies.pin-project-lite]\nversion = \"0.2.17\"\ndefault-features = false\n\n[dependencies.rand]\noptional = true\nversion = \"0.10.2\"\n\n[dependencies.regex]\noptional = true\nversion = \"1.13.1\"\ndefault-features = false\nfeatures = [\"std\", \"unicode-perl\"]\n\n[dependencies.ruma]\nfeatures = [\"rand\", \"unstable-msc2448\", \"unstable-msc3930\", \"unstable-msc3245-v1-compat\", \"unstable-msc4108\", \"unstable-msc4278\", \"unstable-msc4262\", \"client-api-c\", \"compat-unset-avatar\", \"compat-upload-signatures\", \"compat-arbitrary-length-ids\", \"compat-tag-info\", \"compat-encrypted-stickers\", \"compat-lax-room-create-deser\", \"compat-lax-room-topic-deser\", \"unstable-msc1763\", \"unstable-msc3230\", \"unstable-msc3401\", \"unstable-msc3417\", \"unstable-msc3488\", \"unstable-msc3489\", \"unstable-msc4075\", \"unstable-msc4140\", \"unstable-msc4143\", \"unstable-msc4171\", \"unstable-msc4195\", \"unstable-msc4278\", \"unstable-msc4286\", \"unstable-msc4306\", \"unstable-msc4308\", \"unstable-msc4310\", \"unstable-msc4388\"]\ngit = \"https://github.com/ruma/ruma\"\nrev = \"f99fc5c53a7ee3057a9203f76a0ad12839d67be6\"\n\n[dependencies.serde]\nversion = \"1.0.229\"\ndefault-features = false\nfeatures = [\"std\", \"rc\", \"derive\"]\n\n[dependencies.serde_html_form]\nversion = \"0.4.1\"\ndefault-features = false\n\n[dependencies.serde_json]\nversion = \"1.0.151\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dependencies.strass]\noptional = true\nversion = \"0.2.0\"\n\n[dependencies.tempfile]\nversion = \"3.27.0\"\ndefault-features = false\n\n[dependencies.thiserror]\nversion = \"2.0.20\"\ndefault-features = false\n\n[dependencies.tokio-stream]\nfeatures = [\"sync\"]\nversion = \"0.1.19\"\ndefault-features = false\n\n[dependencies.tower]\nversion = \"0.5.3\"\nfeatures = [\"util\"]\noptional = true\n\n[dependencies.tracing]\nfeatures = [\"attributes\", \"std\"]\nversion = \"0.1.44\"\ndefault-features = false\n\n[dependencies.uniffi]\noptional = true\nversion = \"0.32.1\"\ndefault-features = false\nfeatures = [\"cargo-metadata\"]\n\n[dependencies.url]\nfeatures = [\"serde\"]\nversion = \"2.5.8\"\ndefault-features = false\n\n[dependencies.urlencoding]\nversion = \"2.1.3\"\noptional = true\n\n[dependencies.uuid]\nfeatures = [\"serde\", \"v4\"]\noptional = true\nversion = \"1.26.1\"\ndefault-features = false\n\n[dependencies.vodozemac]\nversion = \"0.11.1\"\nfeatures = [\"insecure-pk-encryption\", \"experimental-session-config\"]\n\n[target.\"cfg(not(target_family = \\\"wasm\\\"))\".dependencies]\nbackon = \"1.6.0\"\n\n[target.\"cfg(not(target_family = \\\"wasm\\\"))\".dependencies.reqwest]\nfeatures = [\"stream\", \"gzip\", \"http2\", \"rustls-no-provider\"]\nversion = \"0.13.5\"\ndefault-features = false\n\n[target.\"cfg(not(target_family = \\\"wasm\\\"))\".dependencies.tokio]\nfeatures = [\"fs\", \"rt\", \"macros\", \"sync\"]\nversion = \"1.54.1\"\ndefault-features = false\n\n[target.\"cfg(not(target_family = \\\"wasm\\\"))\".dependencies.wiremock]\noptional = true\nversion = \"0.6.5\"\ndefault-features = false\n\n[target.\"cfg(not(target_family = \\\"wasm\\\"))\".dev-dependencies]\nctor = \"1.0.13\"\n\n[target.\"cfg(not(target_family = \\\"wasm\\\"))\".dev-dependencies.proptest]\nversion = \"1.11.0\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[target.\"cfg(not(target_family = \\\"wasm\\\"))\".dev-dependencies.tokio]\nfeatures = [\"rt-multi-thread\", \"macros\", \"sync\"]\nversion = \"1.54.1\"\ndefault-features = false\n\n[target.\"cfg(not(target_family = \\\"wasm\\\"))\".dev-dependencies.wiremock]\nversion = \"0.6.5\"\ndefault-features = false\n\n[target.\"cfg(target_family = \\\"wasm\\\")\".dependencies.gloo-timers]\nfeatures = [\"futures\"]\nversion = \"0.4.0\"\ndefault-features = false\n\n[target.\"cfg(target_family = \\\"wasm\\\")\".dependencies.reqwest]\nfeatures = [\"gzip\", \"http2\", \"rustls-no-provider\"]\nversion = \"0.13.5\"\ndefault-features = false\n\n[target.\"cfg(target_family = \\\"wasm\\\")\".dependencies.tokio]\nfeatures = [\"macros\", \"sync\"]\nversion = \"1.54.1\"\ndefault-features = false\n\n[target.\"cfg(target_family = \\\"wasm\\\")\".dev-dependencies.wasm-bindgen-test]\nversion = \"0.3.78\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dev-dependencies]\ndirs = \"6.0.0\"\nrand = \"0.10.2\"\nserde_urlencoded = \"0.7.1\"\nstrass = \"0.2.0\"\ntokio-test = \"0.4.5\"\n\n[dev-dependencies.anyhow]\nversion = \"1.0.104\"\ndefault-features = false\n\n[dev-dependencies.assert-json-diff]\nversion = \"2.0.2\"\ndefault-features = false\n\n[dev-dependencies.assert_matches]\nversion = \"1.5.0\"\ndefault-features = false\n\n[dev-dependencies.futures-executor]\nversion = \"0.3.34\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dev-dependencies.insta]\nversion = \"1.48.0\"\nfeatures = [\"json\", \"redactions\"]\n\n[dev-dependencies.matrix-sdk-base]\nfeatures = [\"testing\"]\npath = \"crates/matrix-sdk-base\"\nversion = \"0.19.1\"\n\n[dev-dependencies.matrix-sdk-test]\npath = \"testing/matrix-sdk-test\"\nversion = \"0.19.1\"\n\n[dev-dependencies.matrix-sdk-test-utils]\npath = \"testing/matrix-sdk-test-utils\"\nversion = \"0.19.1\"\n\n[dev-dependencies.regex]\nversion = \"1.13.1\"\ndefault-features = false\nfeatures = [\"std\", \"unicode-perl\"]\n\n[dev-dependencies.reqwest]\nfeatures = [\"rustls\"]\nversion = \"0.13.5\"\ndefault-features = false\n\n[dev-dependencies.similar-asserts]\nversion = \"2.0.0\"\ndefault-features = false\n\n[dev-dependencies.stream_assert]\nversion = \"0.1.1\"\ndefault-features = false\n\n[dev-dependencies.tracing-subscriber]\nfeatures = [\"env-filter\", \"std\", \"smallvec\", \"fmt\"]\nversion = \"0.3.23\"\ndefault-features = false\n\n[[test]]\nname = \"integration\"\nrequired-features = [\"testing\"]\n\n[lints.rust]\nrust_2018_idioms = \"warn\"\nsemicolon_in_expressions_from_macros = \"warn\"\nunused_extern_crates = \"warn\"\nunused_import_braces = \"warn\"\nunused_qualifications = \"warn\"\ntrivial_casts = \"warn\"\ntrivial_numeric_casts = \"warn\"\n\n[lints.rust.unexpected_cfgs]\nlevel = \"warn\"\ncheck-cfg = [\"cfg(tarpaulin_include)\", \"cfg(ruma_unstable_exhaustive_types)\"]\n\n[lints.clippy]\nassigning_clones = \"allow\"\nbox_default = \"allow\"\ncloned_instead_of_copied = \"warn\"\ndbg_macro = \"warn\"\ninefficient_to_string = \"warn\"\nmacro_use_imports = \"warn\"\nmanual_let_else = \"warn\"\nmut_mut = \"warn\"\nneedless_borrow = \"warn\"\nnonstandard_macro_braces = \"warn\"\nredundant_clone = \"warn\"\nsingle_range_in_vec_init = \"allow\"\nstr_to_string = \"warn\"\ntodo = \"warn\"\nunnecessary_semicolon = \"warn\"\nunused_async = \"warn\"\n",
-        "dest": "cargo/vendor/matrix-sdk",
-        "dest-filename": "Cargo.toml"
-    },
-    {
-        "type": "inline",
-        "contents": "{\"package\": null, \"files\": {}}",
-        "dest": "cargo/vendor/matrix-sdk",
+        "contents": "{\"package\": \"7c85e754bb692451d5bbd9658d8a1901d3b9095db0cde5093f51873ea2b3a0b9\", \"files\": {}}",
+        "dest": "cargo/vendor/matrix-sdk-0.20.0",
         "dest-filename": ".cargo-checksum.json"
     },
     {
-        "type": "shell",
-        "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/matrix-rust-sdk-2d6248e/crates/matrix-sdk-base\" \"cargo/vendor/matrix-sdk-base\""
-        ]
+        "type": "archive",
+        "archive-type": "tar-gzip",
+        "url": "https://static.crates.io/crates/matrix-sdk-base/matrix-sdk-base-0.20.0.crate",
+        "sha256": "a267449937fe6d4bf51c9d99140d38bd112b0c92436f1d918c67996a5715c69e",
+        "dest": "cargo/vendor/matrix-sdk-base-0.20.0"
     },
     {
         "type": "inline",
-        "contents": "[package]\nauthors = [\"Damir Jeli\u0107 <poljar@termina.org.uk>\"]\ndescription = \"The base component to build a Matrix client library.\"\nedition = \"2024\"\nkeywords = [\"matrix\", \"chat\", \"messaging\", \"ruma\", \"nio\"]\nlicense = \"Apache-2.0\"\nname = \"matrix-sdk-base\"\nrepository = \"https://github.com/matrix-org/matrix-rust-sdk\"\nrust-version = \"1.96\"\nversion = \"0.19.1\"\n\n[package.metadata.docs.rs]\nall-features = true\nrustdoc-args = [\"--cfg\", \"docsrs\", \"--generate-link-to-definition\"]\n\n[package.metadata.cargo-machete]\nignored = [\"serde_bytes\"]\n\n[features]\ndefault = []\ne2e-encryption = [\"dep:matrix-sdk-crypto\"]\njs = [\"matrix-sdk-common/js\", \"matrix-sdk-crypto?/js\", \"ruma/js\", \"matrix-sdk-store-encryption/js\"]\nqrcode = [\"matrix-sdk-crypto?/qrcode\"]\nautomatic-room-key-forwarding = [\"matrix-sdk-crypto?/automatic-room-key-forwarding\"]\nexperimental-send-custom-to-device = [\"matrix-sdk-crypto?/experimental-send-custom-to-device\"]\nexperimental-encrypted-state-events = [\"e2e-encryption\", \"ruma/unstable-msc4362\", \"matrix-sdk-crypto?/experimental-encrypted-state-events\"]\nexperimental-push-secrets = [\"e2e-encryption\", \"matrix-sdk-crypto?/experimental-push-secrets\"]\nuniffi = [\"dep:uniffi\", \"matrix-sdk-crypto?/uniffi\", \"matrix-sdk-common/uniffi\"]\ntest-send-sync = [\"matrix-sdk-common/test-send-sync\", \"matrix-sdk-crypto?/test-send-sync\"]\ntesting = [\"dep:assert_matches\", \"dep:http\", \"dep:matrix-sdk-test\", \"dep:strass\", \"matrix-sdk-crypto?/testing\"]\nunstable-msc4274 = []\nunstable-msc4354 = [\"ruma/unstable-msc4480\"]\nunstable-msc4426 = [\"ruma/unstable-msc4426\"]\nexperimental-element-recent-emojis = []\nexperimental-x509-identity-verification = [\"e2e-encryption\", \"matrix-sdk-crypto/experimental-x509-identity-verification\"]\n\n[dependencies]\ntokio-util = \"0.7.19\"\n\n[dependencies.as_variant]\nversion = \"1.3.0\"\ndefault-features = false\n\n[dependencies.assert_matches]\noptional = true\nversion = \"1.5.0\"\ndefault-features = false\n\n[dependencies.async-trait]\nversion = \"0.1.92\"\ndefault-features = false\n\n[dependencies.bitflags]\nfeatures = [\"serde\"]\nversion = \"2.13.2\"\ndefault-features = false\n\n[dependencies.decancer]\nversion = \"3.3.3\"\ndefault-features = false\n\n[dependencies.eyeball]\nfeatures = [\"async-lock\", \"tracing\"]\nversion = \"0.8.8\"\ndefault-features = false\n\n[dependencies.eyeball-im]\nversion = \"0.9.1\"\ndefault-features = false\nfeatures = [\"tracing\"]\n\n[dependencies.futures-util]\nversion = \"0.3.34\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dependencies.growable-bloom-filter]\nversion = \"2.1.1\"\ndefault-features = false\n\n[dependencies.http]\noptional = true\nversion = \"1.5.0\"\ndefault-features = false\n\n[dependencies.matrix-sdk-common]\npath = \"crates/matrix-sdk-common\"\nversion = \"0.19.1\"\n\n[dependencies.matrix-sdk-crypto]\noptional = true\npath = \"crates/matrix-sdk-crypto\"\nversion = \"0.19.1\"\n\n[dependencies.matrix-sdk-store-encryption]\npath = \"crates/matrix-sdk-store-encryption\"\nversion = \"0.19.1\"\n\n[dependencies.matrix-sdk-test]\noptional = true\npath = \"testing/matrix-sdk-test\"\nversion = \"0.19.1\"\n\n[dependencies.regex]\nversion = \"1.13.1\"\ndefault-features = false\nfeatures = [\"std\", \"unicode-perl\"]\n\n[dependencies.ruma]\nfeatures = [\"unstable-msc2867\", \"unstable-msc3381\", \"unstable-msc4186\", \"unstable-msc4262\", \"rand\", \"client-api-c\", \"compat-unset-avatar\", \"compat-upload-signatures\", \"compat-arbitrary-length-ids\", \"compat-tag-info\", \"compat-encrypted-stickers\", \"compat-lax-room-create-deser\", \"compat-lax-room-topic-deser\", \"unstable-msc1763\", \"unstable-msc3230\", \"unstable-msc3401\", \"unstable-msc3417\", \"unstable-msc3488\", \"unstable-msc3489\", \"unstable-msc4075\", \"unstable-msc4140\", \"unstable-msc4143\", \"unstable-msc4171\", \"unstable-msc4195\", \"unstable-msc4278\", \"unstable-msc4286\", \"unstable-msc4306\", \"unstable-msc4308\", \"unstable-msc4310\", \"unstable-msc4388\"]\ngit = \"https://github.com/ruma/ruma\"\nrev = \"f99fc5c53a7ee3057a9203f76a0ad12839d67be6\"\n\n[dependencies.serde]\nfeatures = [\"rc\", \"std\", \"rc\", \"derive\"]\nversion = \"1.0.229\"\ndefault-features = false\n\n[dependencies.serde_bytes]\nversion = \"0.11.19\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dependencies.serde_json]\nversion = \"1.0.151\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dependencies.strass]\noptional = true\nversion = \"0.2.0\"\n\n[dependencies.thiserror]\nversion = \"2.0.20\"\ndefault-features = false\n\n[dependencies.tokio]\nversion = \"1.54.1\"\ndefault-features = false\nfeatures = [\"sync\"]\n\n[dependencies.tracing]\nversion = \"0.1.44\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dependencies.unicode-normalization]\nversion = \"0.1.25\"\ndefault-features = false\n\n[dependencies.uniffi]\noptional = true\nversion = \"0.32.1\"\ndefault-features = false\nfeatures = [\"cargo-metadata\"]\n\n[dev-dependencies]\nassign = \"1.1.1\"\nstrass = \"0.2.0\"\n\n[dev-dependencies.anyhow]\nversion = \"1.0.104\"\ndefault-features = false\n\n[dev-dependencies.assert_matches]\nversion = \"1.5.0\"\ndefault-features = false\n\n[dev-dependencies.futures-executor]\nversion = \"0.3.34\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dev-dependencies.http]\nversion = \"1.5.0\"\ndefault-features = false\n\n[dev-dependencies.matrix-sdk-test]\npath = \"testing/matrix-sdk-test\"\nversion = \"0.19.1\"\n\n[dev-dependencies.matrix-sdk-test-utils]\npath = \"testing/matrix-sdk-test-utils\"\nversion = \"0.19.1\"\n\n[dev-dependencies.proptest]\nversion = \"1.11.0\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dev-dependencies.similar-asserts]\nversion = \"2.0.0\"\ndefault-features = false\n\n[dev-dependencies.stream_assert]\nversion = \"0.1.1\"\ndefault-features = false\n\n[target.\"cfg(not(target_family = \\\"wasm\\\"))\".dev-dependencies.tokio]\nfeatures = [\"rt-multi-thread\", \"macros\", \"sync\"]\nversion = \"1.54.1\"\ndefault-features = false\n\n[target.\"cfg(target_family = \\\"wasm\\\")\".dev-dependencies.wasm-bindgen-test]\nversion = \"0.3.78\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[target.\"cfg(target_family = \\\"wasm\\\")\".dev-dependencies.getrandom3]\nversion = \"0.3.4\"\npackage = \"getrandom\"\ndefault-features = false\nfeatures = [\"wasm_js\"]\n\n[target.\"cfg(target_family = \\\"wasm\\\")\".dev-dependencies.gloo-timers]\nfeatures = [\"futures\"]\nversion = \"0.4.0\"\ndefault-features = false\n\n[lints.rust]\nrust_2018_idioms = \"warn\"\nsemicolon_in_expressions_from_macros = \"warn\"\nunused_extern_crates = \"warn\"\nunused_import_braces = \"warn\"\nunused_qualifications = \"warn\"\ntrivial_casts = \"warn\"\ntrivial_numeric_casts = \"warn\"\n\n[lints.rust.unexpected_cfgs]\nlevel = \"warn\"\ncheck-cfg = [\"cfg(tarpaulin_include)\", \"cfg(ruma_unstable_exhaustive_types)\"]\n\n[lints.clippy]\nassigning_clones = \"allow\"\nbox_default = \"allow\"\ncloned_instead_of_copied = \"warn\"\ndbg_macro = \"warn\"\ninefficient_to_string = \"warn\"\nmacro_use_imports = \"warn\"\nmanual_let_else = \"warn\"\nmut_mut = \"warn\"\nneedless_borrow = \"warn\"\nnonstandard_macro_braces = \"warn\"\nredundant_clone = \"warn\"\nsingle_range_in_vec_init = \"allow\"\nstr_to_string = \"warn\"\ntodo = \"warn\"\nunnecessary_semicolon = \"warn\"\nunused_async = \"warn\"\n",
-        "dest": "cargo/vendor/matrix-sdk-base",
-        "dest-filename": "Cargo.toml"
-    },
-    {
-        "type": "inline",
-        "contents": "{\"package\": null, \"files\": {}}",
-        "dest": "cargo/vendor/matrix-sdk-base",
+        "contents": "{\"package\": \"a267449937fe6d4bf51c9d99140d38bd112b0c92436f1d918c67996a5715c69e\", \"files\": {}}",
+        "dest": "cargo/vendor/matrix-sdk-base-0.20.0",
         "dest-filename": ".cargo-checksum.json"
     },
     {
-        "type": "shell",
-        "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/matrix-rust-sdk-2d6248e/crates/matrix-sdk-common\" \"cargo/vendor/matrix-sdk-common\""
-        ]
+        "type": "archive",
+        "archive-type": "tar-gzip",
+        "url": "https://static.crates.io/crates/matrix-sdk-common/matrix-sdk-common-0.20.0.crate",
+        "sha256": "e63a6bd9d8e582bd0e7e4805de56293e095bde4de832b1252eb93e05ee93eb52",
+        "dest": "cargo/vendor/matrix-sdk-common-0.20.0"
     },
     {
         "type": "inline",
-        "contents": "[package]\nauthors = [\"Damir Jeli\u0107 <poljar@termina.org.uk>\"]\ndescription = \"Collection of common types and imports used in the matrix-sdk\"\nedition = \"2024\"\nkeywords = [\"matrix\", \"chat\", \"messaging\", \"ruma\", \"nio\"]\nlicense = \"Apache-2.0\"\nname = \"matrix-sdk-common\"\nrepository = \"https://github.com/matrix-org/matrix-rust-sdk\"\nrust-version = \"1.96\"\nversion = \"0.19.1\"\n\n[package.metadata.docs.rs]\ndefault-target = \"x86_64-unknown-linux-gnu\"\ntargets = [\"x86_64-unknown-linux-gnu\", \"wasm32-unknown-unknown\"]\nrustdoc-args = [\"--generate-link-to-definition\"]\n\n[features]\njs = [\"wasm-bindgen-futures\"]\nuniffi = [\"dep:uniffi\"]\ntest-send-sync = []\nexperimental-encrypted-state-events = []\n\n[dependencies.eyeball-im]\nversion = \"0.9.1\"\ndefault-features = false\nfeatures = [\"tracing\"]\n\n[dependencies.futures-core]\nversion = \"0.3.34\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dependencies.futures-util]\nversion = \"0.3.34\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dependencies.imbl]\nversion = \"7.0.2\"\ndefault-features = false\n\n[dependencies.ruma]\ngit = \"https://github.com/ruma/ruma\"\nrev = \"f99fc5c53a7ee3057a9203f76a0ad12839d67be6\"\nfeatures = [\"client-api-c\", \"compat-unset-avatar\", \"compat-upload-signatures\", \"compat-arbitrary-length-ids\", \"compat-tag-info\", \"compat-encrypted-stickers\", \"compat-lax-room-create-deser\", \"compat-lax-room-topic-deser\", \"unstable-msc1763\", \"unstable-msc3230\", \"unstable-msc3401\", \"unstable-msc3417\", \"unstable-msc3488\", \"unstable-msc3489\", \"unstable-msc4075\", \"unstable-msc4140\", \"unstable-msc4143\", \"unstable-msc4171\", \"unstable-msc4195\", \"unstable-msc4278\", \"unstable-msc4286\", \"unstable-msc4306\", \"unstable-msc4308\", \"unstable-msc4310\", \"unstable-msc4388\"]\n\n[dependencies.serde]\nversion = \"1.0.229\"\ndefault-features = false\nfeatures = [\"std\", \"rc\", \"derive\"]\n\n[dependencies.serde_json]\nversion = \"1.0.151\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dependencies.thiserror]\nversion = \"2.0.20\"\ndefault-features = false\n\n[dependencies.tracing]\nversion = \"0.1.44\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dependencies.uniffi]\noptional = true\nversion = \"0.32.1\"\ndefault-features = false\nfeatures = [\"cargo-metadata\"]\n\n[target.\"cfg(not(target_family = \\\"wasm\\\"))\".dependencies.tokio]\nfeatures = [\"rt\", \"time\", \"macros\", \"sync\"]\nversion = \"1.54.1\"\ndefault-features = false\n\n[target.\"cfg(target_family = \\\"wasm\\\")\".dependencies.futures-executor]\nversion = \"0.3.34\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[target.\"cfg(target_family = \\\"wasm\\\")\".dependencies.futures-util]\nfeatures = [\"channel\", \"std\"]\nversion = \"0.3.34\"\ndefault-features = false\n\n[target.\"cfg(target_family = \\\"wasm\\\")\".dependencies.gloo-timers]\nfeatures = [\"futures\"]\nversion = \"0.4.0\"\ndefault-features = false\n\n[target.\"cfg(target_family = \\\"wasm\\\")\".dependencies.tokio]\nfeatures = [\"sync\", \"macros\", \"time\", \"sync\"]\nversion = \"1.54.1\"\ndefault-features = false\n\n[target.\"cfg(target_family = \\\"wasm\\\")\".dependencies.tracing-subscriber]\nfeatures = [\"fmt\", \"ansi\", \"std\", \"smallvec\", \"fmt\"]\nversion = \"0.3.23\"\ndefault-features = false\n\n[target.\"cfg(target_family = \\\"wasm\\\")\".dependencies.wasm-bindgen]\nversion = \"0.2.128\"\ndefault-features = false\n\n[target.\"cfg(target_family = \\\"wasm\\\")\".dependencies.wasm-bindgen-futures]\nversion = \"0.4.78\"\noptional = true\n\n[target.\"cfg(target_family = \\\"wasm\\\")\".dependencies.web-sys]\nfeatures = [\"console\"]\nversion = \"0.3.105\"\ndefault-features = false\n\n[target.\"cfg(target_family = \\\"wasm\\\")\".dev-dependencies.getrandom]\ndefault-features = false\nfeatures = [\"wasm_js\"]\nversion = \"0.4.3\"\n\n[target.\"cfg(target_family = \\\"wasm\\\")\".dev-dependencies.getrandom3]\nversion = \"0.3.4\"\npackage = \"getrandom\"\ndefault-features = false\nfeatures = [\"wasm_js\"]\n\n[target.\"cfg(target_family = \\\"wasm\\\")\".dev-dependencies.js-sys]\nversion = \"0.3.105\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dev-dependencies]\nstrass = \"0.2.0\"\n\n[dev-dependencies.assert_matches]\nversion = \"1.5.0\"\ndefault-features = false\n\n[dev-dependencies.insta]\nversion = \"1.48.0\"\nfeatures = [\"json\", \"redactions\"]\n\n[dev-dependencies.matrix-sdk-test-macros]\npath = \"../../testing/matrix-sdk-test-macros\"\n\n[dev-dependencies.matrix-sdk-test-utils]\npath = \"testing/matrix-sdk-test-utils\"\nversion = \"0.19.1\"\n\n[dev-dependencies.proptest]\nversion = \"1.11.0\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dev-dependencies.wasm-bindgen-test]\nversion = \"0.3.78\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[lints.rust]\nrust_2018_idioms = \"warn\"\nsemicolon_in_expressions_from_macros = \"warn\"\nunused_extern_crates = \"warn\"\nunused_import_braces = \"warn\"\nunused_qualifications = \"warn\"\ntrivial_casts = \"warn\"\ntrivial_numeric_casts = \"warn\"\n\n[lints.rust.unexpected_cfgs]\nlevel = \"warn\"\ncheck-cfg = [\"cfg(tarpaulin_include)\", \"cfg(ruma_unstable_exhaustive_types)\"]\n\n[lints.clippy]\nassigning_clones = \"allow\"\nbox_default = \"allow\"\ncloned_instead_of_copied = \"warn\"\ndbg_macro = \"warn\"\ninefficient_to_string = \"warn\"\nmacro_use_imports = \"warn\"\nmanual_let_else = \"warn\"\nmut_mut = \"warn\"\nneedless_borrow = \"warn\"\nnonstandard_macro_braces = \"warn\"\nredundant_clone = \"warn\"\nsingle_range_in_vec_init = \"allow\"\nstr_to_string = \"warn\"\ntodo = \"warn\"\nunnecessary_semicolon = \"warn\"\nunused_async = \"warn\"\n",
-        "dest": "cargo/vendor/matrix-sdk-common",
-        "dest-filename": "Cargo.toml"
-    },
-    {
-        "type": "inline",
-        "contents": "{\"package\": null, \"files\": {}}",
-        "dest": "cargo/vendor/matrix-sdk-common",
+        "contents": "{\"package\": \"e63a6bd9d8e582bd0e7e4805de56293e095bde4de832b1252eb93e05ee93eb52\", \"files\": {}}",
+        "dest": "cargo/vendor/matrix-sdk-common-0.20.0",
         "dest-filename": ".cargo-checksum.json"
     },
     {
-        "type": "shell",
-        "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/matrix-rust-sdk-2d6248e/crates/matrix-sdk-crypto\" \"cargo/vendor/matrix-sdk-crypto\""
-        ]
+        "type": "archive",
+        "archive-type": "tar-gzip",
+        "url": "https://static.crates.io/crates/matrix-sdk-crypto/matrix-sdk-crypto-0.20.0.crate",
+        "sha256": "bd0e813e43b1fae639f7907702a3f65a963e2deac86b31ba56351469af91ba31",
+        "dest": "cargo/vendor/matrix-sdk-crypto-0.20.0"
     },
     {
         "type": "inline",
-        "contents": "[package]\nauthors = [\"Damir Jeli\u0107 <poljar@termina.org.uk>\"]\ndescription = \"Matrix encryption library\"\nedition = \"2024\"\nkeywords = [\"matrix\", \"chat\", \"messaging\", \"ruma\", \"nio\"]\nlicense = \"Apache-2.0\"\nname = \"matrix-sdk-crypto\"\nrepository = \"https://github.com/matrix-org/matrix-rust-sdk\"\nrust-version = \"1.96\"\nversion = \"0.19.1\"\ninclude = [\".cargo/mermaid.html\", \"**/*.rs\"]\n\n[package.metadata.docs.rs]\nrustdoc-args = [\"--cfg\", \"docsrs\", \"--generate-link-to-definition\"]\n\n[package.metadata.cargo-machete]\nignored = [\"rustls-webpki\", \"rustls-pki-types\"]\n\n[features]\ndefault = []\nautomatic-room-key-forwarding = []\nexperimental-send-custom-to-device = []\nexperimental-encrypted-state-events = [\"matrix-sdk-common/experimental-encrypted-state-events\", \"ruma/unstable-msc4362\"]\njs = [\"ruma/js\", \"vodozemac/wasm_js\", \"matrix-sdk-common/js\"]\nqrcode = [\"dep:matrix-sdk-qrcode\"]\nexperimental-algorithms = []\nuniffi = [\"dep:uniffi\"]\n_disable-minimum-rotation-period-ms = []\ntest-send-sync = []\ntesting = [\"matrix-sdk-test\"]\nexperimental-push-secrets = []\nexperimental-x509-identity-verification = [\"dep:cms\", \"dep:pkcs1\", \"dep:sha2_0_10\"]\nrust-x509-verifier-impl = [\"experimental-x509-identity-verification\", \"dep:rustls\", \"dep:rustls-pki-types\", \"dep:rustls-webpki\", \"dep:ring\"]\n\n[dependencies]\nhkdf = \"0.13.0\"\nhmac = \"0.13.0\"\nrand = \"0.10.2\"\nsha2 = \"0.11.0\"\n\n[dependencies.aes]\nversion = \"0.9.3\"\ndefault-features = false\n\n[dependencies.as_variant]\nversion = \"1.3.0\"\ndefault-features = false\n\n[dependencies.async-trait]\nversion = \"0.1.92\"\ndefault-features = false\n\n[dependencies.bs58]\nversion = \"0.5.1\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dependencies.byteorder]\nversion = \"1.5.0\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dependencies.cms]\nversion = \"0.2.3\"\ndefault-features = false\nfeatures = [\"std\"]\noptional = true\n\n[dependencies.ctr]\nversion = \"0.10.1\"\ndefault-features = false\n\n[dependencies.eyeball]\nversion = \"0.8.8\"\ndefault-features = false\nfeatures = [\"tracing\"]\n\n[dependencies.futures-core]\nversion = \"0.3.34\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dependencies.futures-util]\nversion = \"0.3.34\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dependencies.itertools]\nversion = \"0.15.0\"\ndefault-features = false\nfeatures = [\"use_std\"]\n\n[dependencies.js_option]\nversion = \"0.2.0\"\ndefault-features = false\n\n[dependencies.matrix-sdk-common]\npath = \"crates/matrix-sdk-common\"\nversion = \"0.19.1\"\n\n[dependencies.matrix-sdk-qrcode]\noptional = true\npath = \"crates/matrix-sdk-qrcode\"\nversion = \"0.19.1\"\n\n[dependencies.matrix-sdk-test]\noptional = true\npath = \"testing/matrix-sdk-test\"\nversion = \"0.19.1\"\n\n[dependencies.pbkdf2]\nversion = \"0.13.0\"\ndefault-features = false\n\n[dependencies.pkcs1]\nversion = \"0.7.5\"\ndefault-features = false\noptional = true\n\n[dependencies.ring]\nversion = \"0.17.14\"\noptional = true\nfeatures = [\"wasm32_unknown_unknown_js\"]\n\n[dependencies.rmp-serde]\nversion = \"1.3.1\"\ndefault-features = false\n\n[dependencies.ruma]\nfeatures = [\"rand\", \"unstable-msc3814\", \"client-api-c\", \"compat-unset-avatar\", \"compat-upload-signatures\", \"compat-arbitrary-length-ids\", \"compat-tag-info\", \"compat-encrypted-stickers\", \"compat-lax-room-create-deser\", \"compat-lax-room-topic-deser\", \"unstable-msc1763\", \"unstable-msc3230\", \"unstable-msc3401\", \"unstable-msc3417\", \"unstable-msc3488\", \"unstable-msc3489\", \"unstable-msc4075\", \"unstable-msc4140\", \"unstable-msc4143\", \"unstable-msc4171\", \"unstable-msc4195\", \"unstable-msc4278\", \"unstable-msc4286\", \"unstable-msc4306\", \"unstable-msc4308\", \"unstable-msc4310\", \"unstable-msc4388\"]\ngit = \"https://github.com/ruma/ruma\"\nrev = \"f99fc5c53a7ee3057a9203f76a0ad12839d67be6\"\n\n[dependencies.rustls]\noptional = true\ndefault-features = false\nfeatures = [\"std\", \"ring\"]\nversion = \"0.23.46\"\n\n[dependencies.rustls-pki-types]\nversion = \"1.15.1\"\noptional = true\ndefault-features = false\nfeatures = [\"alloc\", \"web\"]\n\n[dependencies.rustls-webpki]\nversion = \"0.103.16\"\ndefault-features = false\noptional = true\n\n[dependencies.serde]\nfeatures = [\"derive\", \"rc\", \"std\", \"rc\", \"derive\"]\nversion = \"1.0.229\"\ndefault-features = false\n\n[dependencies.serde_json]\nversion = \"1.0.151\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dependencies.sha2_0_10]\npackage = \"sha2\"\nversion = \"0.10.9\"\nfeatures = [\"oid\"]\noptional = true\n\n[dependencies.subtle]\nversion = \"2.6.1\"\ndefault-features = false\nfeatures = [\"std\", \"i128\"]\n\n[dependencies.thiserror]\nversion = \"2.0.20\"\ndefault-features = false\n\n[dependencies.time]\nversion = \"0.3.55\"\ndefault-features = false\nfeatures = [\"std\", \"formatting\"]\n\n[dependencies.tokio]\nversion = \"1.54.1\"\ndefault-features = false\nfeatures = [\"sync\"]\n\n[dependencies.tokio-stream]\nfeatures = [\"sync\"]\nversion = \"0.1.19\"\ndefault-features = false\n\n[dependencies.tracing]\nfeatures = [\"attributes\", \"std\"]\nversion = \"0.1.44\"\ndefault-features = false\n\n[dependencies.ulid]\nversion = \"3.0.0\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dependencies.uniffi]\noptional = true\nversion = \"0.32.1\"\ndefault-features = false\nfeatures = [\"cargo-metadata\"]\n\n[dependencies.url]\nversion = \"2.5.8\"\ndefault-features = false\n\n[dependencies.vodozemac]\nversion = \"0.11.1\"\nfeatures = [\"insecure-pk-encryption\", \"experimental-session-config\"]\n\n[dependencies.zeroize]\nfeatures = [\"zeroize_derive\"]\nversion = \"1.9.0\"\n\n[target.\"cfg(not(target_family = \\\"wasm\\\"))\".dependencies.tokio]\nfeatures = [\"time\", \"sync\"]\nversion = \"1.54.1\"\ndefault-features = false\n\n[target.\"cfg(target_family = \\\"wasm\\\")\".dependencies.tokio]\nversion = \"1.54.1\"\ndefault-features = false\nfeatures = [\"sync\"]\n\n[dev-dependencies]\nstrass = \"0.2.0\"\n\n[dev-dependencies.anyhow]\nversion = \"1.0.104\"\ndefault-features = false\n\n[dev-dependencies.assert_matches]\nversion = \"1.5.0\"\ndefault-features = false\n\n[dev-dependencies.futures-executor]\nversion = \"0.3.34\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dev-dependencies.http]\nversion = \"1.5.0\"\ndefault-features = false\n\n[dev-dependencies.insta]\nversion = \"1.48.0\"\nfeatures = [\"json\", \"redactions\"]\n\n[dev-dependencies.matrix-sdk-test]\npath = \"testing/matrix-sdk-test\"\nversion = \"0.19.1\"\n\n[dev-dependencies.matrix-sdk-test-utils]\npath = \"testing/matrix-sdk-test-utils\"\nversion = \"0.19.1\"\n\n[dev-dependencies.proptest]\nversion = \"1.11.0\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dev-dependencies.rmp-serde]\nversion = \"1.3.1\"\ndefault-features = false\n\n[dev-dependencies.rcgen]\nfeatures = [\"pem\", \"aws_lc_rs\", \"x509-parser\"]\nversion = \"0.14.10\"\ndefault-features = false\n\n[dev-dependencies.similar-asserts]\nversion = \"2.0.0\"\ndefault-features = false\n\n[dev-dependencies.stream_assert]\nversion = \"0.1.1\"\ndefault-features = false\n\n[dev-dependencies.tokio]\nfeatures = [\"macros\", \"rt-multi-thread\", \"sync\"]\nversion = \"1.54.1\"\ndefault-features = false\n\n[dev-dependencies.ring]\nversion = \"0.17.14\"\nfeatures = [\"wasm32_unknown_unknown_js\"]\n\n[dev-dependencies.rustls]\ndefault-features = false\nfeatures = [\"std\", \"ring\"]\nversion = \"0.23.46\"\n\n[dev-dependencies.rustls-webpki]\nversion = \"0.103.15\"\ndefault-features = false\n\n[dev-dependencies.rustls-pki-types]\nversion = \"1.15.1\"\ndefault-features = false\nfeatures = [\"alloc\", \"web\"]\n\n[lints.rust]\nrust_2018_idioms = \"warn\"\nsemicolon_in_expressions_from_macros = \"warn\"\nunused_extern_crates = \"warn\"\nunused_import_braces = \"warn\"\nunused_qualifications = \"warn\"\ntrivial_casts = \"warn\"\ntrivial_numeric_casts = \"warn\"\n\n[lints.rust.unexpected_cfgs]\nlevel = \"warn\"\ncheck-cfg = [\"cfg(tarpaulin_include)\", \"cfg(ruma_unstable_exhaustive_types)\"]\n\n[lints.clippy]\nassigning_clones = \"allow\"\nbox_default = \"allow\"\ncloned_instead_of_copied = \"warn\"\ndbg_macro = \"warn\"\ninefficient_to_string = \"warn\"\nmacro_use_imports = \"warn\"\nmanual_let_else = \"warn\"\nmut_mut = \"warn\"\nneedless_borrow = \"warn\"\nnonstandard_macro_braces = \"warn\"\nredundant_clone = \"warn\"\nsingle_range_in_vec_init = \"allow\"\nstr_to_string = \"warn\"\ntodo = \"warn\"\nunnecessary_semicolon = \"warn\"\nunused_async = \"warn\"\n",
-        "dest": "cargo/vendor/matrix-sdk-crypto",
-        "dest-filename": "Cargo.toml"
-    },
-    {
-        "type": "inline",
-        "contents": "{\"package\": null, \"files\": {}}",
-        "dest": "cargo/vendor/matrix-sdk-crypto",
+        "contents": "{\"package\": \"bd0e813e43b1fae639f7907702a3f65a963e2deac86b31ba56351469af91ba31\", \"files\": {}}",
+        "dest": "cargo/vendor/matrix-sdk-crypto-0.20.0",
         "dest-filename": ".cargo-checksum.json"
     },
     {
-        "type": "shell",
-        "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/matrix-rust-sdk-2d6248e/crates/matrix-sdk-indexeddb\" \"cargo/vendor/matrix-sdk-indexeddb\""
-        ]
+        "type": "archive",
+        "archive-type": "tar-gzip",
+        "url": "https://static.crates.io/crates/matrix-sdk-indexeddb/matrix-sdk-indexeddb-0.20.0.crate",
+        "sha256": "bbc77a521bc84677bfa8179efb3779581cb4a9cc145f01f21fb327fec334797d",
+        "dest": "cargo/vendor/matrix-sdk-indexeddb-0.20.0"
     },
     {
         "type": "inline",
-        "contents": "[package]\nname = \"matrix-sdk-indexeddb\"\nversion = \"0.19.1\"\nrepository = \"https://github.com/matrix-org/matrix-rust-sdk\"\ndescription = \"Web's IndexedDB Storage backend for matrix-sdk\"\nlicense = \"Apache-2.0\"\nedition = \"2024\"\nrust-version = \"1.96\"\n\n[package.metadata.cargo-machete]\nignored = [\"serde_bytes\"]\n\n[package.metadata.docs.rs]\nall-features = true\ndefault-target = \"wasm32-unknown-unknown\"\nrustdoc-args = [\"--cfg\", \"docsrs\", \"--generate-link-to-definition\"]\n\n[features]\ndefault = [\"e2e-encryption\", \"state-store\", \"event-cache-store\", \"media-store\"]\nevent-cache-store = [\"dep:matrix-sdk-base\", \"media-store\", \"indexed-type-serializer\"]\nmedia-store = [\"dep:matrix-sdk-base\", \"indexed-type-serializer\"]\nstate-store = [\"dep:matrix-sdk-base\", \"growable-bloom-filter\", \"safe-encode-traits\"]\ne2e-encryption = [\"dep:matrix-sdk-base\", \"dep:matrix-sdk-crypto\", \"safe-encode-serializer\"]\nsafe-encode-traits = []\nsafe-encode-serializer = [\"dep:matrix-sdk-crypto\", \"safe-encode-traits\"]\nindexed-type-serializer = [\"safe-encode-serializer\"]\ntesting = [\"matrix-sdk-crypto?/testing\"]\nexperimental-encrypted-state-events = [\"matrix-sdk-crypto?/experimental-encrypted-state-events\"]\nexperimental-push-secrets = [\"matrix-sdk-crypto?/experimental-push-secrets\"]\n\n[dependencies]\nhkdf = \"0.13.0\"\nsha2 = \"0.11.0\"\nzeroize = \"1.9.0\"\n\n[dependencies.async-trait]\nversion = \"0.1.92\"\ndefault-features = false\n\n[dependencies.base64]\nversion = \"0.23.1\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dependencies.futures-util]\nversion = \"0.3.34\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dependencies.gloo-utils]\nversion = \"0.3.0\"\ndefault-features = false\nfeatures = [\"serde\"]\n\n[dependencies.growable-bloom-filter]\noptional = true\nversion = \"2.1.1\"\ndefault-features = false\n\n[dependencies.indexed_db_futures]\nfeatures = [\"serde\", \"cursors\", \"indices\", \"streams\"]\nversion = \"0.7.0\"\npackage = \"matrix_indexed_db_futures\"\ndefault-features = false\n\n[dependencies.js-sys]\nversion = \"0.3.105\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dependencies.matrix-sdk-base]\nfeatures = [\"js\"]\noptional = true\npath = \"crates/matrix-sdk-base\"\nversion = \"0.19.1\"\n\n[dependencies.matrix-sdk-crypto]\nfeatures = [\"js\"]\noptional = true\npath = \"crates/matrix-sdk-crypto\"\nversion = \"0.19.1\"\n\n[dependencies.matrix-sdk-store-encryption]\npath = \"crates/matrix-sdk-store-encryption\"\nversion = \"0.19.1\"\n\n[dependencies.rmp-serde]\nversion = \"1.3.1\"\ndefault-features = false\n\n[dependencies.ruma]\ngit = \"https://github.com/ruma/ruma\"\nrev = \"f99fc5c53a7ee3057a9203f76a0ad12839d67be6\"\nfeatures = [\"client-api-c\", \"compat-unset-avatar\", \"compat-upload-signatures\", \"compat-arbitrary-length-ids\", \"compat-tag-info\", \"compat-encrypted-stickers\", \"compat-lax-room-create-deser\", \"compat-lax-room-topic-deser\", \"unstable-msc1763\", \"unstable-msc3230\", \"unstable-msc3401\", \"unstable-msc3417\", \"unstable-msc3488\", \"unstable-msc3489\", \"unstable-msc4075\", \"unstable-msc4140\", \"unstable-msc4143\", \"unstable-msc4171\", \"unstable-msc4195\", \"unstable-msc4278\", \"unstable-msc4286\", \"unstable-msc4306\", \"unstable-msc4308\", \"unstable-msc4310\", \"unstable-msc4388\"]\n\n[dependencies.serde]\nversion = \"1.0.229\"\ndefault-features = false\nfeatures = [\"std\", \"rc\", \"derive\"]\n\n[dependencies.serde_bytes]\nversion = \"0.11.19\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dependencies.serde-wasm-bindgen]\nversion = \"0.6.5\"\ndefault-features = false\n\n[dependencies.serde_json]\nversion = \"1.0.151\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dependencies.thiserror]\nversion = \"2.0.20\"\ndefault-features = false\n\n[dependencies.tokio]\nversion = \"1.54.1\"\ndefault-features = false\nfeatures = [\"sync\"]\n\n[dependencies.tracing]\nversion = \"0.1.44\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dependencies.uuid]\nfeatures = [\"js\", \"serde\", \"v4\"]\nversion = \"1.26.1\"\ndefault-features = false\n\n[dependencies.wasm-bindgen]\nversion = \"0.2.128\"\ndefault-features = false\n\n[dependencies.web-sys]\nfeatures = [\"IdbKeyRange\"]\nversion = \"0.3.105\"\ndefault-features = false\n\n[target.\"cfg(target_family = \\\"wasm\\\")\".dependencies.getrandom]\nfeatures = [\"wasm_js\"]\nversion = \"0.4.3\"\ndefault-features = false\n\n[dev-dependencies]\nstrass = \"0.2.0\"\nrand = \"0.10.2\"\n\n[dev-dependencies.assert_matches]\nversion = \"1.5.0\"\ndefault-features = false\n\n[dev-dependencies.gloo-timers]\nfeatures = [\"futures\"]\nversion = \"0.4.0\"\ndefault-features = false\n\n[dev-dependencies.matrix-sdk-base]\nfeatures = [\"testing\"]\npath = \"crates/matrix-sdk-base\"\nversion = \"0.19.1\"\n\n[dev-dependencies.matrix-sdk-common]\nfeatures = [\"js\"]\npath = \"crates/matrix-sdk-common\"\nversion = \"0.19.1\"\n\n[dev-dependencies.matrix-sdk-crypto]\nfeatures = [\"js\", \"testing\"]\npath = \"crates/matrix-sdk-crypto\"\nversion = \"0.19.1\"\n\n[dev-dependencies.matrix-sdk-test]\npath = \"testing/matrix-sdk-test\"\nversion = \"0.19.1\"\n\n[dev-dependencies.tracing-subscriber]\nfeatures = [\"registry\", \"tracing-log\", \"std\", \"smallvec\", \"fmt\"]\nversion = \"0.3.23\"\ndefault-features = false\n\n[dev-dependencies.wasm-bindgen-test]\nversion = \"0.3.78\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dev-dependencies.web-sys]\nfeatures = [\"IdbKeyRange\", \"Window\", \"Performance\"]\nversion = \"0.3.105\"\ndefault-features = false\n\n[lints.rust]\nrust_2018_idioms = \"warn\"\nsemicolon_in_expressions_from_macros = \"warn\"\nunused_extern_crates = \"warn\"\nunused_import_braces = \"warn\"\nunused_qualifications = \"warn\"\ntrivial_casts = \"warn\"\ntrivial_numeric_casts = \"warn\"\n\n[lints.rust.unexpected_cfgs]\nlevel = \"warn\"\ncheck-cfg = [\"cfg(tarpaulin_include)\", \"cfg(ruma_unstable_exhaustive_types)\"]\n\n[lints.clippy]\nassigning_clones = \"allow\"\nbox_default = \"allow\"\ncloned_instead_of_copied = \"warn\"\ndbg_macro = \"warn\"\ninefficient_to_string = \"warn\"\nmacro_use_imports = \"warn\"\nmanual_let_else = \"warn\"\nmut_mut = \"warn\"\nneedless_borrow = \"warn\"\nnonstandard_macro_braces = \"warn\"\nredundant_clone = \"warn\"\nsingle_range_in_vec_init = \"allow\"\nstr_to_string = \"warn\"\ntodo = \"warn\"\nunnecessary_semicolon = \"warn\"\nunused_async = \"warn\"\n",
-        "dest": "cargo/vendor/matrix-sdk-indexeddb",
-        "dest-filename": "Cargo.toml"
-    },
-    {
-        "type": "inline",
-        "contents": "{\"package\": null, \"files\": {}}",
-        "dest": "cargo/vendor/matrix-sdk-indexeddb",
+        "contents": "{\"package\": \"bbc77a521bc84677bfa8179efb3779581cb4a9cc145f01f21fb327fec334797d\", \"files\": {}}",
+        "dest": "cargo/vendor/matrix-sdk-indexeddb-0.20.0",
         "dest-filename": ".cargo-checksum.json"
     },
     {
-        "type": "shell",
-        "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/matrix-rust-sdk-2d6248e/crates/matrix-sdk-qrcode\" \"cargo/vendor/matrix-sdk-qrcode\""
-        ]
+        "type": "archive",
+        "archive-type": "tar-gzip",
+        "url": "https://static.crates.io/crates/matrix-sdk-qrcode/matrix-sdk-qrcode-0.20.0.crate",
+        "sha256": "3c9dba76eeb8331f2d5ed9606a9643967dd526b1ade303a733d2849f3f478d65",
+        "dest": "cargo/vendor/matrix-sdk-qrcode-0.20.0"
     },
     {
         "type": "inline",
-        "contents": "[package]\nname = \"matrix-sdk-qrcode\"\ndescription = \"Library to encode and decode QR codes for interactive verifications in Matrix land\"\nversion = \"0.19.1\"\nauthors = [\"Damir Jeli\u0107 <poljar@termina.org.uk>\"]\nedition = \"2024\"\nkeywords = [\"matrix\", \"chat\", \"messaging\", \"ruma\", \"nio\"]\nlicense = \"Apache-2.0\"\nrust-version = \"1.96\"\nrepository = \"https://github.com/matrix-org/matrix-rust-sdk\"\n\n[package.metadata.docs.rs]\nall-features = true\nrustdoc-args = [\"--cfg\", \"docsrs\", \"--generate-link-to-definition\"]\n\n[features]\njs = [\"vodozemac/wasm_js\"]\n\n[dependencies.byteorder]\nversion = \"1.5.0\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dependencies.qrcode]\nversion = \"0.14.1\"\ndefault-features = false\n\n[dependencies.ruma]\ngit = \"https://github.com/ruma/ruma\"\nrev = \"f99fc5c53a7ee3057a9203f76a0ad12839d67be6\"\nfeatures = [\"client-api-c\", \"compat-unset-avatar\", \"compat-upload-signatures\", \"compat-arbitrary-length-ids\", \"compat-tag-info\", \"compat-encrypted-stickers\", \"compat-lax-room-create-deser\", \"compat-lax-room-topic-deser\", \"unstable-msc1763\", \"unstable-msc3230\", \"unstable-msc3401\", \"unstable-msc3417\", \"unstable-msc3488\", \"unstable-msc3489\", \"unstable-msc4075\", \"unstable-msc4140\", \"unstable-msc4143\", \"unstable-msc4171\", \"unstable-msc4195\", \"unstable-msc4278\", \"unstable-msc4286\", \"unstable-msc4306\", \"unstable-msc4308\", \"unstable-msc4310\", \"unstable-msc4388\"]\n\n[dependencies.thiserror]\nversion = \"2.0.20\"\ndefault-features = false\n\n[dependencies.vodozemac]\nversion = \"0.11.1\"\nfeatures = [\"insecure-pk-encryption\", \"experimental-session-config\"]\n\n[dev-dependencies.image]\nversion = \"0.25.10\"\ndefault-features = false\n\n[dev-dependencies.qrcode]\nversion = \"0.14.1\"\ndefault-features = false\nfeatures = [\"image\"]\n\n[lints.rust]\nrust_2018_idioms = \"warn\"\nsemicolon_in_expressions_from_macros = \"warn\"\nunused_extern_crates = \"warn\"\nunused_import_braces = \"warn\"\nunused_qualifications = \"warn\"\ntrivial_casts = \"warn\"\ntrivial_numeric_casts = \"warn\"\n\n[lints.rust.unexpected_cfgs]\nlevel = \"warn\"\ncheck-cfg = [\"cfg(tarpaulin_include)\", \"cfg(ruma_unstable_exhaustive_types)\"]\n\n[lints.clippy]\nassigning_clones = \"allow\"\nbox_default = \"allow\"\ncloned_instead_of_copied = \"warn\"\ndbg_macro = \"warn\"\ninefficient_to_string = \"warn\"\nmacro_use_imports = \"warn\"\nmanual_let_else = \"warn\"\nmut_mut = \"warn\"\nneedless_borrow = \"warn\"\nnonstandard_macro_braces = \"warn\"\nredundant_clone = \"warn\"\nsingle_range_in_vec_init = \"allow\"\nstr_to_string = \"warn\"\ntodo = \"warn\"\nunnecessary_semicolon = \"warn\"\nunused_async = \"warn\"\n",
-        "dest": "cargo/vendor/matrix-sdk-qrcode",
-        "dest-filename": "Cargo.toml"
-    },
-    {
-        "type": "inline",
-        "contents": "{\"package\": null, \"files\": {}}",
-        "dest": "cargo/vendor/matrix-sdk-qrcode",
+        "contents": "{\"package\": \"3c9dba76eeb8331f2d5ed9606a9643967dd526b1ade303a733d2849f3f478d65\", \"files\": {}}",
+        "dest": "cargo/vendor/matrix-sdk-qrcode-0.20.0",
         "dest-filename": ".cargo-checksum.json"
     },
     {
-        "type": "shell",
-        "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/matrix-rust-sdk-2d6248e/crates/matrix-sdk-sqlite\" \"cargo/vendor/matrix-sdk-sqlite\""
-        ]
+        "type": "archive",
+        "archive-type": "tar-gzip",
+        "url": "https://static.crates.io/crates/matrix-sdk-sqlite/matrix-sdk-sqlite-0.20.0.crate",
+        "sha256": "e81a34018055086a255e208ed861d0421ae9136685ecc1912fabcef33caaed4a",
+        "dest": "cargo/vendor/matrix-sdk-sqlite-0.20.0"
     },
     {
         "type": "inline",
-        "contents": "[package]\nname = \"matrix-sdk-sqlite\"\nversion = \"0.19.1\"\nedition = \"2024\"\nrepository = \"https://github.com/matrix-org/matrix-rust-sdk\"\ndescription = \"Sqlite storage backend for matrix-sdk\"\nlicense = \"Apache-2.0\"\nrust-version = \"1.96\"\n\n[package.metadata.docs.rs]\nrustdoc-args = [\"--generate-link-to-definition\"]\n\n[features]\ndefault = [\"state-store\", \"event-cache-store\", \"media-store\"]\ntesting = [\"matrix-sdk-crypto?/testing\"]\nbundled = [\"rusqlite/bundled\"]\ncrypto-store = [\"dep:matrix-sdk-base\", \"dep:matrix-sdk-crypto\"]\nevent-cache-store = [\"dep:matrix-sdk-base\"]\nmedia-store = [\"dep:matrix-sdk-base\"]\nstate-store = [\"dep:matrix-sdk-base\"]\nuniffi = [\"dep:uniffi\"]\nexperimental-encrypted-state-events = [\"matrix-sdk-crypto?/experimental-encrypted-state-events\"]\nexperimental-push-secrets = [\"matrix-sdk-crypto?/experimental-push-secrets\"]\n\n[dependencies]\nzeroize = \"1.9.0\"\n\n[dependencies.as_variant]\nversion = \"1.3.0\"\ndefault-features = false\n\n[dependencies.async-trait]\nversion = \"0.1.92\"\ndefault-features = false\n\n[dependencies.base64]\nversion = \"0.23.1\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dependencies.deadpool]\nversion = \"0.13\"\ndefault-features = false\nfeatures = [\"managed\", \"rt_tokio_1\"]\n\n[dependencies.deadpool-sync]\nversion = \"0.2\"\ndefault-features = false\n\n[dependencies.itertools]\nversion = \"0.15.0\"\ndefault-features = false\nfeatures = [\"use_std\"]\n\n[dependencies.matrix-sdk-base]\noptional = true\npath = \"crates/matrix-sdk-base\"\nversion = \"0.19.1\"\n\n[dependencies.matrix-sdk-crypto]\noptional = true\npath = \"crates/matrix-sdk-crypto\"\nversion = \"0.19.1\"\n\n[dependencies.matrix-sdk-store-encryption]\npath = \"crates/matrix-sdk-store-encryption\"\nversion = \"0.19.1\"\n\n[dependencies.num_cpus]\nversion = \"1.17.0\"\ndefault-features = false\n\n[dependencies.rmp-serde]\nversion = \"1.3.1\"\ndefault-features = false\n\n[dependencies.ruma]\ngit = \"https://github.com/ruma/ruma\"\nrev = \"f99fc5c53a7ee3057a9203f76a0ad12839d67be6\"\nfeatures = [\"client-api-c\", \"compat-unset-avatar\", \"compat-upload-signatures\", \"compat-arbitrary-length-ids\", \"compat-tag-info\", \"compat-encrypted-stickers\", \"compat-lax-room-create-deser\", \"compat-lax-room-topic-deser\", \"unstable-msc1763\", \"unstable-msc3230\", \"unstable-msc3401\", \"unstable-msc3417\", \"unstable-msc3488\", \"unstable-msc3489\", \"unstable-msc4075\", \"unstable-msc4140\", \"unstable-msc4143\", \"unstable-msc4171\", \"unstable-msc4195\", \"unstable-msc4278\", \"unstable-msc4286\", \"unstable-msc4306\", \"unstable-msc4308\", \"unstable-msc4310\", \"unstable-msc4388\"]\n\n[dependencies.rusqlite]\nversion = \"0.40.2\"\ndefault-features = false\nfeatures = [\"limits\", \"fallible_uint\", \"cache\"]\n\n[dependencies.serde]\nversion = \"1.0.229\"\ndefault-features = false\nfeatures = [\"std\", \"rc\", \"derive\"]\n\n[dependencies.serde_json]\nversion = \"1.0.151\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dependencies.serde_path_to_error]\nversion = \"0.1.20\"\ndefault-features = false\n\n[dependencies.thiserror]\nversion = \"2.0.20\"\ndefault-features = false\n\n[dependencies.tokio]\nfeatures = [\"fs\", \"rt\", \"sync\"]\nversion = \"1.54.1\"\ndefault-features = false\n\n[dependencies.tracing]\nversion = \"0.1.44\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dependencies.uniffi]\noptional = true\nversion = \"0.32.1\"\ndefault-features = false\nfeatures = [\"cargo-metadata\"]\n\n[dependencies.vodozemac]\nversion = \"0.11.1\"\nfeatures = [\"insecure-pk-encryption\", \"experimental-session-config\"]\n\n[dev-dependencies]\nglob = \"0.3.4\"\n\n[dev-dependencies.assert_matches]\nversion = \"1.5.0\"\ndefault-features = false\n\n[dev-dependencies.matrix-sdk-base]\nfeatures = [\"testing\"]\npath = \"crates/matrix-sdk-base\"\nversion = \"0.19.1\"\n\n[dev-dependencies.matrix-sdk-common]\npath = \"crates/matrix-sdk-common\"\nversion = \"0.19.1\"\n\n[dev-dependencies.matrix-sdk-crypto]\nfeatures = [\"testing\"]\npath = \"crates/matrix-sdk-crypto\"\nversion = \"0.19.1\"\n\n[dev-dependencies.matrix-sdk-test]\npath = \"testing/matrix-sdk-test\"\nversion = \"0.19.1\"\n\n[dev-dependencies.matrix-sdk-test-utils]\npath = \"testing/matrix-sdk-test-utils\"\nversion = \"0.19.1\"\n\n[dev-dependencies.similar-asserts]\nversion = \"2.0.0\"\ndefault-features = false\n\n[dev-dependencies.tempfile]\nversion = \"3.27.0\"\ndefault-features = false\n\n[dev-dependencies.tokio]\nfeatures = [\"rt-multi-thread\", \"macros\", \"sync\"]\nversion = \"1.54.1\"\ndefault-features = false\n\n[lints.rust]\nrust_2018_idioms = \"warn\"\nsemicolon_in_expressions_from_macros = \"warn\"\nunused_extern_crates = \"warn\"\nunused_import_braces = \"warn\"\nunused_qualifications = \"warn\"\ntrivial_casts = \"warn\"\ntrivial_numeric_casts = \"warn\"\n\n[lints.rust.unexpected_cfgs]\nlevel = \"warn\"\ncheck-cfg = [\"cfg(tarpaulin_include)\", \"cfg(ruma_unstable_exhaustive_types)\"]\n\n[lints.clippy]\nassigning_clones = \"allow\"\nbox_default = \"allow\"\ncloned_instead_of_copied = \"warn\"\ndbg_macro = \"warn\"\ninefficient_to_string = \"warn\"\nmacro_use_imports = \"warn\"\nmanual_let_else = \"warn\"\nmut_mut = \"warn\"\nneedless_borrow = \"warn\"\nnonstandard_macro_braces = \"warn\"\nredundant_clone = \"warn\"\nsingle_range_in_vec_init = \"allow\"\nstr_to_string = \"warn\"\ntodo = \"warn\"\nunnecessary_semicolon = \"warn\"\nunused_async = \"warn\"\n",
-        "dest": "cargo/vendor/matrix-sdk-sqlite",
-        "dest-filename": "Cargo.toml"
-    },
-    {
-        "type": "inline",
-        "contents": "{\"package\": null, \"files\": {}}",
-        "dest": "cargo/vendor/matrix-sdk-sqlite",
+        "contents": "{\"package\": \"e81a34018055086a255e208ed861d0421ae9136685ecc1912fabcef33caaed4a\", \"files\": {}}",
+        "dest": "cargo/vendor/matrix-sdk-sqlite-0.20.0",
         "dest-filename": ".cargo-checksum.json"
     },
     {
-        "type": "shell",
-        "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/matrix-rust-sdk-2d6248e/crates/matrix-sdk-store-encryption\" \"cargo/vendor/matrix-sdk-store-encryption\""
-        ]
+        "type": "archive",
+        "archive-type": "tar-gzip",
+        "url": "https://static.crates.io/crates/matrix-sdk-store-encryption/matrix-sdk-store-encryption-0.20.0.crate",
+        "sha256": "9c6256e813d24ef0dfc9a741972afd813812c57b050046f85134253c81375f53",
+        "dest": "cargo/vendor/matrix-sdk-store-encryption-0.20.0"
     },
     {
         "type": "inline",
-        "contents": "[package]\nname = \"matrix-sdk-store-encryption\"\nversion = \"0.19.1\"\nedition = \"2024\"\ndescription = \"Helpers for encrypted storage keys for the Matrix SDK\"\nrepository = \"https://github.com/matrix-org/matrix-rust-sdk\"\nlicense = \"Apache-2.0\"\nrust-version = \"1.96\"\n\n[package.metadata.docs.rs]\nrustdoc-args = [\"--cfg\", \"docsrs\", \"--generate-link-to-definition\"]\n\n[package.metadata.cargo-machete]\nignored = [\"getrandom\", \"getrandom_0_2\", \"serde_bytes\"]\n\n[features]\njs = [\"dep:getrandom\", \"getrandom?/wasm_js\"]\n\n[dependencies]\nhkdf = \"0.13.0\"\nhmac = \"0.13.0\"\nserde_bytes = \"0.11\"\nsha2 = \"0.11.0\"\n\n[dependencies.base64]\nversion = \"0.23.1\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dependencies.blake3]\nversion = \"1.8.7\"\ndefault-features = false\n\n[dependencies.chacha20poly1305]\nversion = \"0.11.0\"\ndefault-features = false\nfeatures = [\"alloc\"]\n\n[dependencies.getrandom]\noptional = true\nversion = \"0.4.3\"\ndefault-features = false\n\n[dependencies.pbkdf2]\nversion = \"0.13.0\"\ndefault-features = false\n\n[dependencies.rand]\nfeatures = [\"thread_rng\"]\nversion = \"0.10.2\"\n\n[dependencies.rmp-serde]\nversion = \"1.3.1\"\ndefault-features = false\n\n[dependencies.serde]\nfeatures = [\"derive\", \"std\", \"rc\", \"derive\"]\nversion = \"1.0.229\"\ndefault-features = false\n\n[dependencies.serde_json]\nversion = \"1.0.151\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dependencies.thiserror]\nversion = \"2.0.20\"\ndefault-features = false\n\n[dependencies.zeroize]\nfeatures = [\"zeroize_derive\"]\nversion = \"1.9.0\"\n\n[dev-dependencies.anyhow]\nversion = \"1.0.104\"\ndefault-features = false\n\n[lints.rust]\nrust_2018_idioms = \"warn\"\nsemicolon_in_expressions_from_macros = \"warn\"\nunused_extern_crates = \"warn\"\nunused_import_braces = \"warn\"\nunused_qualifications = \"warn\"\ntrivial_casts = \"warn\"\ntrivial_numeric_casts = \"warn\"\n\n[lints.rust.unexpected_cfgs]\nlevel = \"warn\"\ncheck-cfg = [\"cfg(tarpaulin_include)\", \"cfg(ruma_unstable_exhaustive_types)\"]\n\n[lints.clippy]\nassigning_clones = \"allow\"\nbox_default = \"allow\"\ncloned_instead_of_copied = \"warn\"\ndbg_macro = \"warn\"\ninefficient_to_string = \"warn\"\nmacro_use_imports = \"warn\"\nmanual_let_else = \"warn\"\nmut_mut = \"warn\"\nneedless_borrow = \"warn\"\nnonstandard_macro_braces = \"warn\"\nredundant_clone = \"warn\"\nsingle_range_in_vec_init = \"allow\"\nstr_to_string = \"warn\"\ntodo = \"warn\"\nunnecessary_semicolon = \"warn\"\nunused_async = \"warn\"\n",
-        "dest": "cargo/vendor/matrix-sdk-store-encryption",
-        "dest-filename": "Cargo.toml"
-    },
-    {
-        "type": "inline",
-        "contents": "{\"package\": null, \"files\": {}}",
-        "dest": "cargo/vendor/matrix-sdk-store-encryption",
+        "contents": "{\"package\": \"9c6256e813d24ef0dfc9a741972afd813812c57b050046f85134253c81375f53\", \"files\": {}}",
+        "dest": "cargo/vendor/matrix-sdk-store-encryption-0.20.0",
         "dest-filename": ".cargo-checksum.json"
     },
     {
-        "type": "shell",
-        "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/matrix-rust-sdk-2d6248e/crates/matrix-sdk-ui\" \"cargo/vendor/matrix-sdk-ui\""
-        ]
+        "type": "archive",
+        "archive-type": "tar-gzip",
+        "url": "https://static.crates.io/crates/matrix-sdk-ui/matrix-sdk-ui-0.20.0.crate",
+        "sha256": "2de4c2f1f9c2c72714ef6cb1667bf516bf297e3ddda0db97a13d96ce17785907",
+        "dest": "cargo/vendor/matrix-sdk-ui-0.20.0"
     },
     {
         "type": "inline",
-        "contents": "[package]\nname = \"matrix-sdk-ui\"\ndescription = \"GUI-centric utilities on top of matrix-rust-sdk (experimental).\"\nversion = \"0.19.1\"\nedition = \"2024\"\nrepository = \"https://github.com/matrix-org/matrix-rust-sdk\"\nlicense = \"Apache-2.0\"\nrust-version = \"1.96\"\n\n[package.metadata.docs.rs]\nrustdoc-args = [\"--generate-link-to-definition\"]\n\n[features]\ndefault = [\"rustls-aws-lc-rs\"]\njs = [\"matrix-sdk/js\"]\nuniffi = [\"dep:uniffi\", \"matrix-sdk/uniffi\", \"matrix-sdk-base/uniffi\", \"ruma/unstable-uniffi\"]\nrustls-aws-lc-rs = [\"matrix-sdk/rustls-aws-lc-rs\"]\nunstable-msc3956 = [\"ruma/unstable-msc3956\"]\nunstable-msc4274 = [\"matrix-sdk/unstable-msc4274\"]\nunstable-msc4354 = [\"matrix-sdk/unstable-msc4354\"]\nunstable-msc4426 = [\"matrix-sdk/unstable-msc4426\"]\nexperimental-search = [\"matrix-sdk/experimental-search\"]\nexperimental-encrypted-state-events = [\"matrix-sdk-base/experimental-encrypted-state-events\", \"ruma/unstable-msc4362\"]\n\n[dependencies.as_variant]\nversion = \"1.3.0\"\ndefault-features = false\n\n[dependencies.async-rx]\nfeatures = [\"alloc\"]\nversion = \"0.2.1\"\ndefault-features = false\n\n[dependencies.async-stream]\nversion = \"0.3.6\"\ndefault-features = false\n\n[dependencies.async_cell]\nversion = \"0.2.3\"\ndefault-features = false\n\n[dependencies.bitflags]\nversion = \"2.13.2\"\ndefault-features = false\n\n[dependencies.chrono]\nversion = \"0.4.45\"\ndefault-features = false\nfeatures = [\"clock\", \"std\", \"oldtime\", \"wasmbind\"]\n\n[dependencies.emojis]\nversion = \"0.9.0\"\ndefault-features = false\n\n[dependencies.eyeball]\nversion = \"0.8.8\"\ndefault-features = false\nfeatures = [\"tracing\"]\n\n[dependencies.eyeball-im]\nversion = \"0.9.1\"\ndefault-features = false\nfeatures = [\"tracing\"]\n\n[dependencies.eyeball-im-util]\nversion = \"0.11.0\"\ndefault-features = false\n\n[dependencies.futures-core]\nversion = \"0.3.34\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dependencies.futures-util]\nversion = \"0.3.34\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dependencies.fuzzy-matcher]\nversion = \"0.3.7\"\ndefault-features = false\n\n[dependencies.growable-bloom-filter]\nversion = \"2.1.1\"\ndefault-features = false\n\n[dependencies.imbl]\nfeatures = [\"serde\"]\nversion = \"7.0.2\"\ndefault-features = false\n\n[dependencies.indexmap]\nversion = \"2.14.2\"\ndefault-features = false\n\n[dependencies.itertools]\nversion = \"0.15.0\"\ndefault-features = false\nfeatures = [\"use_std\"]\n\n[dependencies.matrix-sdk]\nfeatures = [\"e2e-encryption\"]\npath = \"crates/matrix-sdk\"\nversion = \"0.19.1\"\ndefault-features = false\n\n[dependencies.matrix-sdk-base]\npath = \"crates/matrix-sdk-base\"\nversion = \"0.19.1\"\n\n[dependencies.matrix-sdk-common]\npath = \"crates/matrix-sdk-common\"\nversion = \"0.19.1\"\n\n[dependencies.mime]\nversion = \"0.3.17\"\ndefault-features = false\n\n[dependencies.pin-project-lite]\nversion = \"0.2.17\"\ndefault-features = false\n\n[dependencies.ruma]\nfeatures = [\"html\", \"unstable-msc3381\", \"client-api-c\", \"compat-unset-avatar\", \"compat-upload-signatures\", \"compat-arbitrary-length-ids\", \"compat-tag-info\", \"compat-encrypted-stickers\", \"compat-lax-room-create-deser\", \"compat-lax-room-topic-deser\", \"unstable-msc1763\", \"unstable-msc3230\", \"unstable-msc3401\", \"unstable-msc3417\", \"unstable-msc3488\", \"unstable-msc3489\", \"unstable-msc4075\", \"unstable-msc4140\", \"unstable-msc4143\", \"unstable-msc4171\", \"unstable-msc4195\", \"unstable-msc4278\", \"unstable-msc4286\", \"unstable-msc4306\", \"unstable-msc4308\", \"unstable-msc4310\", \"unstable-msc4388\"]\ngit = \"https://github.com/ruma/ruma\"\nrev = \"f99fc5c53a7ee3057a9203f76a0ad12839d67be6\"\n\n[dependencies.serde]\nversion = \"1.0.229\"\ndefault-features = false\nfeatures = [\"std\", \"rc\", \"derive\"]\n\n[dependencies.serde_json]\nversion = \"1.0.151\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dependencies.thiserror]\nversion = \"2.0.20\"\ndefault-features = false\n\n[dependencies.tokio]\nversion = \"1.54.1\"\ndefault-features = false\nfeatures = [\"sync\"]\n\n[dependencies.tokio-stream]\nfeatures = [\"sync\"]\nversion = \"0.1.19\"\ndefault-features = false\n\n[dependencies.tracing]\nfeatures = [\"attributes\", \"std\"]\nversion = \"0.1.44\"\ndefault-features = false\n\n[dependencies.unicode-normalization]\nversion = \"0.1.25\"\ndefault-features = false\n\n[dependencies.unicode-segmentation]\nversion = \"1.13.3\"\ndefault-features = false\n\n[dependencies.uniffi]\noptional = true\nversion = \"0.32.1\"\ndefault-features = false\nfeatures = [\"cargo-metadata\"]\n\n[dev-dependencies]\nstrass = \"0.2.0\"\n\n[dev-dependencies.anyhow]\nversion = \"1.0.104\"\ndefault-features = false\n\n[dev-dependencies.assert-json-diff]\nversion = \"2.0.2\"\ndefault-features = false\n\n[dev-dependencies.assert_matches]\nversion = \"1.5.0\"\ndefault-features = false\n\n[dev-dependencies.eyeball-im-util]\nversion = \"0.11.0\"\ndefault-features = false\n\n[dev-dependencies.matrix-sdk]\nfeatures = [\"testing\", \"sqlite\", \"rustls-aws-lc-rs\"]\npath = \"crates/matrix-sdk\"\nversion = \"0.19.1\"\ndefault-features = false\n\n[dev-dependencies.matrix-sdk-test]\npath = \"testing/matrix-sdk-test\"\nversion = \"0.19.1\"\n\n[dev-dependencies.matrix-sdk-test-utils]\npath = \"testing/matrix-sdk-test-utils\"\nversion = \"0.19.1\"\n\n[dev-dependencies.proptest]\nversion = \"1.11.0\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dev-dependencies.stream_assert]\nversion = \"0.1.1\"\ndefault-features = false\n\n[dev-dependencies.tempfile]\nversion = \"3.27.0\"\ndefault-features = false\n\n[dev-dependencies.url]\nversion = \"2.5.8\"\ndefault-features = false\n\n[dev-dependencies.wiremock]\nversion = \"0.6.5\"\ndefault-features = false\n\n[lints.rust]\nrust_2018_idioms = \"warn\"\nsemicolon_in_expressions_from_macros = \"warn\"\nunused_extern_crates = \"warn\"\nunused_import_braces = \"warn\"\nunused_qualifications = \"warn\"\ntrivial_casts = \"warn\"\ntrivial_numeric_casts = \"warn\"\n\n[lints.rust.unexpected_cfgs]\nlevel = \"warn\"\ncheck-cfg = [\"cfg(tarpaulin_include)\", \"cfg(ruma_unstable_exhaustive_types)\"]\n\n[lints.clippy]\nassigning_clones = \"allow\"\nbox_default = \"allow\"\ncloned_instead_of_copied = \"warn\"\ndbg_macro = \"warn\"\ninefficient_to_string = \"warn\"\nmacro_use_imports = \"warn\"\nmanual_let_else = \"warn\"\nmut_mut = \"warn\"\nneedless_borrow = \"warn\"\nnonstandard_macro_braces = \"warn\"\nredundant_clone = \"warn\"\nsingle_range_in_vec_init = \"allow\"\nstr_to_string = \"warn\"\ntodo = \"warn\"\nunnecessary_semicolon = \"warn\"\nunused_async = \"warn\"\n",
-        "dest": "cargo/vendor/matrix-sdk-ui",
-        "dest-filename": "Cargo.toml"
-    },
-    {
-        "type": "inline",
-        "contents": "{\"package\": null, \"files\": {}}",
-        "dest": "cargo/vendor/matrix-sdk-ui",
+        "contents": "{\"package\": \"2de4c2f1f9c2c72714ef6cb1667bf516bf297e3ddda0db97a13d96ce17785907\", \"files\": {}}",
+        "dest": "cargo/vendor/matrix-sdk-ui-0.20.0",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -3712,14 +3681,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/mio/mio-1.2.4.crate",
-        "sha256": "1788edb87fdc09c7e26304471e2f5be8cdefb1b6930d6e3985fc02ff53bf86ee",
-        "dest": "cargo/vendor/mio-1.2.4"
+        "url": "https://static.crates.io/crates/mio/mio-1.2.5.crate",
+        "sha256": "20521a903f02b0a573cd6840e9d0a5a0cc043d361fe924092cd70f8556cc9c4a",
+        "dest": "cargo/vendor/mio-1.2.5"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"1788edb87fdc09c7e26304471e2f5be8cdefb1b6930d6e3985fc02ff53bf86ee\", \"files\": {}}",
-        "dest": "cargo/vendor/mio-1.2.4",
+        "contents": "{\"package\": \"20521a903f02b0a573cd6840e9d0a5a0cc043d361fe924092cd70f8556cc9c4a\", \"files\": {}}",
+        "dest": "cargo/vendor/mio-1.2.5",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -3972,14 +3941,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/oo7/oo7-0.7.0.crate",
-        "sha256": "dcdb85efa0c7d561dda91c7b9dd81564c63a0e875c6590663dc1972867b1e335",
-        "dest": "cargo/vendor/oo7-0.7.0"
+        "url": "https://static.crates.io/crates/oo7/oo7-0.7.3.crate",
+        "sha256": "3ec8290d90d67eebc9b4cbd26536f222c52a4ef99c449ee4d462057e70af2fc8",
+        "dest": "cargo/vendor/oo7-0.7.3"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"dcdb85efa0c7d561dda91c7b9dd81564c63a0e875c6590663dc1972867b1e335\", \"files\": {}}",
-        "dest": "cargo/vendor/oo7-0.7.0",
+        "contents": "{\"package\": \"3ec8290d90d67eebc9b4cbd26536f222c52a4ef99c449ee4d462057e70af2fc8\", \"files\": {}}",
+        "dest": "cargo/vendor/oo7-0.7.3",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -4037,14 +4006,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/pango-sys/pango-sys-0.22.9.crate",
-        "sha256": "ca02d64761b74d56cdd4b437db6d73dc95e6c0d40f27e1c707952c0f09052948",
-        "dest": "cargo/vendor/pango-sys-0.22.9"
+        "url": "https://static.crates.io/crates/pango-sys/pango-sys-0.22.11.crate",
+        "sha256": "dd6be7bdb6cde4c49703315c1818a14382ce500dce57179a8d05f1c5efe4955f",
+        "dest": "cargo/vendor/pango-sys-0.22.11"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"ca02d64761b74d56cdd4b437db6d73dc95e6c0d40f27e1c707952c0f09052948\", \"files\": {}}",
-        "dest": "cargo/vendor/pango-sys-0.22.9",
+        "contents": "{\"package\": \"dd6be7bdb6cde4c49703315c1818a14382ce500dce57179a8d05f1c5efe4955f\", \"files\": {}}",
+        "dest": "cargo/vendor/pango-sys-0.22.11",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -4232,14 +4201,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/pin-project-lite/pin-project-lite-0.2.17.crate",
-        "sha256": "a89322df9ebe1c1578d689c92318e070967d1042b512afbe49518723f4e6d5cd",
-        "dest": "cargo/vendor/pin-project-lite-0.2.17"
+        "url": "https://static.crates.io/crates/pin-project-lite/pin-project-lite-0.2.18.crate",
+        "sha256": "c938015719552d665fd0553b90d96cd7ff58e83e4c061ca99e6bb78865a72752",
+        "dest": "cargo/vendor/pin-project-lite-0.2.18"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"a89322df9ebe1c1578d689c92318e070967d1042b512afbe49518723f4e6d5cd\", \"files\": {}}",
-        "dest": "cargo/vendor/pin-project-lite-0.2.17",
+        "contents": "{\"package\": \"c938015719552d665fd0553b90d96cd7ff58e83e4c061ca99e6bb78865a72752\", \"files\": {}}",
+        "dest": "cargo/vendor/pin-project-lite-0.2.18",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -4279,6 +4248,32 @@
         "type": "inline",
         "contents": "{\"package\": \"6e2d0073b297041425c7c3df6eb4792d598a15323fe63346852b092eca02904c\", \"files\": {}}",
         "dest": "cargo/vendor/poly1305-0.9.1",
+        "dest-filename": ".cargo-checksum.json"
+    },
+    {
+        "type": "archive",
+        "archive-type": "tar-gzip",
+        "url": "https://static.crates.io/crates/portable-atomic/portable-atomic-1.15.0.crate",
+        "sha256": "05c8b63e8d9609db387f0324918f81d68fe27748f084ef092fb35954d0539a85",
+        "dest": "cargo/vendor/portable-atomic-1.15.0"
+    },
+    {
+        "type": "inline",
+        "contents": "{\"package\": \"05c8b63e8d9609db387f0324918f81d68fe27748f084ef092fb35954d0539a85\", \"files\": {}}",
+        "dest": "cargo/vendor/portable-atomic-1.15.0",
+        "dest-filename": ".cargo-checksum.json"
+    },
+    {
+        "type": "archive",
+        "archive-type": "tar-gzip",
+        "url": "https://static.crates.io/crates/portable-atomic-util/portable-atomic-util-0.2.8.crate",
+        "sha256": "10ab3eb7f3becc3a1cbc4f2c6f20267996cfc1a6467a873763411b136a122715",
+        "dest": "cargo/vendor/portable-atomic-util-0.2.8"
+    },
+    {
+        "type": "inline",
+        "contents": "{\"package\": \"10ab3eb7f3becc3a1cbc4f2c6f20267996cfc1a6467a873763411b136a122715\", \"files\": {}}",
+        "dest": "cargo/vendor/portable-atomic-util-0.2.8",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -4362,27 +4357,27 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/prost/prost-0.14.4.crate",
-        "sha256": "528ac67416ff8646872a3c02cad9cc4ee5dc9f9540c9b10771855c95cb2e5ae1",
-        "dest": "cargo/vendor/prost-0.14.4"
+        "url": "https://static.crates.io/crates/prost/prost-0.14.6.crate",
+        "sha256": "3ef0b569d1d907ab3a28596aee62cf1f61dacb0529a4bedcd8e7460e2d5228b4",
+        "dest": "cargo/vendor/prost-0.14.6"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"528ac67416ff8646872a3c02cad9cc4ee5dc9f9540c9b10771855c95cb2e5ae1\", \"files\": {}}",
-        "dest": "cargo/vendor/prost-0.14.4",
+        "contents": "{\"package\": \"3ef0b569d1d907ab3a28596aee62cf1f61dacb0529a4bedcd8e7460e2d5228b4\", \"files\": {}}",
+        "dest": "cargo/vendor/prost-0.14.6",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/prost-derive/prost-derive-0.14.4.crate",
-        "sha256": "b570b25f7617e43d59005d0990ccb79e950a423952cea19671b7a876da390adf",
-        "dest": "cargo/vendor/prost-derive-0.14.4"
+        "url": "https://static.crates.io/crates/prost-derive/prost-derive-0.14.6.crate",
+        "sha256": "1ad9c5423459fa2f729b8d9235fab810aa29628b171467744fc86d21460ad70d",
+        "dest": "cargo/vendor/prost-derive-0.14.6"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"b570b25f7617e43d59005d0990ccb79e950a423952cea19671b7a876da390adf\", \"files\": {}}",
-        "dest": "cargo/vendor/prost-derive-0.14.4",
+        "contents": "{\"package\": \"1ad9c5423459fa2f729b8d9235fab810aa29628b171467744fc86d21460ad70d\", \"files\": {}}",
+        "dest": "cargo/vendor/prost-derive-0.14.6",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -4544,14 +4539,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/rand/rand-0.10.3.crate",
-        "sha256": "65c9fb96cbc91e3478eaae79a69fcd3f1ae4ad052e471fe6732fff548984b4af",
-        "dest": "cargo/vendor/rand-0.10.3"
+        "url": "https://static.crates.io/crates/rand/rand-0.10.4.crate",
+        "sha256": "8f6fa277c67e6ea590466f04c3fe82cb509f0864fe470643e5570de9514a9b11",
+        "dest": "cargo/vendor/rand-0.10.4"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"65c9fb96cbc91e3478eaae79a69fcd3f1ae4ad052e471fe6732fff548984b4af\", \"files\": {}}",
-        "dest": "cargo/vendor/rand-0.10.3",
+        "contents": "{\"package\": \"8f6fa277c67e6ea590466f04c3fe82cb509f0864fe470643e5570de9514a9b11\", \"files\": {}}",
+        "dest": "cargo/vendor/rand-0.10.4",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -4622,14 +4617,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/rand_pcg/rand_pcg-0.10.2.crate",
-        "sha256": "caa0f4137e1c0a72f4c651489402276c8e8e1cf081f3b0ba156d2cbeef09e86a",
-        "dest": "cargo/vendor/rand_pcg-0.10.2"
+        "url": "https://static.crates.io/crates/rand_pcg/rand_pcg-0.10.3.crate",
+        "sha256": "eb95882a1e14462c69aea9984bb261293ccfe6022ef8de0eda18bd5afb0052df",
+        "dest": "cargo/vendor/rand_pcg-0.10.3"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"caa0f4137e1c0a72f4c651489402276c8e8e1cf081f3b0ba156d2cbeef09e86a\", \"files\": {}}",
-        "dest": "cargo/vendor/rand_pcg-0.10.2",
+        "contents": "{\"package\": \"eb95882a1e14462c69aea9984bb261293ccfe6022ef8de0eda18bd5afb0052df\", \"files\": {}}",
+        "dest": "cargo/vendor/rand_pcg-0.10.3",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -4687,40 +4682,40 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/regex/regex-1.13.1.crate",
-        "sha256": "f020237b6c8eed93db2e2cb53c00c60a8e1bc73da7d073199a1180401450218d",
-        "dest": "cargo/vendor/regex-1.13.1"
+        "url": "https://static.crates.io/crates/regex/regex-1.13.2.crate",
+        "sha256": "9807af0e638c12e753aa1b4e601791bf2a8f71274023c8bbeec12fc149950857",
+        "dest": "cargo/vendor/regex-1.13.2"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"f020237b6c8eed93db2e2cb53c00c60a8e1bc73da7d073199a1180401450218d\", \"files\": {}}",
-        "dest": "cargo/vendor/regex-1.13.1",
+        "contents": "{\"package\": \"9807af0e638c12e753aa1b4e601791bf2a8f71274023c8bbeec12fc149950857\", \"files\": {}}",
+        "dest": "cargo/vendor/regex-1.13.2",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/regex-automata/regex-automata-0.4.18.crate",
-        "sha256": "ad8553b9b26413251cbf30e620595c7a41b3887f03da04579c0e6b0d6a06b4b2",
-        "dest": "cargo/vendor/regex-automata-0.4.18"
+        "url": "https://static.crates.io/crates/regex-automata/regex-automata-0.4.19.crate",
+        "sha256": "41d60ef07df457506a0a1a2073112eb4aae5733dbd2813c3da77d1b0fd441158",
+        "dest": "cargo/vendor/regex-automata-0.4.19"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"ad8553b9b26413251cbf30e620595c7a41b3887f03da04579c0e6b0d6a06b4b2\", \"files\": {}}",
-        "dest": "cargo/vendor/regex-automata-0.4.18",
+        "contents": "{\"package\": \"41d60ef07df457506a0a1a2073112eb4aae5733dbd2813c3da77d1b0fd441158\", \"files\": {}}",
+        "dest": "cargo/vendor/regex-automata-0.4.19",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/regex-syntax/regex-syntax-0.8.11.crate",
-        "sha256": "d6f6ff9a378485b298a5286656da665ba74413d36db0979633275d2e708145d4",
-        "dest": "cargo/vendor/regex-syntax-0.8.11"
+        "url": "https://static.crates.io/crates/regex-syntax/regex-syntax-0.8.12.crate",
+        "sha256": "d902046e6a28a1e4c3cab97258a0ce11e994903f01c2d97a9447a0b3df85f4f6",
+        "dest": "cargo/vendor/regex-syntax-0.8.12"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"d6f6ff9a378485b298a5286656da665ba74413d36db0979633275d2e708145d4\", \"files\": {}}",
-        "dest": "cargo/vendor/regex-syntax-0.8.11",
+        "contents": "{\"package\": \"d902046e6a28a1e4c3cab97258a0ce11e994903f01c2d97a9447a0b3df85f4f6\", \"files\": {}}",
+        "dest": "cargo/vendor/regex-syntax-0.8.12",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -4789,178 +4784,133 @@
         "dest-filename": ".cargo-checksum.json"
     },
     {
-        "type": "shell",
-        "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/ruma-f99fc5c/crates/ruma\" \"cargo/vendor/ruma\""
-        ]
+        "type": "archive",
+        "archive-type": "tar-gzip",
+        "url": "https://static.crates.io/crates/ruma/ruma-0.18.0.crate",
+        "sha256": "7b23460f628d871a98817fb3464137a0ca4fe3ca0eb4c208af763e8197ceb46b",
+        "dest": "cargo/vendor/ruma-0.18.0"
     },
     {
         "type": "inline",
-        "contents": "[package]\nname = \"ruma\"\ncategories = [\"api-bindings\", \"web-programming\"]\nkeywords = [\"matrix\", \"chat\", \"messaging\", \"ruma\"]\ndescription = \"Types and traits for working with the Matrix protocol.\"\nhomepage = \"https://ruma.dev/\"\nrepository = \"https://github.com/ruma/ruma\"\nreadme = \"README.md\"\nlicense = \"MIT\"\nversion = \"0.17.2\"\nedition = \"2024\"\nrust-version = \"1.89\"\n\n[package.metadata.docs.rs]\nall-features = true\n\n[features]\napi = [\"ruma-common/api\"]\nevents = [\"dep:ruma-events\"]\nsignatures = [\"dep:ruma-signatures\"]\nstate-res = [\"dep:ruma-state-res\"]\nappservice-api-c = [\"api\", \"events\", \"dep:ruma-appservice-api\", \"ruma-appservice-api?/client\"]\nappservice-api-s = [\"api\", \"events\", \"dep:ruma-appservice-api\", \"ruma-appservice-api?/server\"]\nappservice-api = [\"appservice-api-c\", \"appservice-api-s\"]\nclient-api-c = [\"api\", \"events\", \"dep:ruma-client-api\", \"ruma-client-api?/client\"]\nclient-api-s = [\"api\", \"events\", \"dep:ruma-client-api\", \"ruma-client-api?/server\"]\nclient-api = [\"client-api-c\", \"client-api-s\"]\nfederation-api-c = [\"api\", \"signatures\", \"dep:ruma-federation-api\", \"ruma-federation-api?/client\"]\nfederation-api-s = [\"api\", \"signatures\", \"dep:ruma-federation-api\", \"ruma-federation-api?/server\"]\nfederation-api = [\"federation-api-c\", \"federation-api-s\"]\nidentity-service-api-c = [\"api\", \"dep:ruma-identity-service-api\", \"ruma-identity-service-api?/client\"]\nidentity-service-api-s = [\"api\", \"dep:ruma-identity-service-api\", \"ruma-identity-service-api?/server\"]\nidentity-service-api = [\"identity-service-api-c\", \"identity-service-api-s\"]\npush-gateway-api-c = [\"api\", \"dep:ruma-push-gateway-api\", \"ruma-push-gateway-api?/client\"]\npush-gateway-api-s = [\"api\", \"dep:ruma-push-gateway-api\", \"ruma-push-gateway-api?/server\"]\npush-gateway-api = [\"push-gateway-api-c\", \"push-gateway-api-s\"]\njs = [\"ruma-common/js\"]\nrand = [\"ruma-common/rand\"]\nmarkdown = [\"ruma-events?/markdown\"]\nhtml = [\"dep:ruma-html\", \"ruma-events?/html\"]\nhtml-matrix = [\"html\", \"ruma-html/matrix\"]\nsmallvec = [\"ruma-common/smallvec\"]\ntriomphe = [\"ruma-common/triomphe\"]\nfull = [\"api\", \"events\", \"signatures\", \"state-res\", \"appservice-api\", \"client-api\", \"federation-api\", \"identity-service-api\", \"push-gateway-api\", \"rand\", \"markdown\", \"html\", \"html-matrix\"]\ncompat-arbitrary-length-ids = [\"ruma-common/compat-arbitrary-length-ids\"]\ncompat-server-signing-key-version = [\"ruma-common/compat-server-signing-key-version\"]\ncompat-empty-string-null = [\"ruma-common/compat-empty-string-null\", \"ruma-client-api?/compat-empty-string-null\", \"ruma-events?/compat-empty-string-null\"]\ncompat-null = [\"ruma-common/compat-null\"]\ncompat-optional = [\"ruma-common/compat-optional\", \"ruma-events?/compat-optional\"]\ncompat-unset-avatar = [\"ruma-client-api?/compat-unset-avatar\"]\ncompat-get-3pids = [\"ruma-client-api?/compat-get-3pids\"]\ncompat-upload-signatures = [\"ruma-client-api?/compat-upload-signatures\"]\ncompat-tag-info = [\"ruma-events?/compat-tag-info\"]\ncompat-encrypted-stickers = [\"ruma-events?/compat-encrypted-stickers\"]\ncompat-optional-txn-pdus = [\"ruma-federation-api?/compat-optional-txn-pdus\"]\ncompat-lax-room-create-deser = [\"ruma-events?/compat-lax-room-create-deser\"]\ncompat-lax-room-topic-deser = [\"ruma-events?/compat-lax-room-topic-deser\"]\nring-compat = [\"dep:ruma-signatures\", \"ruma-signatures?/ring-compat\"]\nunstable-compat-lax-syncv5-deser = [\"unstable-msc4186\", \"ruma-client-api?/unstable-compat-lax-syncv5-deser\"]\nunstable-extensible-events = [\"unstable-msc3246\", \"unstable-msc3488\", \"unstable-msc3553\", \"unstable-msc3954\", \"unstable-msc3955\"]\nunstable-identifier-ref-macros = [\"ruma-common/unstable-identifier-ref-macros\"]\nunstable-msc1763 = [\"ruma-client-api?/unstable-msc1763\", \"ruma-events?/unstable-msc1763\"]\nunstable-msc1767 = [\"ruma-events?/unstable-msc1767\"]\nunstable-msc2448 = [\"ruma-client-api?/unstable-msc2448\", \"ruma-events?/unstable-msc2448\"]\nunstable-msc2654 = [\"ruma-client-api?/unstable-msc2654\"]\nunstable-msc2747 = [\"ruma-events?/unstable-msc2747\"]\nunstable-msc2867 = [\"ruma-events?/unstable-msc2867\"]\nunstable-msc2870 = [\"ruma-common/unstable-msc2870\"]\nunstable-msc3202 = [\"ruma-appservice-api?/unstable-msc3202\"]\nunstable-msc3230 = [\"ruma-events?/unstable-msc3230\"]\nunstable-msc3245 = [\"ruma-events?/unstable-msc3245\"]\nunstable-msc3245-v1-compat = [\"ruma-events?/unstable-msc3245-v1-compat\"]\nunstable-msc3246 = [\"ruma-events?/unstable-msc3246\"]\nunstable-msc3381 = [\"ruma-events?/unstable-msc3381\"]\nunstable-msc3401 = [\"ruma-events?/unstable-msc3401\"]\nunstable-msc3417 = [\"ruma-common/unstable-msc3417\", \"ruma-events?/unstable-msc3417\"]\nunstable-msc3488 = [\"ruma-client-api?/unstable-msc3488\", \"ruma-events?/unstable-msc3488\"]\nunstable-msc3489 = [\"ruma-events?/unstable-msc3489\"]\nunstable-msc3551 = [\"ruma-events?/unstable-msc3551\"]\nunstable-msc3552 = [\"ruma-events?/unstable-msc3552\"]\nunstable-msc3553 = [\"ruma-events?/unstable-msc3553\"]\nunstable-msc3554 = [\"ruma-events?/unstable-msc3554\"]\nunstable-msc3618 = [\"ruma-federation-api?/unstable-msc3618\"]\nunstable-msc3723 = [\"ruma-federation-api?/unstable-msc3723\"]\nunstable-msc3768 = [\"ruma-common/unstable-msc3768\"]\nunstable-msc3814 = [\"ruma-client-api?/unstable-msc3814\"]\nunstable-msc3843 = [\"ruma-common/unstable-msc3843\", \"ruma-federation-api?/unstable-msc3843\"]\nunstable-msc3927 = [\"ruma-events?/unstable-msc3927\"]\nunstable-msc3930 = [\"ruma-common/unstable-msc3930\"]\nunstable-msc3931 = [\"ruma-common/unstable-msc3931\"]\nunstable-msc3932 = [\"ruma-common/unstable-msc3932\"]\nunstable-msc3954 = [\"ruma-events?/unstable-msc3954\"]\nunstable-msc3955 = [\"ruma-events?/unstable-msc3955\"]\nunstable-msc3956 = [\"ruma-events?/unstable-msc3956\"]\nunstable-msc3983 = [\"ruma-client-api?/unstable-msc3983\"]\nunstable-msc4075 = [\"ruma-events?/unstable-msc4075\"]\nunstable-msc4095 = [\"ruma-events?/unstable-msc4095\"]\nunstable-msc4108 = [\"ruma-common/unstable-msc4108\", \"ruma-client-api?/unstable-msc4108\"]\nunstable-msc4121 = [\"ruma-client-api?/unstable-msc4121\"]\nunstable-msc4125 = [\"ruma-federation-api?/unstable-msc4125\"]\nunstable-msc4140 = [\"ruma-common/unstable-msc4140\", \"ruma-client-api?/unstable-msc4140\"]\nunstable-msc4143 = [\"ruma-client-api?/unstable-msc4143\"]\nunstable-msc4171 = [\"ruma-events?/unstable-msc4171\"]\nunstable-msc4186 = [\"ruma-common/unstable-msc4186\", \"ruma-client-api?/unstable-msc4186\"]\nunstable-msc4195 = [\"unstable-msc4143\", \"ruma-client-api?/unstable-msc4195\", \"ruma-federation-api?/unstable-msc4195\"]\nunstable-msc4203 = [\"ruma-appservice-api?/unstable-msc4203\"]\nunstable-msc4262 = [\"ruma-common/unstable-msc4262\", \"ruma-client-api?/unstable-msc4262\"]\nunstable-msc4274 = [\"ruma-events?/unstable-msc4274\"]\nunstable-msc4278 = [\"ruma-events?/unstable-msc4278\"]\nunstable-msc4286 = [\"ruma-html?/unstable-msc4286\"]\nunstable-msc4293 = [\"ruma-client-api?/unstable-msc4293\", \"ruma-events?/unstable-msc4293\"]\nunstable-msc4306 = [\"ruma-common/unstable-msc4306\", \"ruma-client-api?/unstable-msc4306\"]\nunstable-msc4308 = [\"ruma-client-api?/unstable-msc4308\"]\nunstable-msc4310 = [\"ruma-events?/unstable-msc4310\"]\nunstable-msc4319 = [\"ruma-events?/unstable-msc4319\"]\nunstable-msc4334 = [\"ruma-events?/unstable-msc4334\", \"dep:language-tags\"]\nunstable-msc4354 = [\"ruma-events?/unstable-msc4354\", \"ruma-client-api?/unstable-msc4354\"]\nunstable-msc4359 = [\"ruma-events?/unstable-msc4359\"]\nunstable-msc4362 = [\"ruma-events?/unstable-msc4362\"]\nunstable-msc4363 = [\"ruma-common/unstable-msc4363\"]\nunstable-msc4380 = [\"ruma-events?/unstable-msc4380\"]\nunstable-msc4383 = [\"ruma-client-api?/unstable-msc4383\"]\nunstable-msc4385 = [\"ruma-events?/unstable-msc4385\"]\nunstable-msc4388 = [\"ruma-common/unstable-msc4388\", \"ruma-client-api?/unstable-msc4388\"]\nunstable-msc4406 = [\"ruma-common/unstable-msc4406\"]\nunstable-msc4417 = [\"ruma-appservice-api?/unstable-msc4417\"]\nunstable-msc4426 = [\"ruma-common/unstable-msc4426\"]\nunstable-msc4439 = [\"ruma-client-api?/unstable-msc4439\"]\nunstable-msc4466 = [\"ruma-client-api?/unstable-msc4466\"]\nunstable-msc4471 = [\"ruma-events?/unstable-msc4471\"]\nunstable-msc4480 = [\"unstable-msc4354\", \"ruma-client-api?/unstable-msc4480\"]\nunstable-msc4484 = [\"ruma-common/unstable-msc4484\", \"ruma-client-api?/unstable-msc4484\"]\nunstable-msc4494 = [\"ruma-events?/unstable-msc4494\", \"ruma-common/unstable-msc4494\"]\nunstable-msc4495 = [\"ruma-common/unstable-msc4495\", \"ruma-federation-api?/unstable-msc4495\", \"ruma-events?/unstable-msc4495\"]\nunstable-msc4536 = [\"ruma-common/unstable-msc4536\", \"ruma-client-api?/unstable-msc4536\"]\nunstable-msc4540 = [\"ruma-client-api?/unstable-msc4540\"]\nunstable-msc4546 = [\"ruma-events?/unstable-msc4546\"]\nunstable-msc4560 = [\"ruma-common/unstable-msc4560\", \"ruma-events?/unstable-msc4560\", \"ruma-client-api?/unstable-msc4560\", \"ruma-federation-api?/unstable-msc4560\"]\nunstable-uniffi = [\"ruma-events?/unstable-uniffi\"]\n\n[dependencies]\nassign = \"1.1.1\"\njs_int = \"0.2.2\"\njs_option = \"0.2.0\"\nweb-time = \"1.1.0\"\n\n[dependencies.language-tags]\noptional = true\nversion = \"0.3.2\"\nfeatures = [\"serde\"]\n\n[dependencies.ruma-common]\nversion = \"0.20.2\"\npath = \"crates/ruma-common\"\n\n[dependencies.ruma-events]\noptional = true\nversion = \"0.35.2\"\npath = \"crates/ruma-events\"\n\n[dependencies.ruma-html]\noptional = true\nversion = \"0.9.0\"\npath = \"crates/ruma-html\"\n\n[dependencies.ruma-signatures]\noptional = true\nversion = \"0.22.1\"\npath = \"crates/ruma-signatures\"\n\n[dependencies.ruma-state-res]\noptional = true\nversion = \"0.18.0\"\npath = \"crates/ruma-state-res\"\n\n[dependencies.ruma-appservice-api]\noptional = true\nversion = \"0.17.1\"\npath = \"crates/ruma-appservice-api\"\n\n[dependencies.ruma-client-api]\noptional = true\nversion = \"0.25.2\"\npath = \"crates/ruma-client-api\"\n\n[dependencies.ruma-federation-api]\noptional = true\nversion = \"0.16.1\"\npath = \"crates/ruma-federation-api\"\n\n[dependencies.ruma-identity-service-api]\noptional = true\nversion = \"0.16.1\"\npath = \"crates/ruma-identity-service-api\"\n\n[dependencies.ruma-push-gateway-api]\noptional = true\nversion = \"0.16.0\"\npath = \"crates/ruma-push-gateway-api\"\n\n[lints.rust]\nsemicolon_in_expressions_from_macros = \"warn\"\nunreachable_pub = \"warn\"\nunused_import_braces = \"warn\"\nunused_qualifications = \"warn\"\n\n[lints.rust.rust_2018_idioms]\nlevel = \"warn\"\npriority = -1\n\n[lints.rust.unexpected_cfgs]\nlevel = \"warn\"\ncheck-cfg = [\"cfg(ruma_identifiers_storage, values(\\\"Arc\\\", \\\"SmallVec\\\", \\\"ThinArc\\\"))\", \"cfg(ruma_unstable_exhaustive_types)\"]\n\n[lints.clippy]\nbranches_sharing_code = \"warn\"\ncloned_instead_of_copied = \"warn\"\ndbg_macro = \"warn\"\ndisallowed_types = \"warn\"\nempty_line_after_outer_attr = \"warn\"\nexhaustive_enums = \"warn\"\nexhaustive_structs = \"warn\"\ninefficient_to_string = \"warn\"\nmacro_use_imports = \"warn\"\nmanual_let_else = \"warn\"\nmap_flatten = \"warn\"\nmissing_enforced_import_renames = \"warn\"\nmod_module_files = \"warn\"\nmut_mut = \"warn\"\nnonstandard_macro_braces = \"warn\"\nsemicolon_if_nothing_returned = \"warn\"\nstr_to_string = \"warn\"\ntodo = \"warn\"\nunnecessary_semicolon = \"warn\"\nunreadable_literal = \"warn\"\nunseparated_literal_suffix = \"warn\"\nwildcard_imports = \"warn\"\nnew_without_default = \"allow\"\n",
-        "dest": "cargo/vendor/ruma",
-        "dest-filename": "Cargo.toml"
-    },
-    {
-        "type": "inline",
-        "contents": "{\"package\": null, \"files\": {}}",
-        "dest": "cargo/vendor/ruma",
-        "dest-filename": ".cargo-checksum.json"
-    },
-    {
-        "type": "shell",
-        "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/ruma-f99fc5c/crates/ruma-client-api\" \"cargo/vendor/ruma-client-api\""
-        ]
-    },
-    {
-        "type": "inline",
-        "contents": "[package]\ncategories = [\"api-bindings\", \"web-programming\"]\ndescription = \"Types for the endpoints in the Matrix client-server API.\"\nhomepage = \"https://ruma.dev/\"\nkeywords = [\"matrix\", \"chat\", \"messaging\", \"ruma\"]\nlicense = \"MIT\"\nname = \"ruma-client-api\"\nreadme = \"README.md\"\nrepository = \"https://github.com/ruma/ruma\"\nversion = \"0.25.2\"\nedition = \"2024\"\nrust-version = \"1.89\"\n\n[package.metadata.docs.rs]\nall-features = true\n\n[features]\nclient = []\nserver = []\ncompat-empty-string-null = []\ncompat-unset-avatar = []\ncompat-get-3pids = []\ncompat-upload-signatures = []\nunstable-compat-lax-syncv5-deser = [\"unstable-msc4186\"]\nunstable-msc1763 = [\"ruma-events/unstable-msc1763\"]\nunstable-msc2448 = []\nunstable-msc2654 = []\nunstable-msc3488 = []\nunstable-msc3814 = []\nunstable-msc3983 = []\nunstable-msc4108 = [\"ruma-common/unstable-msc4108\"]\nunstable-msc4121 = []\nunstable-msc4140 = [\"ruma-common/unstable-msc4140\"]\nunstable-msc4143 = []\nunstable-msc4186 = [\"ruma-common/unstable-msc4186\"]\nunstable-msc4195 = [\"unstable-msc4143\"]\nunstable-msc4262 = [\"ruma-common/unstable-msc4262\"]\nunstable-msc4293 = [\"ruma-events/unstable-msc4293\"]\nunstable-msc4306 = []\nunstable-msc4308 = []\nunstable-msc4354 = [\"ruma-events/unstable-msc4354\"]\nunstable-msc4383 = []\nunstable-msc4388 = [\"ruma-common/unstable-msc4388\"]\nunstable-msc4439 = []\nunstable-msc4466 = []\nunstable-msc4480 = [\"unstable-msc4354\"]\nunstable-msc4484 = [\"ruma-common/unstable-msc4484\"]\nunstable-msc4536 = [\"ruma-common/unstable-msc4536\"]\nunstable-msc4540 = []\nunstable-msc4560 = [\"ruma-common/unstable-msc4560\", \"ruma-events/unstable-msc4560\"]\n\n[dependencies]\nas_variant = \"1.2.0\"\nassign = \"1.1.1\"\nbytes = \"1.11.1\"\nhttp = \"1.1.0\"\njs_option = \"0.2.0\"\nmaplit = \"1.0.2\"\nserde_html_form = \"0.4.0\"\nserde_json = \"1.0.87\"\nthiserror = \"2.0.0\"\nweb-time = \"1.1.0\"\n\n[dependencies.js_int]\nfeatures = [\"serde\"]\nversion = \"0.2.2\"\n\n[dependencies.ruma-common]\nfeatures = [\"api\"]\nversion = \"0.20.2\"\npath = \"crates/ruma-common\"\n\n[dependencies.ruma-events]\nversion = \"0.35.2\"\npath = \"crates/ruma-events\"\n\n[dependencies.serde]\nversion = \"1.0.164\"\nfeatures = [\"derive\"]\n\n[dependencies.url]\nfeatures = [\"serde\"]\nversion = \"2.5.0\"\n\n[dev-dependencies]\nassert_matches = \"1.5.0\"\nstrass = \"0.2.0\"\n\n[lints.rust]\nsemicolon_in_expressions_from_macros = \"warn\"\nunreachable_pub = \"warn\"\nunused_import_braces = \"warn\"\nunused_qualifications = \"warn\"\n\n[lints.rust.rust_2018_idioms]\nlevel = \"warn\"\npriority = -1\n\n[lints.rust.unexpected_cfgs]\nlevel = \"warn\"\ncheck-cfg = [\"cfg(ruma_identifiers_storage, values(\\\"Arc\\\", \\\"SmallVec\\\", \\\"ThinArc\\\"))\", \"cfg(ruma_unstable_exhaustive_types)\"]\n\n[lints.clippy]\nbranches_sharing_code = \"warn\"\ncloned_instead_of_copied = \"warn\"\ndbg_macro = \"warn\"\ndisallowed_types = \"warn\"\nempty_line_after_outer_attr = \"warn\"\nexhaustive_enums = \"warn\"\nexhaustive_structs = \"warn\"\ninefficient_to_string = \"warn\"\nmacro_use_imports = \"warn\"\nmanual_let_else = \"warn\"\nmap_flatten = \"warn\"\nmissing_enforced_import_renames = \"warn\"\nmod_module_files = \"warn\"\nmut_mut = \"warn\"\nnonstandard_macro_braces = \"warn\"\nsemicolon_if_nothing_returned = \"warn\"\nstr_to_string = \"warn\"\ntodo = \"warn\"\nunnecessary_semicolon = \"warn\"\nunreadable_literal = \"warn\"\nunseparated_literal_suffix = \"warn\"\nwildcard_imports = \"warn\"\nnew_without_default = \"allow\"\n",
-        "dest": "cargo/vendor/ruma-client-api",
-        "dest-filename": "Cargo.toml"
-    },
-    {
-        "type": "inline",
-        "contents": "{\"package\": null, \"files\": {}}",
-        "dest": "cargo/vendor/ruma-client-api",
-        "dest-filename": ".cargo-checksum.json"
-    },
-    {
-        "type": "shell",
-        "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/ruma-f99fc5c/crates/ruma-common\" \"cargo/vendor/ruma-common\""
-        ]
-    },
-    {
-        "type": "inline",
-        "contents": "[package]\nname = \"ruma-common\"\nversion = \"0.20.2\"\ndescription = \"Common types for other ruma crates.\"\nhomepage = \"https://ruma.dev/\"\nkeywords = [\"matrix\", \"chat\", \"messaging\", \"ruma\"]\nlicense = \"MIT\"\nreadme = \"README.md\"\nrepository = \"https://github.com/ruma/ruma\"\nedition = \"2024\"\nrust-version = \"1.89\"\n\n[package.metadata.docs.rs]\nall-features = true\n\n[package.metadata.cargo-machete]\nignored = [\"getrandom\"]\n\n[features]\ndefault = [\"client\", \"server\"]\nclient = []\nserver = []\napi = [\"dep:date_header\", \"dep:http\", \"dep:konst\"]\njs = [\"getrandom?/wasm_js\", \"uuid?/js\"]\nrand = [\"dep:rand\", \"dep:getrandom\", \"dep:uuid\"]\nunstable-identifier-ref-macros = []\nunstable-msc2870 = []\nunstable-msc3417 = []\nunstable-msc3768 = []\nunstable-msc3843 = []\nunstable-msc3930 = []\nunstable-msc3931 = []\nunstable-msc3932 = [\"unstable-msc3931\"]\nunstable-msc4108 = []\nunstable-msc4140 = []\nunstable-msc4186 = []\nunstable-msc4262 = []\nunstable-msc4306 = []\nunstable-msc4363 = [\"ruma-identifiers-validation/unstable-msc4363\"]\nunstable-msc4388 = []\nunstable-msc4406 = []\nunstable-msc4426 = []\nunstable-msc4484 = []\nunstable-msc4494 = []\nunstable-msc4495 = []\nunstable-msc4536 = []\nunstable-msc4560 = []\ncompat-arbitrary-length-ids = [\"ruma-identifiers-validation/compat-arbitrary-length-ids\"]\ncompat-server-signing-key-version = [\"ruma-identifiers-validation/compat-server-signing-key-version\"]\ncompat-empty-string-null = []\ncompat-null = []\ncompat-optional = []\n\n[dependencies]\nas_variant = \"1.2.0\"\nbase64 = \"0.23.0\"\nbytes = \"1.11.1\"\nform_urlencoded = \"1.0.0\"\npercent-encoding = \"2.1.0\"\nserde_html_form = \"0.4.0\"\nthiserror = \"2.0.0\"\ntime = \"0.3.47\"\nweb-time = \"1.1.0\"\nwildmatch = \"2.6.1\"\nzeroize = \"1.9.0\"\n\n[dependencies.date_header]\nversion = \"1.0.5\"\noptional = true\n\n[dependencies.getrandom]\nversion = \"0.4.2\"\noptional = true\n\n[dependencies.http]\noptional = true\nversion = \"1.1.0\"\n\n[dependencies.indexmap]\nversion = \"2.0.0\"\nfeatures = [\"serde\"]\n\n[dependencies.js_int]\nfeatures = [\"serde\"]\nversion = \"0.2.2\"\n\n[dependencies.konst]\nversion = \"0.4.3\"\ndefault-features = false\nfeatures = [\"cmp\", \"iter\", \"parsing\"]\noptional = true\n\n[dependencies.rand]\noptional = true\nversion = \"0.10.1\"\n\n[dependencies.regex]\nversion = \"1.5.6\"\ndefault-features = false\nfeatures = [\"std\", \"perf\"]\n\n[dependencies.ruma-identifiers-validation]\nversion = \"0.14.0\"\npath = \"crates/ruma-identifiers-validation\"\n\n[dependencies.ruma-macros]\nversion = \"=0.20.2\"\npath = \"crates/ruma-macros\"\n\n[dependencies.serde]\nversion = \"1.0.164\"\nfeatures = [\"derive\"]\n\n[dependencies.serde_json]\nfeatures = [\"raw_value\"]\nversion = \"1.0.87\"\n\n[dependencies.smallvec]\nversion = \"1.15.2\"\nfeatures = [\"const_generics\", \"union\"]\noptional = true\n\n[dependencies.tracing]\nfeatures = [\"attributes\", \"std\"]\nversion = \"0.1.37\"\ndefault-features = false\n\n[dependencies.triomphe]\nversion = \"0.1.16\"\ndefault-features = false\nfeatures = [\"std\"]\noptional = true\n\n[dependencies.url]\nversion = \"2.5.0\"\n\n[dependencies.uuid]\nversion = \"1.0.0\"\noptional = true\nfeatures = [\"v4\"]\n\n[dev-dependencies]\nassert_matches = \"1.5.0\"\nassign = \"1.1.1\"\nmacro_rules_attribute = \"0.2.2\"\nmaplit = \"1.0.2\"\nsmol-macros = \"0.1.1\"\nstrass = \"0.2.0\"\ntrybuild = \"1.0.71\"\n\n[lints.rust]\nsemicolon_in_expressions_from_macros = \"warn\"\nunreachable_pub = \"warn\"\nunused_import_braces = \"warn\"\nunused_qualifications = \"warn\"\n\n[lints.rust.rust_2018_idioms]\nlevel = \"warn\"\npriority = -1\n\n[lints.rust.unexpected_cfgs]\nlevel = \"warn\"\ncheck-cfg = [\"cfg(ruma_identifiers_storage, values(\\\"Arc\\\", \\\"SmallVec\\\", \\\"ThinArc\\\"))\", \"cfg(ruma_unstable_exhaustive_types)\"]\n\n[lints.clippy]\nbranches_sharing_code = \"warn\"\ncloned_instead_of_copied = \"warn\"\ndbg_macro = \"warn\"\ndisallowed_types = \"warn\"\nempty_line_after_outer_attr = \"warn\"\nexhaustive_enums = \"warn\"\nexhaustive_structs = \"warn\"\ninefficient_to_string = \"warn\"\nmacro_use_imports = \"warn\"\nmanual_let_else = \"warn\"\nmap_flatten = \"warn\"\nmissing_enforced_import_renames = \"warn\"\nmod_module_files = \"warn\"\nmut_mut = \"warn\"\nnonstandard_macro_braces = \"warn\"\nsemicolon_if_nothing_returned = \"warn\"\nstr_to_string = \"warn\"\ntodo = \"warn\"\nunnecessary_semicolon = \"warn\"\nunreadable_literal = \"warn\"\nunseparated_literal_suffix = \"warn\"\nwildcard_imports = \"warn\"\nnew_without_default = \"allow\"\n",
-        "dest": "cargo/vendor/ruma-common",
-        "dest-filename": "Cargo.toml"
-    },
-    {
-        "type": "inline",
-        "contents": "{\"package\": null, \"files\": {}}",
-        "dest": "cargo/vendor/ruma-common",
-        "dest-filename": ".cargo-checksum.json"
-    },
-    {
-        "type": "shell",
-        "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/ruma-f99fc5c/crates/ruma-events\" \"cargo/vendor/ruma-events\""
-        ]
-    },
-    {
-        "type": "inline",
-        "contents": "[package]\nname = \"ruma-events\"\nversion = \"0.35.2\"\ndescription = \"Serializable types for the events in the Matrix specification.\"\nhomepage = \"https://ruma.dev/\"\nkeywords = [\"matrix\", \"chat\", \"messaging\", \"ruma\"]\nlicense = \"MIT\"\nreadme = \"README.md\"\nrepository = \"https://github.com/ruma/ruma\"\nedition = \"2024\"\nrust-version = \"1.89\"\n\n[package.metadata.docs.rs]\nall-features = true\n\n[features]\nhtml = [\"dep:ruma-html\"]\nmarkdown = [\"dep:pulldown-cmark\"]\nunstable-msc1763 = []\nunstable-msc1767 = []\nunstable-msc2448 = []\nunstable-msc2747 = []\nunstable-msc2867 = []\nunstable-msc3230 = []\nunstable-msc3245 = [\"unstable-msc3246\"]\nunstable-msc3245-v1-compat = []\nunstable-msc3246 = [\"unstable-msc3927\"]\nunstable-msc3381 = [\"unstable-msc1767\"]\nunstable-msc3401 = []\nunstable-msc3417 = [\"ruma-common/unstable-msc3417\"]\nunstable-msc3488 = [\"unstable-msc1767\"]\nunstable-msc3489 = [\"unstable-msc3488\"]\nunstable-msc3551 = [\"unstable-msc3956\"]\nunstable-msc3552 = [\"unstable-msc3551\"]\nunstable-msc3553 = [\"unstable-msc3552\"]\nunstable-msc3554 = [\"unstable-msc1767\"]\nunstable-msc3927 = [\"unstable-msc3551\"]\nunstable-msc3954 = [\"unstable-msc1767\"]\nunstable-msc3955 = [\"unstable-msc1767\"]\nunstable-msc3956 = [\"unstable-msc1767\"]\nunstable-msc4075 = [\"unstable-msc3401\"]\nunstable-msc4095 = []\nunstable-msc4171 = []\nunstable-msc4274 = []\nunstable-msc4278 = []\nunstable-msc4293 = []\nunstable-msc4310 = []\nunstable-msc4319 = []\nunstable-msc4334 = [\"dep:language-tags\"]\nunstable-msc4354 = []\nunstable-msc4359 = []\nunstable-msc4362 = []\nunstable-msc4380 = []\nunstable-msc4385 = []\nunstable-msc4471 = []\nunstable-msc4494 = []\nunstable-msc4495 = []\nunstable-msc4546 = []\nunstable-msc4560 = []\nunstable-uniffi = [\"dep:uniffi\"]\ncompat-empty-string-null = []\ncompat-optional = []\ncompat-tag-info = []\ncompat-encrypted-stickers = []\ncompat-lax-room-create-deser = []\ncompat-lax-room-topic-deser = []\n__criterion = [\"dep:criterion\"]\n\n[dependencies]\nas_variant = \"1.2.0\"\njs_option = \"0.2.0\"\nthiserror = \"2.0.0\"\nweb-time = \"1.1.0\"\nwildmatch = \"2.6.1\"\nzeroize = \"1.9.0\"\n\n[dependencies.indexmap]\nversion = \"2.0.0\"\nfeatures = [\"serde\"]\n\n[dependencies.js_int]\nfeatures = [\"serde\"]\nversion = \"0.2.2\"\n\n[dependencies.language-tags]\noptional = true\nversion = \"0.3.2\"\nfeatures = [\"serde\"]\n\n[dependencies.pulldown-cmark]\nversion = \"0.13.0\"\noptional = true\ndefault-features = false\nfeatures = [\"html\"]\n\n[dependencies.ruma-common]\nversion = \"0.20.2\"\npath = \"crates/ruma-common\"\n\n[dependencies.ruma-html]\noptional = true\nversion = \"0.9.0\"\npath = \"crates/ruma-html\"\n\n[dependencies.ruma-macros]\nversion = \"=0.20.2\"\npath = \"crates/ruma-macros\"\n\n[dependencies.serde]\nversion = \"1.0.164\"\nfeatures = [\"derive\"]\n\n[dependencies.serde_json]\nfeatures = [\"raw_value\"]\nversion = \"1.0.87\"\n\n[dependencies.tracing]\nfeatures = [\"attributes\", \"std\"]\nversion = \"0.1.37\"\ndefault-features = false\n\n[dependencies.uniffi]\noptional = true\nversion = \"0.32.0\"\ndefault-features = false\nfeatures = [\"wasm-unstable-single-threaded\"]\n\n[dependencies.criterion]\noptional = true\nversion = \"0.8.2\"\n\n[dev-dependencies]\nassert_matches = \"1.5.0\"\nassign = \"1.1.1\"\nmaplit = \"1.0.2\"\nstrass = \"0.2.0\"\ntrybuild = \"1.0.71\"\n\n[[bench]]\nname = \"event_deserialize\"\nharness = false\nrequired-features = [\"__criterion\"]\n\n[lints.rust]\nsemicolon_in_expressions_from_macros = \"warn\"\nunreachable_pub = \"warn\"\nunused_import_braces = \"warn\"\nunused_qualifications = \"warn\"\n\n[lints.rust.rust_2018_idioms]\nlevel = \"warn\"\npriority = -1\n\n[lints.rust.unexpected_cfgs]\nlevel = \"warn\"\ncheck-cfg = [\"cfg(ruma_identifiers_storage, values(\\\"Arc\\\", \\\"SmallVec\\\", \\\"ThinArc\\\"))\", \"cfg(ruma_unstable_exhaustive_types)\"]\n\n[lints.clippy]\nbranches_sharing_code = \"warn\"\ncloned_instead_of_copied = \"warn\"\ndbg_macro = \"warn\"\ndisallowed_types = \"warn\"\nempty_line_after_outer_attr = \"warn\"\nexhaustive_enums = \"warn\"\nexhaustive_structs = \"warn\"\ninefficient_to_string = \"warn\"\nmacro_use_imports = \"warn\"\nmanual_let_else = \"warn\"\nmap_flatten = \"warn\"\nmissing_enforced_import_renames = \"warn\"\nmod_module_files = \"warn\"\nmut_mut = \"warn\"\nnonstandard_macro_braces = \"warn\"\nsemicolon_if_nothing_returned = \"warn\"\nstr_to_string = \"warn\"\ntodo = \"warn\"\nunnecessary_semicolon = \"warn\"\nunreadable_literal = \"warn\"\nunseparated_literal_suffix = \"warn\"\nwildcard_imports = \"warn\"\nnew_without_default = \"allow\"\n",
-        "dest": "cargo/vendor/ruma-events",
-        "dest-filename": "Cargo.toml"
-    },
-    {
-        "type": "inline",
-        "contents": "{\"package\": null, \"files\": {}}",
-        "dest": "cargo/vendor/ruma-events",
-        "dest-filename": ".cargo-checksum.json"
-    },
-    {
-        "type": "shell",
-        "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/ruma-f99fc5c/crates/ruma-federation-api\" \"cargo/vendor/ruma-federation-api\""
-        ]
-    },
-    {
-        "type": "inline",
-        "contents": "[package]\ncategories = [\"api-bindings\", \"web-programming\"]\ndescription = \"Types for the endpoints in the Matrix server-server API.\"\nhomepage = \"https://ruma.dev/\"\nkeywords = [\"matrix\", \"chat\", \"messaging\", \"ruma\"]\nlicense = \"MIT\"\nname = \"ruma-federation-api\"\nreadme = \"README.md\"\nrepository = \"https://github.com/ruma/ruma\"\nversion = \"0.16.1\"\nedition = \"2024\"\nrust-version = \"1.89\"\n\n[package.metadata.docs.rs]\nall-features = true\n\n[features]\ncompat-optional-txn-pdus = []\nclient = [\"dep:httparse\", \"dep:memchr\"]\nserver = [\"dep:bytes\", \"dep:rand\"]\nunstable-msc3618 = []\nunstable-msc3723 = []\nunstable-msc3843 = [\"ruma-common/unstable-msc3843\"]\nunstable-msc4125 = []\nunstable-msc4195 = []\nunstable-msc4495 = [\"ruma-events/unstable-msc4495\"]\nunstable-msc4560 = [\"ruma-events/unstable-msc4560\"]\n\n[dependencies]\nhttp = \"1.1.0\"\nserde_json = \"1.0.87\"\nthiserror = \"2.0.0\"\n\n[dependencies.bytes]\noptional = true\nversion = \"1.11.1\"\n\n[dependencies.http-auth]\nversion = \"0.1.9\"\ndefault-features = false\n\n[dependencies.httparse]\nversion = \"1.9.0\"\noptional = true\n\n[dependencies.js_int]\nfeatures = [\"serde\"]\nversion = \"0.2.2\"\n\n[dependencies.memchr]\nversion = \"2.7.0\"\noptional = true\n\n[dependencies.mime]\nversion = \"0.3.0\"\n\n[dependencies.rand]\noptional = true\nversion = \"0.10.1\"\n\n[dependencies.ruma-common]\nfeatures = [\"api\"]\nversion = \"0.20.2\"\npath = \"crates/ruma-common\"\n\n[dependencies.ruma-events]\nversion = \"0.35.2\"\npath = \"crates/ruma-events\"\n\n[dependencies.ruma-signatures]\nversion = \"0.22.1\"\npath = \"crates/ruma-signatures\"\n\n[dependencies.serde]\nversion = \"1.0.164\"\nfeatures = [\"derive\"]\n\n[dependencies.tracing]\nversion = \"0.1.37\"\ndefault-features = false\nfeatures = [\"std\"]\n\n[dev-dependencies]\nassert_matches = \"1.5.0\"\nstrass = \"0.2.0\"\n\n[lints.rust]\nsemicolon_in_expressions_from_macros = \"warn\"\nunreachable_pub = \"warn\"\nunused_import_braces = \"warn\"\nunused_qualifications = \"warn\"\n\n[lints.rust.rust_2018_idioms]\nlevel = \"warn\"\npriority = -1\n\n[lints.rust.unexpected_cfgs]\nlevel = \"warn\"\ncheck-cfg = [\"cfg(ruma_identifiers_storage, values(\\\"Arc\\\", \\\"SmallVec\\\", \\\"ThinArc\\\"))\", \"cfg(ruma_unstable_exhaustive_types)\"]\n\n[lints.clippy]\nbranches_sharing_code = \"warn\"\ncloned_instead_of_copied = \"warn\"\ndbg_macro = \"warn\"\ndisallowed_types = \"warn\"\nempty_line_after_outer_attr = \"warn\"\nexhaustive_enums = \"warn\"\nexhaustive_structs = \"warn\"\ninefficient_to_string = \"warn\"\nmacro_use_imports = \"warn\"\nmanual_let_else = \"warn\"\nmap_flatten = \"warn\"\nmissing_enforced_import_renames = \"warn\"\nmod_module_files = \"warn\"\nmut_mut = \"warn\"\nnonstandard_macro_braces = \"warn\"\nsemicolon_if_nothing_returned = \"warn\"\nstr_to_string = \"warn\"\ntodo = \"warn\"\nunnecessary_semicolon = \"warn\"\nunreadable_literal = \"warn\"\nunseparated_literal_suffix = \"warn\"\nwildcard_imports = \"warn\"\nnew_without_default = \"allow\"\n",
-        "dest": "cargo/vendor/ruma-federation-api",
-        "dest-filename": "Cargo.toml"
-    },
-    {
-        "type": "inline",
-        "contents": "{\"package\": null, \"files\": {}}",
-        "dest": "cargo/vendor/ruma-federation-api",
-        "dest-filename": ".cargo-checksum.json"
-    },
-    {
-        "type": "shell",
-        "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/ruma-f99fc5c/crates/ruma-html\" \"cargo/vendor/ruma-html\""
-        ]
-    },
-    {
-        "type": "inline",
-        "contents": "[package]\nname = \"ruma-html\"\nversion = \"0.9.0\"\ndescription = \"Opinionated HTML parsing and manipulating.\"\nhomepage = \"https://ruma.dev/\"\nkeywords = [\"matrix\", \"ruma\", \"html\", \"parser\"]\nlicense = \"MIT\"\nreadme = \"README.md\"\nrepository = \"https://github.com/ruma/ruma\"\nedition = \"2024\"\nrust-version = \"1.89\"\n\n[package.metadata.docs.rs]\nall-features = true\n\n[features]\nmatrix = [\"dep:ruma-common\"]\nunstable-msc4286 = []\n\n[dependencies]\nas_variant = \"1.2.0\"\nhtml5ever = \"0.39.0\"\nwildmatch = \"2.6.1\"\n\n[dependencies.ruma-common]\noptional = true\nversion = \"0.20.2\"\npath = \"crates/ruma-common\"\n\n[dependencies.tracing]\nfeatures = [\"attributes\", \"std\"]\nversion = \"0.1.37\"\ndefault-features = false\n\n[dev-dependencies]\nassert_matches = \"1.5.0\"\nstrass = \"0.2.0\"\n\n[lints.rust]\nsemicolon_in_expressions_from_macros = \"warn\"\nunreachable_pub = \"warn\"\nunused_import_braces = \"warn\"\nunused_qualifications = \"warn\"\n\n[lints.rust.rust_2018_idioms]\nlevel = \"warn\"\npriority = -1\n\n[lints.rust.unexpected_cfgs]\nlevel = \"warn\"\ncheck-cfg = [\"cfg(ruma_identifiers_storage, values(\\\"Arc\\\", \\\"SmallVec\\\", \\\"ThinArc\\\"))\", \"cfg(ruma_unstable_exhaustive_types)\"]\n\n[lints.clippy]\nbranches_sharing_code = \"warn\"\ncloned_instead_of_copied = \"warn\"\ndbg_macro = \"warn\"\ndisallowed_types = \"warn\"\nempty_line_after_outer_attr = \"warn\"\nexhaustive_enums = \"warn\"\nexhaustive_structs = \"warn\"\ninefficient_to_string = \"warn\"\nmacro_use_imports = \"warn\"\nmanual_let_else = \"warn\"\nmap_flatten = \"warn\"\nmissing_enforced_import_renames = \"warn\"\nmod_module_files = \"warn\"\nmut_mut = \"warn\"\nnonstandard_macro_braces = \"warn\"\nsemicolon_if_nothing_returned = \"warn\"\nstr_to_string = \"warn\"\ntodo = \"warn\"\nunnecessary_semicolon = \"warn\"\nunreadable_literal = \"warn\"\nunseparated_literal_suffix = \"warn\"\nwildcard_imports = \"warn\"\nnew_without_default = \"allow\"\n",
-        "dest": "cargo/vendor/ruma-html",
-        "dest-filename": "Cargo.toml"
-    },
-    {
-        "type": "inline",
-        "contents": "{\"package\": null, \"files\": {}}",
-        "dest": "cargo/vendor/ruma-html",
-        "dest-filename": ".cargo-checksum.json"
-    },
-    {
-        "type": "shell",
-        "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/ruma-f99fc5c/crates/ruma-identifiers-validation\" \"cargo/vendor/ruma-identifiers-validation\""
-        ]
-    },
-    {
-        "type": "inline",
-        "contents": "[package]\nname = \"ruma-identifiers-validation\"\ndescription = \"Validation logic for ruma-common and ruma-macros\"\nhomepage = \"https://ruma.dev/\"\nrepository = \"https://github.com/ruma/ruma\"\nlicense = \"MIT\"\nversion = \"0.14.0\"\nedition = \"2024\"\nrust-version = \"1.89\"\n\n[package.metadata.docs.rs]\nall-features = true\n\n[features]\ncompat-arbitrary-length-ids = []\ncompat-server-signing-key-version = []\nunstable-msc4363 = []\n\n[dependencies]\njs_int = \"0.2.2\"\nthiserror = \"2.0.0\"\n\n[lints.rust]\nsemicolon_in_expressions_from_macros = \"warn\"\nunreachable_pub = \"warn\"\nunused_import_braces = \"warn\"\nunused_qualifications = \"warn\"\n\n[lints.rust.rust_2018_idioms]\nlevel = \"warn\"\npriority = -1\n\n[lints.rust.unexpected_cfgs]\nlevel = \"warn\"\ncheck-cfg = [\"cfg(ruma_identifiers_storage, values(\\\"Arc\\\", \\\"SmallVec\\\", \\\"ThinArc\\\"))\", \"cfg(ruma_unstable_exhaustive_types)\"]\n\n[lints.clippy]\nbranches_sharing_code = \"warn\"\ncloned_instead_of_copied = \"warn\"\ndbg_macro = \"warn\"\ndisallowed_types = \"warn\"\nempty_line_after_outer_attr = \"warn\"\nexhaustive_enums = \"warn\"\nexhaustive_structs = \"warn\"\ninefficient_to_string = \"warn\"\nmacro_use_imports = \"warn\"\nmanual_let_else = \"warn\"\nmap_flatten = \"warn\"\nmissing_enforced_import_renames = \"warn\"\nmod_module_files = \"warn\"\nmut_mut = \"warn\"\nnonstandard_macro_braces = \"warn\"\nsemicolon_if_nothing_returned = \"warn\"\nstr_to_string = \"warn\"\ntodo = \"warn\"\nunnecessary_semicolon = \"warn\"\nunreadable_literal = \"warn\"\nunseparated_literal_suffix = \"warn\"\nwildcard_imports = \"warn\"\nnew_without_default = \"allow\"\n",
-        "dest": "cargo/vendor/ruma-identifiers-validation",
-        "dest-filename": "Cargo.toml"
-    },
-    {
-        "type": "inline",
-        "contents": "{\"package\": null, \"files\": {}}",
-        "dest": "cargo/vendor/ruma-identifiers-validation",
-        "dest-filename": ".cargo-checksum.json"
-    },
-    {
-        "type": "shell",
-        "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/ruma-f99fc5c/crates/ruma-macros\" \"cargo/vendor/ruma-macros\""
-        ]
-    },
-    {
-        "type": "inline",
-        "contents": "[package]\ncategories = [\"api-bindings\", \"web-programming\"]\ndescription = \"Procedural macros used by the Ruma crates.\"\nhomepage = \"https://ruma.dev/\"\nkeywords = [\"matrix\", \"chat\", \"messaging\", \"ruma\"]\nlicense = \"MIT\"\nname = \"ruma-macros\"\nreadme = \"README.md\"\nrepository = \"https://github.com/ruma/ruma\"\nversion = \"0.20.2\"\nedition = \"2024\"\nrust-version = \"1.89\"\n\n[lib]\nproc-macro = true\n\n[features]\n__internal_macro_expand = [\"syn/visit-mut\"]\n\n[dependencies]\nas_variant = \"1.2.0\"\ncfg-if = \"1.0.0\"\nproc-macro-crate = \"3.1.0\"\nproc-macro2 = \"1.0.24\"\nquote = \"1.0.8\"\n\n[dependencies.ruma-identifiers-validation]\nversion = \"0.14.0\"\npath = \"crates/ruma-identifiers-validation\"\n\n[dependencies.serde]\nversion = \"1.0.164\"\nfeatures = [\"derive\"]\n\n[dependencies.syn]\nversion = \"3.0.0\"\nfeatures = [\"extra-traits\", \"full\", \"visit\"]\n\n[dependencies.toml]\nversion = \"1.1.0\"\ndefault-features = false\nfeatures = [\"parse\", \"serde\"]\n\n[lints.rust]\nsemicolon_in_expressions_from_macros = \"warn\"\nunreachable_pub = \"warn\"\nunused_import_braces = \"warn\"\nunused_qualifications = \"warn\"\n\n[lints.rust.rust_2018_idioms]\nlevel = \"warn\"\npriority = -1\n\n[lints.rust.unexpected_cfgs]\nlevel = \"warn\"\ncheck-cfg = [\"cfg(ruma_identifiers_storage, values(\\\"Arc\\\", \\\"SmallVec\\\", \\\"ThinArc\\\"))\", \"cfg(ruma_unstable_exhaustive_types)\"]\n\n[lints.clippy]\nbranches_sharing_code = \"warn\"\ncloned_instead_of_copied = \"warn\"\ndbg_macro = \"warn\"\ndisallowed_types = \"warn\"\nempty_line_after_outer_attr = \"warn\"\nexhaustive_enums = \"warn\"\nexhaustive_structs = \"warn\"\ninefficient_to_string = \"warn\"\nmacro_use_imports = \"warn\"\nmanual_let_else = \"warn\"\nmap_flatten = \"warn\"\nmissing_enforced_import_renames = \"warn\"\nmod_module_files = \"warn\"\nmut_mut = \"warn\"\nnonstandard_macro_braces = \"warn\"\nsemicolon_if_nothing_returned = \"warn\"\nstr_to_string = \"warn\"\ntodo = \"warn\"\nunnecessary_semicolon = \"warn\"\nunreadable_literal = \"warn\"\nunseparated_literal_suffix = \"warn\"\nwildcard_imports = \"warn\"\nnew_without_default = \"allow\"\n",
-        "dest": "cargo/vendor/ruma-macros",
-        "dest-filename": "Cargo.toml"
-    },
-    {
-        "type": "inline",
-        "contents": "{\"package\": null, \"files\": {}}",
-        "dest": "cargo/vendor/ruma-macros",
-        "dest-filename": ".cargo-checksum.json"
-    },
-    {
-        "type": "shell",
-        "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/ruma-f99fc5c/crates/ruma-signatures\" \"cargo/vendor/ruma-signatures\""
-        ]
-    },
-    {
-        "type": "inline",
-        "contents": "[package]\ncategories = [\"api-bindings\", \"cryptography\"]\ndescription = \"Digital signatures according to the Matrix specification.\"\nhomepage = \"https://ruma.dev/\"\nkeywords = [\"matrix\", \"chat\", \"messaging\", \"ruma\", \"cryptography\"]\nlicense = \"MIT\"\nname = \"ruma-signatures\"\nreadme = \"README.md\"\nrepository = \"https://github.com/ruma/ruma\"\nversion = \"0.22.1\"\nedition = \"2024\"\nrust-version = \"1.89\"\n\n[package.metadata.docs.rs]\nall-features = true\n\n[features]\nring-compat = [\"dep:memchr\"]\n\n[dependencies]\nbase64 = \"0.23.0\"\nserde_json = \"1.0.87\"\nsha2 = \"0.11.0\"\nthiserror = \"2.0.0\"\n\n[dependencies.ed25519-dalek]\nversion = \"3.0.0\"\nfeatures = [\"alloc\", \"pkcs8\"]\n\n[dependencies.memchr]\nversion = \"2.4\"\noptional = true\n\n[dependencies.pkcs8]\nversion = \"0.11.0\"\nfeatures = [\"alloc\"]\n\n[dependencies.rand]\nfeatures = [\"sys_rng\"]\nversion = \"0.10.1\"\n\n[dependencies.ruma-common]\nversion = \"0.20.2\"\npath = \"crates/ruma-common\"\n\n[dependencies.ruma-events]\nversion = \"0.35.2\"\npath = \"crates/ruma-events\"\n\n[dev-dependencies]\nassert_matches = \"1.5.0\"\ninsta = \"1.41.1\"\nstrass = \"0.2.0\"\n\n[lints.rust]\nsemicolon_in_expressions_from_macros = \"warn\"\nunreachable_pub = \"warn\"\nunused_import_braces = \"warn\"\nunused_qualifications = \"warn\"\n\n[lints.rust.rust_2018_idioms]\nlevel = \"warn\"\npriority = -1\n\n[lints.rust.unexpected_cfgs]\nlevel = \"warn\"\ncheck-cfg = [\"cfg(ruma_identifiers_storage, values(\\\"Arc\\\", \\\"SmallVec\\\", \\\"ThinArc\\\"))\", \"cfg(ruma_unstable_exhaustive_types)\"]\n\n[lints.clippy]\nbranches_sharing_code = \"warn\"\ncloned_instead_of_copied = \"warn\"\ndbg_macro = \"warn\"\ndisallowed_types = \"warn\"\nempty_line_after_outer_attr = \"warn\"\nexhaustive_enums = \"warn\"\nexhaustive_structs = \"warn\"\ninefficient_to_string = \"warn\"\nmacro_use_imports = \"warn\"\nmanual_let_else = \"warn\"\nmap_flatten = \"warn\"\nmissing_enforced_import_renames = \"warn\"\nmod_module_files = \"warn\"\nmut_mut = \"warn\"\nnonstandard_macro_braces = \"warn\"\nsemicolon_if_nothing_returned = \"warn\"\nstr_to_string = \"warn\"\ntodo = \"warn\"\nunnecessary_semicolon = \"warn\"\nunreadable_literal = \"warn\"\nunseparated_literal_suffix = \"warn\"\nwildcard_imports = \"warn\"\nnew_without_default = \"allow\"\n",
-        "dest": "cargo/vendor/ruma-signatures",
-        "dest-filename": "Cargo.toml"
-    },
-    {
-        "type": "inline",
-        "contents": "{\"package\": null, \"files\": {}}",
-        "dest": "cargo/vendor/ruma-signatures",
+        "contents": "{\"package\": \"7b23460f628d871a98817fb3464137a0ca4fe3ca0eb4c208af763e8197ceb46b\", \"files\": {}}",
+        "dest": "cargo/vendor/ruma-0.18.0",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/rusqlite/rusqlite-0.40.2.crate",
-        "sha256": "23f2a97da3e3873c73cb2a2e71b35c40ff95e0b1eefa8d72d8499a6928c3b5b3",
-        "dest": "cargo/vendor/rusqlite-0.40.2"
+        "url": "https://static.crates.io/crates/ruma-client-api/ruma-client-api-0.26.0.crate",
+        "sha256": "2b5683c0721fbb60a312a3800750a5fcd771989ae114a1c7db9057d5aa5520b0",
+        "dest": "cargo/vendor/ruma-client-api-0.26.0"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"23f2a97da3e3873c73cb2a2e71b35c40ff95e0b1eefa8d72d8499a6928c3b5b3\", \"files\": {}}",
-        "dest": "cargo/vendor/rusqlite-0.40.2",
+        "contents": "{\"package\": \"2b5683c0721fbb60a312a3800750a5fcd771989ae114a1c7db9057d5aa5520b0\", \"files\": {}}",
+        "dest": "cargo/vendor/ruma-client-api-0.26.0",
+        "dest-filename": ".cargo-checksum.json"
+    },
+    {
+        "type": "archive",
+        "archive-type": "tar-gzip",
+        "url": "https://static.crates.io/crates/ruma-common/ruma-common-0.21.0.crate",
+        "sha256": "74abf470717970204715ca459e6262bfa2914661742a1b76666d393c302a67b7",
+        "dest": "cargo/vendor/ruma-common-0.21.0"
+    },
+    {
+        "type": "inline",
+        "contents": "{\"package\": \"74abf470717970204715ca459e6262bfa2914661742a1b76666d393c302a67b7\", \"files\": {}}",
+        "dest": "cargo/vendor/ruma-common-0.21.0",
+        "dest-filename": ".cargo-checksum.json"
+    },
+    {
+        "type": "archive",
+        "archive-type": "tar-gzip",
+        "url": "https://static.crates.io/crates/ruma-events/ruma-events-0.36.0.crate",
+        "sha256": "1d67250468a5e7395ec8f24ab0f7e582ac1c7405272a6c0bbdc387f7172684e9",
+        "dest": "cargo/vendor/ruma-events-0.36.0"
+    },
+    {
+        "type": "inline",
+        "contents": "{\"package\": \"1d67250468a5e7395ec8f24ab0f7e582ac1c7405272a6c0bbdc387f7172684e9\", \"files\": {}}",
+        "dest": "cargo/vendor/ruma-events-0.36.0",
+        "dest-filename": ".cargo-checksum.json"
+    },
+    {
+        "type": "archive",
+        "archive-type": "tar-gzip",
+        "url": "https://static.crates.io/crates/ruma-federation-api/ruma-federation-api-0.17.0.crate",
+        "sha256": "e9d8d98d10fdecbfc006d67c38b1e5f7c4568f6ffb151298227543353532a459",
+        "dest": "cargo/vendor/ruma-federation-api-0.17.0"
+    },
+    {
+        "type": "inline",
+        "contents": "{\"package\": \"e9d8d98d10fdecbfc006d67c38b1e5f7c4568f6ffb151298227543353532a459\", \"files\": {}}",
+        "dest": "cargo/vendor/ruma-federation-api-0.17.0",
+        "dest-filename": ".cargo-checksum.json"
+    },
+    {
+        "type": "archive",
+        "archive-type": "tar-gzip",
+        "url": "https://static.crates.io/crates/ruma-html/ruma-html-0.10.0.crate",
+        "sha256": "7f430da060178156ce1ef19cb77d7144a3d120455607696343fa24449a2f3d7b",
+        "dest": "cargo/vendor/ruma-html-0.10.0"
+    },
+    {
+        "type": "inline",
+        "contents": "{\"package\": \"7f430da060178156ce1ef19cb77d7144a3d120455607696343fa24449a2f3d7b\", \"files\": {}}",
+        "dest": "cargo/vendor/ruma-html-0.10.0",
+        "dest-filename": ".cargo-checksum.json"
+    },
+    {
+        "type": "archive",
+        "archive-type": "tar-gzip",
+        "url": "https://static.crates.io/crates/ruma-identifiers-validation/ruma-identifiers-validation-0.14.1.crate",
+        "sha256": "298498dd2676dc94ffb81649531a37984ec21788cb1735c2ea9c85cbfa462247",
+        "dest": "cargo/vendor/ruma-identifiers-validation-0.14.1"
+    },
+    {
+        "type": "inline",
+        "contents": "{\"package\": \"298498dd2676dc94ffb81649531a37984ec21788cb1735c2ea9c85cbfa462247\", \"files\": {}}",
+        "dest": "cargo/vendor/ruma-identifiers-validation-0.14.1",
+        "dest-filename": ".cargo-checksum.json"
+    },
+    {
+        "type": "archive",
+        "archive-type": "tar-gzip",
+        "url": "https://static.crates.io/crates/ruma-macros/ruma-macros-0.20.3.crate",
+        "sha256": "a4625d3bef3388bc04377ba9fa2fcb81d12ddc001047b5f2f52be7aa58651e15",
+        "dest": "cargo/vendor/ruma-macros-0.20.3"
+    },
+    {
+        "type": "inline",
+        "contents": "{\"package\": \"a4625d3bef3388bc04377ba9fa2fcb81d12ddc001047b5f2f52be7aa58651e15\", \"files\": {}}",
+        "dest": "cargo/vendor/ruma-macros-0.20.3",
+        "dest-filename": ".cargo-checksum.json"
+    },
+    {
+        "type": "archive",
+        "archive-type": "tar-gzip",
+        "url": "https://static.crates.io/crates/ruma-signatures/ruma-signatures-0.23.0.crate",
+        "sha256": "dbacddc59e931d0349bdee7de3d4eb26135b83461b03e21df27994d6f421682c",
+        "dest": "cargo/vendor/ruma-signatures-0.23.0"
+    },
+    {
+        "type": "inline",
+        "contents": "{\"package\": \"dbacddc59e931d0349bdee7de3d4eb26135b83461b03e21df27994d6f421682c\", \"files\": {}}",
+        "dest": "cargo/vendor/ruma-signatures-0.23.0",
+        "dest-filename": ".cargo-checksum.json"
+    },
+    {
+        "type": "archive",
+        "archive-type": "tar-gzip",
+        "url": "https://static.crates.io/crates/rusqlite/rusqlite-0.41.1.crate",
+        "sha256": "da9bba6f3506135e120a6586df05be18b48d18896600646a4bec8f993d91a594",
+        "dest": "cargo/vendor/rusqlite-0.41.1"
+    },
+    {
+        "type": "inline",
+        "contents": "{\"package\": \"da9bba6f3506135e120a6586df05be18b48d18896600646a4bec8f993d91a594\", \"files\": {}}",
+        "dest": "cargo/vendor/rusqlite-0.41.1",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -5031,14 +4981,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/rustls-pki-types/rustls-pki-types-1.15.1.crate",
-        "sha256": "2f4925028c7eb5d1fcdaf196971378ed9d2c1c4efc7dc5d011256f76c99c0a96",
-        "dest": "cargo/vendor/rustls-pki-types-1.15.1"
+        "url": "https://static.crates.io/crates/rustls-pki-types/rustls-pki-types-1.16.0.crate",
+        "sha256": "102f35f7de7b06d8c61f1cff6592f5253e0dea431c74867aad5dfd70f44663fb",
+        "dest": "cargo/vendor/rustls-pki-types-1.16.0"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"2f4925028c7eb5d1fcdaf196971378ed9d2c1c4efc7dc5d011256f76c99c0a96\", \"files\": {}}",
-        "dest": "cargo/vendor/rustls-pki-types-1.15.1",
+        "contents": "{\"package\": \"102f35f7de7b06d8c61f1cff6592f5253e0dea431c74867aad5dfd70f44663fb\", \"files\": {}}",
+        "dest": "cargo/vendor/rustls-pki-types-1.16.0",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -5070,14 +5020,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/rustls-webpki/rustls-webpki-0.103.16.crate",
-        "sha256": "4443b1b6d39d7c663139942cc4558262562d2c84123bb6282ef177009ca8b281",
-        "dest": "cargo/vendor/rustls-webpki-0.103.16"
+        "url": "https://static.crates.io/crates/rustls-webpki/rustls-webpki-0.103.17.crate",
+        "sha256": "e3a0760a887c14823fca5a1c970b01d47c328c696c0c64829d1df50e8f853fd5",
+        "dest": "cargo/vendor/rustls-webpki-0.103.17"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"4443b1b6d39d7c663139942cc4558262562d2c84123bb6282ef177009ca8b281\", \"files\": {}}",
-        "dest": "cargo/vendor/rustls-webpki-0.103.16",
+        "contents": "{\"package\": \"e3a0760a887c14823fca5a1c970b01d47c328c696c0c64829d1df50e8f853fd5\", \"files\": {}}",
+        "dest": "cargo/vendor/rustls-webpki-0.103.17",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -5421,14 +5371,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/sha2/sha2-0.11.1.crate",
-        "sha256": "47d7069beb7d6ac7b9acd1039986e73443f24234f41074da099d6f994ac9ad19",
-        "dest": "cargo/vendor/sha2-0.11.1"
+        "url": "https://static.crates.io/crates/sha2/sha2-0.11.2.crate",
+        "sha256": "5b0e5c7d67bc53f435386b2130fdc900488c5703770f6d8a4633060e34288a27",
+        "dest": "cargo/vendor/sha2-0.11.2"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"47d7069beb7d6ac7b9acd1039986e73443f24234f41074da099d6f994ac9ad19\", \"files\": {}}",
-        "dest": "cargo/vendor/sha2-0.11.1",
+        "contents": "{\"package\": \"5b0e5c7d67bc53f435386b2130fdc900488c5703770f6d8a4633060e34288a27\", \"files\": {}}",
+        "dest": "cargo/vendor/sha2-0.11.2",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -5551,14 +5501,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/smallvec/smallvec-1.16.5.crate",
-        "sha256": "149309498a5f7334b12ddae0cad8aba81ce785fe91755068867e017cf98fee46",
-        "dest": "cargo/vendor/smallvec-1.16.5"
+        "url": "https://static.crates.io/crates/smallvec/smallvec-1.16.6.crate",
+        "sha256": "3244542535d5de959d90ec55d1b5ff0fd2bb7b1310223907d5f11932847f7b59",
+        "dest": "cargo/vendor/smallvec-1.16.6"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"149309498a5f7334b12ddae0cad8aba81ce785fe91755068867e017cf98fee46\", \"files\": {}}",
-        "dest": "cargo/vendor/smallvec-1.16.5",
+        "contents": "{\"package\": \"3244542535d5de959d90ec55d1b5ff0fd2bb7b1310223907d5f11932847f7b59\", \"files\": {}}",
+        "dest": "cargo/vendor/smallvec-1.16.6",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -5577,27 +5527,27 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/sourceview5/sourceview5-0.11.2.crate",
-        "sha256": "a5b64e13e9ae8d8e35529a2d32d80c7ecd60ffb348c1188b5b790676f5d5b50c",
-        "dest": "cargo/vendor/sourceview5-0.11.2"
+        "url": "https://static.crates.io/crates/sourceview5/sourceview5-0.11.3.crate",
+        "sha256": "44f7611f8df7133b9cec702bf3fdb392125cc4eb1260c26185d08afcec852017",
+        "dest": "cargo/vendor/sourceview5-0.11.3"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"a5b64e13e9ae8d8e35529a2d32d80c7ecd60ffb348c1188b5b790676f5d5b50c\", \"files\": {}}",
-        "dest": "cargo/vendor/sourceview5-0.11.2",
+        "contents": "{\"package\": \"44f7611f8df7133b9cec702bf3fdb392125cc4eb1260c26185d08afcec852017\", \"files\": {}}",
+        "dest": "cargo/vendor/sourceview5-0.11.3",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/sourceview5-sys/sourceview5-sys-0.11.2.crate",
-        "sha256": "23a6d23d5b5a052b39ad92ff8ab0730cff284378d7f97012368317a5e622452e",
-        "dest": "cargo/vendor/sourceview5-sys-0.11.2"
+        "url": "https://static.crates.io/crates/sourceview5-sys/sourceview5-sys-0.11.3.crate",
+        "sha256": "22aec61f6a3df59c2a54a4cfbc08baa884078704e56ebe50189b871ec056c1d3",
+        "dest": "cargo/vendor/sourceview5-sys-0.11.3"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"23a6d23d5b5a052b39ad92ff8ab0730cff284378d7f97012368317a5e622452e\", \"files\": {}}",
-        "dest": "cargo/vendor/sourceview5-sys-0.11.2",
+        "contents": "{\"package\": \"22aec61f6a3df59c2a54a4cfbc08baa884078704e56ebe50189b871ec056c1d3\", \"files\": {}}",
+        "dest": "cargo/vendor/sourceview5-sys-0.11.3",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -5720,14 +5670,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/syn/syn-3.0.9.crate",
-        "sha256": "d78c8dee4c7bf0e14673097256fed6142ce9d3b85a408189d07482442145823b",
-        "dest": "cargo/vendor/syn-3.0.9"
+        "url": "https://static.crates.io/crates/syn/syn-3.0.10.crate",
+        "sha256": "4ae9ccbea3a7b0b09443036490c8f34a8b1b760fd345e5c0dae0aac718faea79",
+        "dest": "cargo/vendor/syn-3.0.10"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"d78c8dee4c7bf0e14673097256fed6142ce9d3b85a408189d07482442145823b\", \"files\": {}}",
-        "dest": "cargo/vendor/syn-3.0.9",
+        "contents": "{\"package\": \"4ae9ccbea3a7b0b09443036490c8f34a8b1b760fd345e5c0dae0aac718faea79\", \"files\": {}}",
+        "dest": "cargo/vendor/syn-3.0.10",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -6045,14 +5995,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/toml/toml-1.2.1+spec-1.1.0.crate",
-        "sha256": "d5755c51863cdac711f1956baf8eb9588e060755f7d3c4c979e70ea1e1f32cd7",
-        "dest": "cargo/vendor/toml-1.2.1+spec-1.1.0"
+        "url": "https://static.crates.io/crates/toml/toml-1.2.3+spec-1.1.0.crate",
+        "sha256": "26b1f26e9485c1fa43ee89fe76e9f3fb9e2e52bb227f8594b4d687496b83d073",
+        "dest": "cargo/vendor/toml-1.2.3+spec-1.1.0"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"d5755c51863cdac711f1956baf8eb9588e060755f7d3c4c979e70ea1e1f32cd7\", \"files\": {}}",
-        "dest": "cargo/vendor/toml-1.2.1+spec-1.1.0",
+        "contents": "{\"package\": \"26b1f26e9485c1fa43ee89fe76e9f3fb9e2e52bb227f8594b4d687496b83d073\", \"files\": {}}",
+        "dest": "cargo/vendor/toml-1.2.3+spec-1.1.0",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -6071,27 +6021,27 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/toml_edit/toml_edit-0.25.19+spec-1.1.0.crate",
-        "sha256": "dd43688c4858d7264ae1cf9a9f874a67c3feb74a883b1cd7bebd6a4ea8307218",
-        "dest": "cargo/vendor/toml_edit-0.25.19+spec-1.1.0"
+        "url": "https://static.crates.io/crates/toml_edit/toml_edit-0.25.21+spec-1.1.0.crate",
+        "sha256": "88497dab46de5bf343ec66b05c251e48c6213f3e9170c70a70a823f7abe886a4",
+        "dest": "cargo/vendor/toml_edit-0.25.21+spec-1.1.0"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"dd43688c4858d7264ae1cf9a9f874a67c3feb74a883b1cd7bebd6a4ea8307218\", \"files\": {}}",
-        "dest": "cargo/vendor/toml_edit-0.25.19+spec-1.1.0",
+        "contents": "{\"package\": \"88497dab46de5bf343ec66b05c251e48c6213f3e9170c70a70a823f7abe886a4\", \"files\": {}}",
+        "dest": "cargo/vendor/toml_edit-0.25.21+spec-1.1.0",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/toml_parser/toml_parser-1.1.5+spec-1.1.0.crate",
-        "sha256": "baa693a8032d7e1cada7d0041e96126df243179ff061456783ac7f12bda4744c",
-        "dest": "cargo/vendor/toml_parser-1.1.5+spec-1.1.0"
+        "url": "https://static.crates.io/crates/toml_parser/toml_parser-1.1.7+spec-1.1.0.crate",
+        "sha256": "0bb28d6e049a9766c3bd91a8326e6179f5b132dec87906bb97018ef7a2f3431a",
+        "dest": "cargo/vendor/toml_parser-1.1.7+spec-1.1.0"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"baa693a8032d7e1cada7d0041e96126df243179ff061456783ac7f12bda4744c\", \"files\": {}}",
-        "dest": "cargo/vendor/toml_parser-1.1.5+spec-1.1.0",
+        "contents": "{\"package\": \"0bb28d6e049a9766c3bd91a8326e6179f5b132dec87906bb97018ef7a2f3431a\", \"files\": {}}",
+        "dest": "cargo/vendor/toml_parser-1.1.7+spec-1.1.0",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -6409,14 +6359,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/url/url-2.5.8.crate",
-        "sha256": "ff67a8a4397373c3ef660812acab3268222035010ab8680ec4215f38ba3d0eed",
-        "dest": "cargo/vendor/url-2.5.8"
+        "url": "https://static.crates.io/crates/url/url-2.5.9.crate",
+        "sha256": "f00cd2407bb42c0ef17be88d4cf020f5cceffd121665bac9b8b9493a369b3b1a",
+        "dest": "cargo/vendor/url-2.5.9"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"ff67a8a4397373c3ef660812acab3268222035010ab8680ec4215f38ba3d0eed\", \"files\": {}}",
-        "dest": "cargo/vendor/url-2.5.8",
+        "contents": "{\"package\": \"f00cd2407bb42c0ef17be88d4cf020f5cceffd121665bac9b8b9493a369b3b1a\", \"files\": {}}",
+        "dest": "cargo/vendor/url-2.5.9",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -6448,14 +6398,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/uuid/uuid-1.29.1.crate",
-        "sha256": "4a06f08a856b009bc7bbaf7d3e79808595d032dd19074c0c2ef26e49e03e6bdc",
-        "dest": "cargo/vendor/uuid-1.29.1"
+        "url": "https://static.crates.io/crates/uuid/uuid-1.29.3.crate",
+        "sha256": "3c14b15dffa2f4bd712103e857140aa04a4f2ff6e955c77d7eb8e53ee02a3b64",
+        "dest": "cargo/vendor/uuid-1.29.3"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"4a06f08a856b009bc7bbaf7d3e79808595d032dd19074c0c2ef26e49e03e6bdc\", \"files\": {}}",
-        "dest": "cargo/vendor/uuid-1.29.1",
+        "contents": "{\"package\": \"3c14b15dffa2f4bd712103e857140aa04a4f2ff6e955c77d7eb8e53ee02a3b64\", \"files\": {}}",
+        "dest": "cargo/vendor/uuid-1.29.3",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -6526,14 +6476,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/walkdir/walkdir-2.5.0.crate",
-        "sha256": "29790946404f91d9c5d06f9874efddea1dc06c5efe94541a7d6863108e3a5e4b",
-        "dest": "cargo/vendor/walkdir-2.5.0"
+        "url": "https://static.crates.io/crates/walkdir/walkdir-2.5.1.crate",
+        "sha256": "b42e295b7452c4604982280d8586001fcad9b8b201cac67bca9771e7a7475403",
+        "dest": "cargo/vendor/walkdir-2.5.1"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"29790946404f91d9c5d06f9874efddea1dc06c5efe94541a7d6863108e3a5e4b\", \"files\": {}}",
-        "dest": "cargo/vendor/walkdir-2.5.0",
+        "contents": "{\"package\": \"b42e295b7452c4604982280d8586001fcad9b8b201cac67bca9771e7a7475403\", \"files\": {}}",
+        "dest": "cargo/vendor/walkdir-2.5.1",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -6721,14 +6671,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/webpki-root-certs/webpki-root-certs-1.0.11.crate",
-        "sha256": "e49d0e65abc00c142e8f9428da991da9f1a250c39be97459901eb12b9b49f62a",
-        "dest": "cargo/vendor/webpki-root-certs-1.0.11"
+        "url": "https://static.crates.io/crates/webpki-root-certs/webpki-root-certs-1.0.12.crate",
+        "sha256": "293198dcebfb821155b5092ab94b5a82ff180eddd7241df3bd6e66a4ffd1a585",
+        "dest": "cargo/vendor/webpki-root-certs-1.0.12"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"e49d0e65abc00c142e8f9428da991da9f1a250c39be97459901eb12b9b49f62a\", \"files\": {}}",
-        "dest": "cargo/vendor/webpki-root-certs-1.0.11",
+        "contents": "{\"package\": \"293198dcebfb821155b5092ab94b5a82ff180eddd7241df3bd6e66a4ffd1a585\", \"files\": {}}",
+        "dest": "cargo/vendor/webpki-root-certs-1.0.12",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -7163,14 +7113,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/xxhash-rust/xxhash-rust-0.8.19.crate",
-        "sha256": "550a2b930b62486a393c52d5c3b84bff264b28aa437ed64694d31e93b1757af7",
-        "dest": "cargo/vendor/xxhash-rust-0.8.19"
+        "url": "https://static.crates.io/crates/xxhash-rust/xxhash-rust-0.8.21.crate",
+        "sha256": "40de123dbb523ebcc00d61ec01840ad192578afc378d859f3429caa38308fad5",
+        "dest": "cargo/vendor/xxhash-rust-0.8.21"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"550a2b930b62486a393c52d5c3b84bff264b28aa437ed64694d31e93b1757af7\", \"files\": {}}",
-        "dest": "cargo/vendor/xxhash-rust-0.8.19",
+        "contents": "{\"package\": \"40de123dbb523ebcc00d61ec01840ad192578afc378d859f3429caa38308fad5\", \"files\": {}}",
+        "dest": "cargo/vendor/xxhash-rust-0.8.21",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -7202,27 +7152,27 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/zbus/zbus-6.2.1.crate",
-        "sha256": "0ddb2961d9587ef9f24ad14cde1c3bc4c5edc9f1525932a8cffdd5bd98886eb9",
-        "dest": "cargo/vendor/zbus-6.2.1"
+        "url": "https://static.crates.io/crates/zbus/zbus-6.5.0.crate",
+        "sha256": "9a7f9f5dd97fa527c1202ba1cb35d48e07f77d4de8542317c854f7aef22b0668",
+        "dest": "cargo/vendor/zbus-6.5.0"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"0ddb2961d9587ef9f24ad14cde1c3bc4c5edc9f1525932a8cffdd5bd98886eb9\", \"files\": {}}",
-        "dest": "cargo/vendor/zbus-6.2.1",
+        "contents": "{\"package\": \"9a7f9f5dd97fa527c1202ba1cb35d48e07f77d4de8542317c854f7aef22b0668\", \"files\": {}}",
+        "dest": "cargo/vendor/zbus-6.5.0",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/zbus_macros/zbus_macros-6.2.1.crate",
-        "sha256": "083b38add47c340fc12ec560124fb1d9c23acb584f7021099f85ec6587a03c54",
-        "dest": "cargo/vendor/zbus_macros-6.2.1"
+        "url": "https://static.crates.io/crates/zbus_macros/zbus_macros-6.5.0.crate",
+        "sha256": "2f5aa7f2c4ea81b7ccfb26bafefdb4d1a44dd9d4f82c8426173a3727311743e4",
+        "dest": "cargo/vendor/zbus_macros-6.5.0"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"083b38add47c340fc12ec560124fb1d9c23acb584f7021099f85ec6587a03c54\", \"files\": {}}",
-        "dest": "cargo/vendor/zbus_macros-6.2.1",
+        "contents": "{\"package\": \"2f5aa7f2c4ea81b7ccfb26bafefdb4d1a44dd9d4f82c8426173a3727311743e4\", \"files\": {}}",
+        "dest": "cargo/vendor/zbus_macros-6.5.0",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -7241,40 +7191,40 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/zcheapstr/zcheapstr-1.2.0.crate",
-        "sha256": "939f186d9ecebe044315a5cb6d6f78568bbc21152adc954d5a0c2f58bdbc9920",
-        "dest": "cargo/vendor/zcheapstr-1.2.0"
+        "url": "https://static.crates.io/crates/zcheapstr/zcheapstr-1.4.0.crate",
+        "sha256": "2da34e7164b75d803c3197b86e6cf61b874106fbd472c5082575a8bc5fbd0907",
+        "dest": "cargo/vendor/zcheapstr-1.4.0"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"939f186d9ecebe044315a5cb6d6f78568bbc21152adc954d5a0c2f58bdbc9920\", \"files\": {}}",
-        "dest": "cargo/vendor/zcheapstr-1.2.0",
+        "contents": "{\"package\": \"2da34e7164b75d803c3197b86e6cf61b874106fbd472c5082575a8bc5fbd0907\", \"files\": {}}",
+        "dest": "cargo/vendor/zcheapstr-1.4.0",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/zerocopy/zerocopy-0.8.63.crate",
-        "sha256": "e5fe1f8f1b06191a00962174c61aa5005e0bb391a6d80d07e24d115c01a92ed8",
-        "dest": "cargo/vendor/zerocopy-0.8.63"
+        "url": "https://static.crates.io/crates/zerocopy/zerocopy-0.8.66.crate",
+        "sha256": "cba8a86aee14fc8cc6c208af60854b3d4ab7185a9a369a12c648faa2716ff42a",
+        "dest": "cargo/vendor/zerocopy-0.8.66"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"e5fe1f8f1b06191a00962174c61aa5005e0bb391a6d80d07e24d115c01a92ed8\", \"files\": {}}",
-        "dest": "cargo/vendor/zerocopy-0.8.63",
+        "contents": "{\"package\": \"cba8a86aee14fc8cc6c208af60854b3d4ab7185a9a369a12c648faa2716ff42a\", \"files\": {}}",
+        "dest": "cargo/vendor/zerocopy-0.8.66",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/zerocopy-derive/zerocopy-derive-0.8.63.crate",
-        "sha256": "863ad3ac83293fb4d740aedbfdc9240dd8d1a50c1099acd76ce80ce7c7230c7f",
-        "dest": "cargo/vendor/zerocopy-derive-0.8.63"
+        "url": "https://static.crates.io/crates/zerocopy-derive/zerocopy-derive-0.8.66.crate",
+        "sha256": "f89bca3b96ceb3cfcb4572790402f977442270d252b9a8504ebc258760c55f94",
+        "dest": "cargo/vendor/zerocopy-derive-0.8.66"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"863ad3ac83293fb4d740aedbfdc9240dd8d1a50c1099acd76ce80ce7c7230c7f\", \"files\": {}}",
-        "dest": "cargo/vendor/zerocopy-derive-0.8.63",
+        "contents": "{\"package\": \"f89bca3b96ceb3cfcb4572790402f977442270d252b9a8504ebc258760c55f94\", \"files\": {}}",
+        "dest": "cargo/vendor/zerocopy-derive-0.8.66",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -7306,14 +7256,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/zeroize/zeroize-1.9.1.crate",
-        "sha256": "e13084392c5e4bc371903e2935a5eaeed24905a7511356b883835e18a78f6879",
-        "dest": "cargo/vendor/zeroize-1.9.1"
+        "url": "https://static.crates.io/crates/zeroize/zeroize-1.9.2.crate",
+        "sha256": "85ccff8a4805aba1eaa4cd4afcd49f7557dd2cf5fd79ffc37f8959466effc5aa",
+        "dest": "cargo/vendor/zeroize-1.9.2"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"e13084392c5e4bc371903e2935a5eaeed24905a7511356b883835e18a78f6879\", \"files\": {}}",
-        "dest": "cargo/vendor/zeroize-1.9.1",
+        "contents": "{\"package\": \"85ccff8a4805aba1eaa4cd4afcd49f7557dd2cf5fd79ffc37f8959466effc5aa\", \"files\": {}}",
+        "dest": "cargo/vendor/zeroize-1.9.2",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -7397,14 +7347,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/zlib-rs/zlib-rs-0.6.8.crate",
-        "sha256": "b268e58e7c693d7c271f93ffc4ba3b380412554231c85bf61ca7af91042a4112",
-        "dest": "cargo/vendor/zlib-rs-0.6.8"
+        "url": "https://static.crates.io/crates/zlib-rs/zlib-rs-0.6.9.crate",
+        "sha256": "aa76918995d776d9dd34d371030be228d021137449771493d56e29f77e4148ac",
+        "dest": "cargo/vendor/zlib-rs-0.6.9"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"b268e58e7c693d7c271f93ffc4ba3b380412554231c85bf61ca7af91042a4112\", \"files\": {}}",
-        "dest": "cargo/vendor/zlib-rs-0.6.8",
+        "contents": "{\"package\": \"aa76918995d776d9dd34d371030be228d021137449771493d56e29f77e4148ac\", \"files\": {}}",
+        "dest": "cargo/vendor/zlib-rs-0.6.9",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -7423,19 +7373,19 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/zruntime/zruntime-0.2.2.crate",
-        "sha256": "23ef5ed7d628cdf0af82f93dfe03330a8e37383bf7422a1d3d6eb72326680be5",
-        "dest": "cargo/vendor/zruntime-0.2.2"
+        "url": "https://static.crates.io/crates/zruntime/zruntime-0.2.4.crate",
+        "sha256": "ac67096b97c00742108c4674db6bb6178adb78c4b66a506b0e4a7a9593aa5d9e",
+        "dest": "cargo/vendor/zruntime-0.2.4"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"23ef5ed7d628cdf0af82f93dfe03330a8e37383bf7422a1d3d6eb72326680be5\", \"files\": {}}",
-        "dest": "cargo/vendor/zruntime-0.2.2",
+        "contents": "{\"package\": \"ac67096b97c00742108c4674db6bb6178adb78c4b66a506b0e4a7a9593aa5d9e\", \"files\": {}}",
+        "dest": "cargo/vendor/zruntime-0.2.4",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "inline",
-        "contents": "[source.vendored-sources]\ndirectory = \"cargo/vendor\"\n\n[source.crates-io]\nreplace-with = \"vendored-sources\"\n\n[source.\"https://github.com/matrix-org/matrix-rust-sdk\"]\ngit = \"https://github.com/matrix-org/matrix-rust-sdk\"\nreplace-with = \"vendored-sources\"\nrev = \"2d6248ed00e5ddbac3d016200021ec9c733412e1\"\n\n[source.\"https://github.com/ruma/ruma\"]\ngit = \"https://github.com/ruma/ruma\"\nreplace-with = \"vendored-sources\"\nrev = \"f99fc5c53a7ee3057a9203f76a0ad12839d67be6\"\n",
+        "contents": "[source.vendored-sources]\ndirectory = \"cargo/vendor\"\n\n[source.crates-io]\nreplace-with = \"vendored-sources\"\n",
         "dest": "cargo",
         "dest-filename": "config"
     }

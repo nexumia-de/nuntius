@@ -16,10 +16,10 @@ const MATRIX_GATEWAY_PATH: &str = "/_matrix/push/v1/notify";
 ///
 /// Returns whether the pusher was set.
 pub(super) async fn set(session: &Session, endpoint: &str) -> bool {
-    let client = session.client();
+    let http_client = session.client().http_client().raw().clone();
     let gateway_endpoint = endpoint.to_owned();
     let gateway =
-        spawn_tokio!(async move { matrix_gateway(client.http_client(), &gateway_endpoint).await })
+        spawn_tokio!(async move { matrix_gateway(&http_client, &gateway_endpoint).await })
             .await
             .expect("task was not aborted");
 
