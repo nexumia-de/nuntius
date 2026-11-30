@@ -1,5 +1,8 @@
 # Directory Update Log
 
+## 2026-11-30
+* **Fix**: [Flatpak build and releases](flatpak.md): upstream merge of #26 on a branch: upstream's `Cargo.lock` moved `curve25519-dalek` to 5.1.0 and `tempfile` to `getrandom` 0.3.4, so `build-aux/nuntius-cargo-sources.json` was regenerated; the fork's code passes upstream's rustfmt nightly unchanged.
+
 ## 2026-11-29
 * **Fix**: [Fork workflow](fork-workflow.md), [bundled dependencies](dependencies.md): upstream merge of #22 (matrix-sdk 0.20, ruma 0.18 from crates.io, new rustfmt) on a branch: `build-aux/nuntius-cargo-sources.json` regenerated (568 crates, no git sources), `src/unifiedpush/pusher.rs` takes the `reqwest::Client` through `HttpClient::raw()` (matrix-sdk 0.20 wraps it), fork comments rewrapped for upstream's rustfmt; the sync pull request gets no CI runs, so the fork workflow describes how to review it.
 * **Update**: [Push notifications](push-notifications.md): the notes on matrix-rust-sdk's notification client name the version Fractal now uses (0.20.0 from crates.io) and were checked against it.
