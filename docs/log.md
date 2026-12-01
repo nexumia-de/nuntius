@@ -1,5 +1,8 @@
 # Directory Update Log
 
+## 2026-12-01
+* **Update**: [Owner checks](owner-checks.md#app-icon): an agent looked on the phone: the installed Nuntius (14.3 from a local bundle of 2026-11-04) does not carry the own icon yet, the shared repository offers 0.3.0; the look on the app grid stays the owner's check. The push and release checks need the owner's account and repository settings and were not touched.
+
 ## 2026-11-30
 * **Fix**: [Flatpak build and releases](flatpak.md): upstream merge of #26 on a branch: upstream's `Cargo.lock` moved `curve25519-dalek` to 5.1.0 and `tempfile` to `getrandom` 0.3.4, so `build-aux/nuntius-cargo-sources.json` was regenerated; the fork's code passes upstream's rustfmt nightly unchanged.
 

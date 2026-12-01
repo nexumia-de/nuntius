@@ -59,3 +59,9 @@ From #5; [decision](decisions/app-icon.md).
 - [ ] The icon looks right on the phone's app grid, in the app switcher
       and in a notification. To change it, replace the three files
       `data/icons/de.nexumia.Nuntius*.svg`.
+      (phone 2026-12-01, an agent: not testable without the real Phosh
+      screen. Read-only facts: the installed Nuntius is version 14.3,
+      built 2026-11-04, from a local bundle (remote `nuntius-origin`);
+      its exported icons differ from the three files in `data/icons/`,
+      so it predates the own icon. The shared repository `nexumia`
+      offers 0.3.0; check the icon after switching to that build.)
