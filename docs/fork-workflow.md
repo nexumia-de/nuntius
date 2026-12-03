@@ -41,7 +41,8 @@ API changes of upstream's crate upgrades. If anything needs a commit,
 that branch becomes the merge pull request and gets the CI runs; the
 sync pull request closes as merged with it.
 The pull request carries the label `no-changelog`: upstream's commits
-have no changelog fragment. After a merge that brought in an upstream
+have no changelog fragment. A replacement merge branch needs the label
+too, or the required check *Changelog* stays red. After a merge that brought in an upstream
 release, the next fork pull request adds a fragment naming it
 ([version scheme](decisions/version-scheme.md)).
 
@@ -73,7 +74,9 @@ repository settings: the owner imports the file once
 ([owner checks](owner-checks.md#branch-protection)). Renaming the
 calling job `flatpak` or `release` renames a required check; change the
 file in the same pull request. *Cargo sources* and *Build scripts* are
-not required, so check them on a pull request before merging.
+not required, so check them on a pull request before merging. The
+ruleset allows only merge commits and squash: *Rebase and merge* would
+rewrite upstream's commits like a squash does.
 
 ## Small diff
 

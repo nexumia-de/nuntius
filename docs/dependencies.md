@@ -30,7 +30,8 @@ Shared rules:
 CI (phosh-toolkit's Flatpak workflow) fails if a module of
 `build-aux/de.nexumia.Nuntius.json` other than the app is missing here
 or installs no licence files into
-`/app/share/licenses/de.nexumia.Nuntius/<module>/`.
+`/app/share/licenses/<app id>/<module>/` (the nightly's id ends in
+`.Devel`, so the manifest writes `${FLATPAK_DEST}/share/licenses/${FLATPAK_ID}/<module>`).
 
 Nuntius, like Fractal, is `GPL-3.0-or-later`; every licence below allows
 redistribution with it. The GNOME runtime (GTK, libadwaita, GStreamer,
