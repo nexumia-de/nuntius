@@ -2,7 +2,8 @@
 
 ## 2026-12-03
 * **Fix**: [Flatpak build and releases](flatpak.md) (#24): the nightly build (`de.nexumia.Nuntius.Devel`) failed *Check licence files* since 2026-11-22 because the manifest installed the licence texts of grass, protobuf-c and libshumate under the literal id `de.nexumia.Nuntius`; they now use `${FLATPAK_DEST}/share/licenses/${FLATPAK_ID}/`. The manifest keeps its own libshumate module (it needs `-Dvector_renderer=true`), not phosh-toolkit's `flatpak/libshumate.yml`.
-* **Creation**: [Fork workflow](fork-workflow.md#merging) (#24): `.github/rulesets/main.json` for `phosh` (required `flatpak / Flatpak OK` and `release / Changelog`, no bypass actors); [owner checks](owner-checks.md#branch-protection) lists the import.
+* **Fix**: [Flatpak build and releases](flatpak.md#manifest) (#31): Meson 1.12.1 in the GNOME 51 SDK passes `RUSTFLAGS` to its Rust sanity check without the quotes of `--cfg=ruma_identifiers_storage="ThinArc"`, so the app module failed; the manifest sets `RUMA_IDENTIFIERS_STORAGE=ThinArc` instead (same identifiers, checked with ruma-common 0.21.0: `OwnedUserId` is 8 bytes either way).
+* **Creation**: [Fork workflow](fork-workflow.md#merging) (#24): `.github/rulesets/main.json` for `phosh` (required `flatpak / Flatpak OK` and `release / Changelog`, no bypass actors, not strict because the sync pull request's head `main` can never be up to date with `phosh`); [owner checks](owner-checks.md#branch-protection) lists the import. The sync pull request's runs wait for approval; the fork workflow says how.
 * **Update**: `AGENTS.md` (#24): agents merge reviewed pull requests once the checks are green, as in phosh-toolkit's `core.md`; release pull requests stay with the owner; upstream merges use a merge commit and `main` is never deleted.
 
 ## 2026-12-01

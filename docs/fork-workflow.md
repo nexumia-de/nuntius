@@ -27,8 +27,11 @@ request `main` -> `phosh`. Merge it with a merge commit. Conflicts are
 resolved on a branch from `phosh`. When upstream changed `Cargo.lock`,
 the vendored cargo sources must be regenerated on such a branch as well
 ([Flatpak build and releases](flatpak.md#keeping-the-crates-in-step)).
-GitHub starts no workflows for a pull request opened with the
-workflow's own token, so the sync pull request shows no checks at all.
+The workflow opens the sync pull request with its own token, so GitHub
+holds its *Flatpak* and *Release* runs as `action_required` (seen on
+#30, 2026-12-01); the required checks report only after someone
+approves them (`gh run list --branch main`, then
+`gh api -X POST repos/nexumia-de/nuntius/actions/runs/<id>/approve`).
 Review it by merging `main` into a branch from `phosh`: run
 `build-aux/update-cargo-sources.sh --check`, upstream's rustfmt on the
 fork's code (`cargo +nightly-<RUST_NIGHTLY_VERSION from .gitlab-ci.yml>
@@ -59,7 +62,13 @@ the next merge conflict on the same changes.
 `.github/rulesets/main.json` protects `phosh`: no deletion, no force
 push, a pull request, and the checks `flatpak / Flatpak OK` and
 `release / Changelog`, with no bypass actors, so even the owner's
-account merges through a pull request. Agents cannot read or change
+account merges through a pull request. Unlike the other apps' rulesets
+it does not require the branch to be up to date
+(`strict_required_status_checks_policy: false`): the sync pull
+request's head is the mirror `main`, which never contains `phosh`, so a
+strict rule would block every upstream merge, and GitHub's *Update
+branch* would merge `phosh` into `main`. The push build on `phosh`
+catches what two pull requests break together. Agents cannot read or change
 repository settings: the owner imports the file once
 ([owner checks](owner-checks.md#branch-protection)). Renaming the
 calling job `flatpak` or `release` renames a required check; change the
