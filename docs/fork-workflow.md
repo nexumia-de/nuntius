@@ -42,6 +42,30 @@ have no changelog fragment. After a merge that brought in an upstream
 release, the next fork pull request adds a fragment naming it
 ([version scheme](decisions/version-scheme.md)).
 
+## Merging
+
+Agents merge reviewed pull requests once the required checks are green
+(phosh-toolkit `agents/core.md`); the author never merges their own. The
+owner keeps the release pull requests (`Release v…`).
+
+| Pull request | Merge | Branch |
+|---|---|---|
+| Fork work | squash | delete |
+| `Merge upstream main` (sync pull request or its replacement branch) | merge commit, never squash | `main` is never deleted |
+
+Squashing an upstream merge would rewrite upstream's commits and make
+the next merge conflict on the same changes.
+
+`.github/rulesets/main.json` protects `phosh`: no deletion, no force
+push, a pull request, and the checks `flatpak / Flatpak OK` and
+`release / Changelog`, with no bypass actors, so even the owner's
+account merges through a pull request. Agents cannot read or change
+repository settings: the owner imports the file once
+([owner checks](owner-checks.md#branch-protection)). Renaming the
+calling job `flatpak` or `release` renames a required check; change the
+file in the same pull request. *Cargo sources* and *Build scripts* are
+not required, so check them on a pull request before merging.
+
 ## Small diff
 
 Every line changed in an upstream file can conflict in a later merge.

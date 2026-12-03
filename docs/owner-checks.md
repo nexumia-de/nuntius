@@ -49,8 +49,7 @@ From #16; how releases work: [Flatpak build and releases](flatpak.md#releases).
       Release → Run workflow*, review and merge "Release v0.2.0", then
       follow steps 3 and 4 of
       [the first stable release](flatpak.md#first-stable-release).
-- [ ] If `phosh` has a ruleset with required checks, add *Changelog*
-      and *Build scripts*.
+- [ ] Branch protection: see [below](#branch-protection).
 
 ## App icon
 
@@ -65,3 +64,12 @@ From #5; [decision](decisions/app-icon.md).
       its exported icons differ from the three files in `data/icons/`,
       so it predates the own icon. The shared repository `nexumia`
       offers 0.3.0; check the icon after switching to that build.)
+
+## Branch protection
+
+From #24; [fork workflow](fork-workflow.md#merging).
+
+- [ ] After merging the pull request that added
+      `.github/rulesets/main.json`: *Settings → Rules → Rulesets → New
+      ruleset → Import a ruleset*, choose the file (download it first),
+      and delete any older hand-made ruleset for `phosh`.

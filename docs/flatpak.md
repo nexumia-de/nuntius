@@ -30,8 +30,11 @@ Fractal's Flathub manifest does[^flathub-fractal]:
   `.cargo/config.toml` (a `type: shell` source), because meson sets its
   own `CARGO_HOME`; cargo finds the file from meson's build directory.
 - Each third-party module installs its licence text into
-  `/app/share/licenses/de.nexumia.Nuntius/<module>/`; grass' `cleanup`
-  removes only its binary. List: [dependencies](dependencies.md).
+  `${FLATPAK_DEST}/share/licenses/${FLATPAK_ID}/<module>/`, never a
+  literal app id: the nightly build is `de.nexumia.Nuntius.Devel`, and
+  the CI check looks under that id (it failed from 2026-11-22 until
+  #24). grass' `cleanup` removes only its binary. List:
+  [dependencies](dependencies.md).
   `post-install` of a meson module runs in meson's build directory, so
   libshumate's licence is `../COPYING` (a plain `COPYING` failed the
   build, locally and in CI run 44031343579, 2026-11-17); autotools
