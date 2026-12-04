@@ -169,7 +169,7 @@ mod imp {
                     else {
                         return glib::Propagation::Proceed;
                     };
-                    let Some(parent_window) = room_details.transient_for().and_downcast::<Window>()
+                    let Some(parent_window) = room_details.root().and_downcast::<Window>()
                     else {
                         return glib::Propagation::Proceed;
                     };
