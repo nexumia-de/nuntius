@@ -27,8 +27,11 @@ request `main` -> `phosh`. Merge it with a merge commit. Conflicts are
 resolved on a branch from `phosh`. When upstream changed `Cargo.lock`,
 the vendored cargo sources must be regenerated on such a branch as well
 ([Flatpak build and releases](flatpak.md#keeping-the-crates-in-step)).
-GitHub starts no workflows for a pull request opened with the
-workflow's own token, so the sync pull request shows no checks at all.
+The workflow opens the sync pull request with its own token, so GitHub
+holds its *Flatpak* and *Release* runs as `action_required` (seen on
+#30, 2026-12-01); the required checks report only after someone
+approves them (`gh run list --branch main`, then
+`gh api -X POST repos/nexumia-de/nuntius/actions/runs/<id>/approve`).
 Review it by merging `main` into a branch from `phosh`: run
 `build-aux/update-cargo-sources.sh --check`, upstream's rustfmt on the
 fork's code (`cargo +nightly-<RUST_NIGHTLY_VERSION from .gitlab-ci.yml>
@@ -38,9 +41,42 @@ API changes of upstream's crate upgrades. If anything needs a commit,
 that branch becomes the merge pull request and gets the CI runs; the
 sync pull request closes as merged with it.
 The pull request carries the label `no-changelog`: upstream's commits
-have no changelog fragment. After a merge that brought in an upstream
+have no changelog fragment. A replacement merge branch needs the label
+too, or the required check *Changelog* stays red. After a merge that brought in an upstream
 release, the next fork pull request adds a fragment naming it
 ([version scheme](decisions/version-scheme.md)).
+
+## Merging
+
+Agents merge reviewed pull requests once the required checks are green
+(phosh-toolkit `agents/core.md`); the author never merges their own. The
+owner keeps the release pull requests (`Release v…`).
+
+| Pull request | Merge | Branch |
+|---|---|---|
+| Fork work | squash | delete |
+| `Merge upstream main` (sync pull request or its replacement branch) | merge commit, never squash | `main` is never deleted |
+
+Squashing an upstream merge would rewrite upstream's commits and make
+the next merge conflict on the same changes.
+
+`.github/rulesets/main.json` protects `phosh`: no deletion, no force
+push, a pull request, and the checks `flatpak / Flatpak OK` and
+`release / Changelog`, with no bypass actors, so even the owner's
+account merges through a pull request. Unlike the other apps' rulesets
+it does not require the branch to be up to date
+(`strict_required_status_checks_policy: false`): the sync pull
+request's head is the mirror `main`, which never contains `phosh`, so a
+strict rule would block every upstream merge, and GitHub's *Update
+branch* would merge `phosh` into `main`. The push build on `phosh`
+catches what two pull requests break together. Agents cannot read or change
+repository settings: the owner imports the file once
+([owner checks](owner-checks.md#branch-protection)). Renaming the
+calling job `flatpak` or `release` renames a required check; change the
+file in the same pull request. *Cargo sources* and *Build scripts* are
+not required, so check them on a pull request before merging. The
+ruleset allows only merge commits and squash: *Rebase and merge* would
+rewrite upstream's commits like a squash does.
 
 ## Small diff
 

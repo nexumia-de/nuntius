@@ -8,6 +8,9 @@ sources:
   - id: flathub-fractal
     resource: https://github.com/flathub/org.gnome.Fractal/blob/master/org.gnome.Fractal.json
     title: Fractal's Flathub manifest (cargo sources, shell source appending cargo/config)
+  - id: ruma-storage
+    resource: https://docs.rs/ruma/0.18.0/ruma/
+    title: Ruma crate docs, compile-time settings (RUMA_IDENTIFIERS_STORAGE)
   - id: toolkit-flatpak
     resource: ../../phosh-toolkit/docs/flatpak-workflow.md
     title: phosh-toolkit, Flatpak build and install workflow
@@ -29,9 +32,21 @@ Fractal's Flathub manifest does[^flathub-fractal]:
 - The app module appends `cargo/config` to upstream's
   `.cargo/config.toml` (a `type: shell` source), because meson sets its
   own `CARGO_HOME`; cargo finds the file from meson's build directory.
+- `RUSTFLAGS` holds only the mold linker flag; Fractal's
+  `ruma_identifiers_storage="ThinArc"` comes from the variable
+  `RUMA_IDENTIFIERS_STORAGE`, which the build scripts of ruma-common and
+  ruma-events turn into the same cfg[^ruma-storage]. Meson 1.12.1 (GNOME
+  51 SDK, from 2026-12-02) passes `RUSTFLAGS` to its Rust sanity check
+  and strips the quotes, so `--cfg=ruma_identifiers_storage="ThinArc"`
+  there made the app module fail with "rustc cannot compile programs"
+  (#31). The `rustflags` in upstream's `.cargo/config.toml` do not apply:
+  `RUSTFLAGS` overrides them.
 - Each third-party module installs its licence text into
-  `/app/share/licenses/de.nexumia.Nuntius/<module>/`; grass' `cleanup`
-  removes only its binary. List: [dependencies](dependencies.md).
+  `${FLATPAK_DEST}/share/licenses/${FLATPAK_ID}/<module>/`, never a
+  literal app id: the nightly build is `de.nexumia.Nuntius.Devel`, and
+  the CI check looks under that id (it failed from 2026-11-22 until
+  #24). grass' `cleanup` removes only its binary. List:
+  [dependencies](dependencies.md).
   `post-install` of a meson module runs in meson's build directory, so
   libshumate's licence is `../COPYING` (a plain `COPYING` failed the
   build, locally and in CI run 44031343579, 2026-11-17); autotools
@@ -55,7 +70,7 @@ is out of date.
 
 Upstream merges: the daily pull request `main` -> `phosh` cannot carry
 the regenerated files (its head is the mirror). When upstream changed
-`Cargo.lock` (no checks run on it to show this, see the fork workflow), merge
+`Cargo.lock` (its checks wait for approval, see the fork workflow), merge
 `main` into a branch from `phosh`, run the script, commit, and open
 that branch as the merge pull request instead
 ([fork workflow](fork-workflow.md)).

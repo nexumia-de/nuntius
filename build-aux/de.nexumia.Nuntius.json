@@ -19,7 +19,8 @@
     "build-options": {
         "append-path": "/usr/lib/sdk/rust-stable/bin",
         "env": {
-            "RUSTFLAGS": "-C link-arg=-fuse-ld=mold --cfg=ruma_identifiers_storage=\"ThinArc\""
+            "RUSTFLAGS": "-C link-arg=-fuse-ld=mold",
+            "RUMA_IDENTIFIERS_STORAGE": "ThinArc"
         }
     },
     "modules": [
@@ -34,7 +35,7 @@
             "build-commands": [
                 "cargo build --release --offline --locked",
                 "install -D ./target/release/grass /app/bin/grass",
-                "install -Dm644 -t /app/share/licenses/de.nexumia.Nuntius/grass LICENSE"
+                "install -Dm644 -t ${FLATPAK_DEST}/share/licenses/${FLATPAK_ID}/grass LICENSE"
             ],
             "cleanup": [
                 "/bin/grass"
@@ -73,7 +74,7 @@
                 }
             ],
             "post-install": [
-                "install -Dm644 -t /app/share/licenses/de.nexumia.Nuntius/protobuf-c LICENSE"
+                "install -Dm644 -t ${FLATPAK_DEST}/share/licenses/${FLATPAK_ID}/protobuf-c LICENSE"
             ]
         },
         {
@@ -98,7 +99,7 @@
                 }
             ],
             "post-install": [
-                "install -Dm644 -t /app/share/licenses/de.nexumia.Nuntius/libshumate ../COPYING"
+                "install -Dm644 -t ${FLATPAK_DEST}/share/licenses/${FLATPAK_ID}/libshumate ../COPYING"
             ]
         },
         {

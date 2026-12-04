@@ -1,5 +1,11 @@
 # Directory Update Log
 
+## 2026-12-03
+* **Fix**: [Flatpak build and releases](flatpak.md) (#24): the nightly build (`de.nexumia.Nuntius.Devel`) failed *Check licence files* since 2026-11-22 because the manifest installed the licence texts of grass, protobuf-c and libshumate under the literal id `de.nexumia.Nuntius`; they now use `${FLATPAK_DEST}/share/licenses/${FLATPAK_ID}/`; [dependencies](dependencies.md) says so too. The manifest keeps its own libshumate module (it needs `-Dvector_renderer=true`), not phosh-toolkit's `flatpak/libshumate.yml`.
+* **Fix**: [Flatpak build and releases](flatpak.md#manifest) (#31): Meson 1.12.1 in the GNOME 51 SDK passes `RUSTFLAGS` to its Rust sanity check without the quotes of `--cfg=ruma_identifiers_storage="ThinArc"`, so the app module failed; the manifest sets `RUMA_IDENTIFIERS_STORAGE=ThinArc` instead (same identifiers, checked with ruma-common 0.21.0: `OwnedUserId` is 8 bytes either way).
+* **Creation**: [Fork workflow](fork-workflow.md#merging) (#24): `.github/rulesets/main.json` for `phosh` (required `flatpak / Flatpak OK` and `release / Changelog`, no bypass actors, not strict because the sync pull request's head `main` can never be up to date with `phosh`); [owner checks](owner-checks.md#branch-protection) lists the import. The sync pull request's runs wait for approval; the fork workflow says how. The ruleset allows merge commits and squash, not rebase; a replacement merge branch needs the label `no-changelog`.
+* **Update**: `AGENTS.md` (#24): agents merge reviewed pull requests once the checks are green, as in phosh-toolkit's `core.md`; release pull requests stay with the owner; upstream merges use a merge commit and `main` is never deleted.
+
 ## 2026-12-01
 * **Update**: [Owner checks](owner-checks.md#app-icon): an agent looked on the phone: the installed Nuntius (14.3 from a local bundle of 2026-11-04) does not carry the own icon yet, the shared repository offers 0.3.0; the look on the app grid stays the owner's check. The push and release checks need the owner's account and repository settings and were not touched.
 
