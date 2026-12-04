@@ -651,18 +651,15 @@ mod imp {
             _keycode: u32,
             modifier: gdk::ModifierType,
         ) -> glib::Propagation {
-            // Do not capture key press if there is a mask other than CapsLock.
-            if modifier != gdk::ModifierType::NO_MODIFIER_MASK
-                && modifier != gdk::ModifierType::LOCK_MASK
+            // Nuntius: Enter inserts a new line (the on-screen keyboard's Enter
+            // too), Ctrl+Enter sends the message.
+            let modifier = modifier - gdk::ModifierType::LOCK_MASK;
+            if modifier == gdk::ModifierType::CONTROL_MASK
+                && matches!(
+                    key,
+                    gdk::Key::Return | gdk::Key::KP_Enter | gdk::Key::ISO_Enter,
+                )
             {
-                return glib::Propagation::Proceed;
-            }
-
-            // Send message on enter.
-            if matches!(
-                key,
-                gdk::Key::Return | gdk::Key::KP_Enter | gdk::Key::ISO_Enter,
-            ) {
                 spawn!(clone!(
                     #[weak(rename_to = imp)]
                     self,
@@ -671,6 +668,11 @@ mod imp {
                     }
                 ));
                 return glib::Propagation::Stop;
+            }
+
+            // Do not capture key press if there is a mask other than CapsLock.
+            if modifier != gdk::ModifierType::NO_MODIFIER_MASK {
+                return glib::Propagation::Proceed;
             }
 
             // Clear related event on escape.
