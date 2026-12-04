@@ -1,5 +1,8 @@
 # Directory Update Log
 
+## 2026-12-05
+* **Creation**: [Phone UI changes](phone-ui.md) (#33): room details are an `AdwPreferencesDialog` instead of the deprecated `AdwPreferencesWindow`, which Phosh showed as a second window. [Fork workflow](fork-workflow.md) lists the touched upstream files.
+
 ## 2026-12-03
 * **Fix**: [Flatpak build and releases](flatpak.md) (#24): the nightly build (`de.nexumia.Nuntius.Devel`) failed *Check licence files* since 2026-11-22 because the manifest installed the licence texts of grass, protobuf-c and libshumate under the literal id `de.nexumia.Nuntius`; they now use `${FLATPAK_DEST}/share/licenses/${FLATPAK_ID}/`; [dependencies](dependencies.md) says so too. The manifest keeps its own libshumate module (it needs `-Dvector_renderer=true`), not phosh-toolkit's `flatpak/libshumate.yml`.
 * **Fix**: [Flatpak build and releases](flatpak.md#manifest) (#31): Meson 1.12.1 in the GNOME 51 SDK passes `RUSTFLAGS` to its Rust sanity check without the quotes of `--cfg=ruma_identifiers_storage="ThinArc"`, so the app module failed; the manifest sets `RUMA_IDENTIFIERS_STORAGE=ThinArc` instead (same identifiers, checked with ruma-common 0.21.0: `OwnedUserId` is 8 bytes either way).
