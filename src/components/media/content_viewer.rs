@@ -64,7 +64,7 @@ mod imp {
         #[template_child]
         stack: TemplateChild<gtk::Stack>,
         #[template_child]
-        viewer: TemplateChild<ZoomBin>,
+        pub(super) viewer: TemplateChild<ZoomBin>,
         #[template_child]
         fallback: TemplateChild<adw::StatusPage>,
         /// Whether to play the media content automatically.
