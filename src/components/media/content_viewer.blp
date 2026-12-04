@@ -12,7 +12,7 @@ template $MediaContentViewer: $ContextMenuBin {
     Gtk.StackPage {
       name: "viewer";
 
-      child: Adw.Bin viewer {
+      child: $ZoomBin viewer {
         map => $update_animated_paintable_state() swapped;
         unmap => $update_animated_paintable_state() swapped;
       };
