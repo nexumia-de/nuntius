@@ -1,7 +1,11 @@
 # Directory Update Log
 
 ## 2026-12-05
-* **Creation**: [Phone UI changes](phone-ui.md) (#34): images in the media viewer zoom with a pinch or Ctrl+scroll and pan with a drag (`src/components/media/zoom_bin.rs`); swipe-to-close is off while zoomed. [Fork workflow](fork-workflow.md) lists the touched upstream files.
+* **Creation**: [Phone UI changes](phone-ui.md) (#33): room details are an `AdwPreferencesDialog` instead of the deprecated `AdwPreferencesWindow`, which Phosh showed as a second window. [Fork workflow](fork-workflow.md) lists the touched upstream files.
+* **Fix**: [Phone UI changes](phone-ui.md) (#33, review): a member's *Direct Chat* and *Verify* buttons in the room details closed the dialog without opening the new direct chat or the verification, because `UserPage` looked up the main window as its root's `transient-for`; it now takes the root as the main window and closes the surrounding dialog.
+* **Creation**: [Phone UI changes](phone-ui.md) (#32): Enter in the composer inserts a new line, Ctrl+Enter sends; the shortcuts dialog lists Ctrl+Enter. [Fork workflow](fork-workflow.md) lists the two upstream files.
+* **Update**: [Phone UI changes](phone-ui.md) (#35 review): Ctrl+Enter does nothing while the completion popover is open (it sent the half-typed text); the shortcuts dialog uses upstream's translated "Send Message"; the on-screen keyboard check is in [owner checks](owner-checks.md#on-screen-keyboard).
+* **Update**: [Phone UI changes](phone-ui.md) (#34): images in the media viewer zoom with a pinch or Ctrl+scroll and pan with a drag (`src/components/media/zoom_bin.rs`); swipe-to-close is off while zoomed. [Fork workflow](fork-workflow.md) lists the touched upstream files.
 
 ## 2026-12-03
 * **Fix**: [Flatpak build and releases](flatpak.md) (#24): the nightly build (`de.nexumia.Nuntius.Devel`) failed *Check licence files* since 2026-11-22 because the manifest installed the licence texts of grass, protobuf-c and libshumate under the literal id `de.nexumia.Nuntius`; they now use `${FLATPAK_DEST}/share/licenses/${FLATPAK_ID}/`; [dependencies](dependencies.md) says so too. The manifest keeps its own libshumate module (it needs `-Dvector_renderer=true`), not phosh-toolkit's `flatpak/libshumate.yml`.
