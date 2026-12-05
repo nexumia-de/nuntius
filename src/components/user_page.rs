@@ -316,7 +316,7 @@ mod imp {
         /// Close the dialog showing this page and return the main window.
         ///
         /// Nuntius: room details are an `AdwDialog` in the main window like the
-        /// user profile, so the root is the main window and must stay open.
+        /// user profile: their root is the main window.
         fn close_dialog(&self) -> Option<Window> {
             let obj = self.obj();
             let main_window = obj.root().and_downcast::<Window>();

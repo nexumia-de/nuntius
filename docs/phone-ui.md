@@ -32,6 +32,8 @@ bigger than the dialog; its fullscreen button uses the main window's
 Matrix link handler in `general_page.rs` (main window through `root()`),
 closing the invite subpage (`invite_subpage/mod.rs`), and a member's
 *Direct Chat* and *Verify* buttons (`close_dialog` in
-`src/components/user_page.rs`): upstream closed the page's root window,
-which is now the main window, so they closed the app window. Upstream's
+`src/components/user_page.rs`): upstream looked up the main window as
+the page's root window's `transient-for` and closed that root window.
+The root is now the main window itself, so the new direct chat or the
+verification did not open and only the dialog closed. Upstream's
 draft for the same port has not moved since 2026-08[^fractal-2199].

@@ -2,7 +2,7 @@
 
 ## 2026-12-05
 * **Creation**: [Phone UI changes](phone-ui.md) (#33): room details are an `AdwPreferencesDialog` instead of the deprecated `AdwPreferencesWindow`, which Phosh showed as a second window. [Fork workflow](fork-workflow.md) lists the touched upstream files.
-* **Fix**: [Phone UI changes](phone-ui.md) (#33, review): a member's *Direct Chat* and *Verify* buttons in the room details closed the main window, because `UserPage` closed its root window; it now closes the surrounding dialog.
+* **Fix**: [Phone UI changes](phone-ui.md) (#33, review): a member's *Direct Chat* and *Verify* buttons in the room details closed the dialog without opening the new direct chat or the verification, because `UserPage` looked up the main window as its root's `transient-for`; it now takes the root as the main window and closes the surrounding dialog.
 
 ## 2026-12-03
 * **Fix**: [Flatpak build and releases](flatpak.md) (#24): the nightly build (`de.nexumia.Nuntius.Devel`) failed *Check licence files* since 2026-11-22 because the manifest installed the licence texts of grass, protobuf-c and libshumate under the literal id `de.nexumia.Nuntius`; they now use `${FLATPAK_DEST}/share/licenses/${FLATPAK_ID}/`; [dependencies](dependencies.md) says so too. The manifest keeps its own libshumate module (it needs `-Dvector_renderer=true`), not phosh-toolkit's `flatpak/libshumate.yml`.
