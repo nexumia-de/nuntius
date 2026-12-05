@@ -51,6 +51,13 @@ From #16; how releases work: [Flatpak build and releases](flatpak.md#releases).
       [the first stable release](flatpak.md#first-stable-release).
 - [ ] Branch protection: see [below](#branch-protection).
 
+## On-screen keyboard
+
+From #32; [phone UI changes](phone-ui.md).
+
+- [ ] In a room, Enter on the on-screen keyboard inserts a new line and
+      the send button sends the message with all its lines.
+
 ## App icon
 
 From #5; [decision](decisions/app-icon.md).
