@@ -1,6 +1,8 @@
 # Directory Update Log
 
 ## 2026-12-05
+* **Creation**: [Phone UI changes](phone-ui.md) (#33): room details are an `AdwPreferencesDialog` instead of the deprecated `AdwPreferencesWindow`, which Phosh showed as a second window. [Fork workflow](fork-workflow.md) lists the touched upstream files.
+* **Fix**: [Phone UI changes](phone-ui.md) (#33, review): a member's *Direct Chat* and *Verify* buttons in the room details closed the dialog without opening the new direct chat or the verification, because `UserPage` looked up the main window as its root's `transient-for`; it now takes the root as the main window and closes the surrounding dialog.
 * **Creation**: [Phone UI changes](phone-ui.md) (#32): Enter in the composer inserts a new line, Ctrl+Enter sends; the shortcuts dialog lists Ctrl+Enter. [Fork workflow](fork-workflow.md) lists the two upstream files.
 * **Update**: [Phone UI changes](phone-ui.md) (#35 review): Ctrl+Enter does nothing while the completion popover is open (it sent the half-typed text); the shortcuts dialog uses upstream's translated "Send Message"; the on-screen keyboard check is in [owner checks](owner-checks.md#on-screen-keyboard).
 

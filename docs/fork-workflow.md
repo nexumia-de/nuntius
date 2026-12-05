@@ -97,7 +97,7 @@ metainfo template, `src/application.rs` (name, About dialog, UnifiedPush
 hooks in `constructed` and `dbus_register`, action `report-problem`),
 `src/main.rs` (also `mod unifiedpush` and `mod feedback`),
 `src/session_view/sidebar/mod.blp` (menu item "Report a Problem…"), `meson.options` (option
-`build_label` at the end, for phosh-toolkit's nightly build), `src/login/local_server.rs`, `src/session_view/room_history/message_toolbar/mod.rs` and `src/shortcuts-dialog.blp` ([phone UI](phone-ui.md)), `README.md` (a Nuntius
+`build_label` at the end, for phosh-toolkit's nightly build), `src/login/local_server.rs`, `src/session_view/room_details/` (`mod.rs`, `mod.blp`, `general_page.rs`, `invite_subpage/mod.rs`) and `src/session_view/room_history/mod.rs` and `src/components/user_page.rs` ([phone UI](phone-ui.md)), `README.md` (a Nuntius
 section on top), `REUSE.toml` (upstream's entry for its `AGENTS.md`,
 which it took from GoToSocial under AGPL-3.0-or-later, removed together
 with `LICENSES/AGPL-3.0-or-later.txt`; the fork's files get their own

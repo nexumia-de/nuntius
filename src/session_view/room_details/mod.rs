@@ -1,6 +1,7 @@
-// FIXME: AdwPreferencesWindow is deprecated but we cannot use
-// AdwPreferencesDialog yet because we need to be able to open the media viewer.
-#![allow(deprecated)]
+// Nuntius: an AdwPreferencesDialog instead of upstream's deprecated
+// AdwPreferencesWindow, which Phosh shows as a second window. The media viewer
+// of the media history opens inside the dialog; its fullscreen button uses the
+// main window's `win.toggle-fullscreen`.
 
 use adw::{prelude::*, subclass::prelude::*};
 use gettextrs::gettext;
@@ -114,7 +115,7 @@ mod imp {
     impl ObjectSubclass for RoomDetails {
         const NAME: &'static str = "RoomDetails";
         type Type = super::RoomDetails;
-        type ParentType = adw::PreferencesWindow;
+        type ParentType = adw::PreferencesDialog;
 
         fn class_init(klass: &mut Self::Class) {
             Self::bind_template(klass);
@@ -159,14 +160,6 @@ mod imp {
                     obj.push_subpage(&user_page);
                 },
             );
-
-            klass.install_action("win.toggle-fullscreen", None, |obj, _, _| {
-                if obj.is_fullscreen() {
-                    obj.unfullscreen();
-                } else {
-                    obj.fullscreen();
-                }
-            });
         }
 
         fn instance_init(obj: &InitializingObject<Self>) {
@@ -178,9 +171,8 @@ mod imp {
     impl ObjectImpl for RoomDetails {}
 
     impl WidgetImpl for RoomDetails {}
-    impl WindowImpl for RoomDetails {}
-    impl AdwWindowImpl for RoomDetails {}
-    impl PreferencesWindowImpl for RoomDetails {}
+    impl AdwDialogImpl for RoomDetails {}
+    impl PreferencesDialogImpl for RoomDetails {}
 
     impl RoomDetails {
         /// Set the room to show the details for.
@@ -279,23 +271,17 @@ mod imp {
 }
 
 glib::wrapper! {
-    /// Preference Window to display and update room details.
+    /// Preference dialog to display and update room details.
     pub struct RoomDetails(ObjectSubclass<imp::RoomDetails>)
-        @extends gtk::Widget, gtk::Window, adw::Window, adw::PreferencesWindow,
-        @implements gtk::Accessible, gtk::Buildable, gtk::ConstraintTarget, gtk::Root, gtk::Native,
-                    gtk::ShortcutManager;
+        @extends gtk::Widget, adw::Dialog, adw::PreferencesDialog,
+        @implements gtk::Accessible, gtk::Buildable, gtk::ConstraintTarget, gtk::ShortcutManager;
 }
 
 impl RoomDetails {
-    /// Construct a `RoomDetails` for the given room with the given parent
-    /// window, showing the given initial view.
-    pub(super) fn new(
-        parent_window: Option<&gtk::Window>,
-        room: &Room,
-        initial_view: InitialView,
-    ) -> Self {
+    /// Construct a `RoomDetails` for the given room, showing the given initial
+    /// view.
+    pub(super) fn new(room: &Room, initial_view: InitialView) -> Self {
         let obj = glib::Object::builder::<Self>()
-            .property("transient-for", parent_window)
             .property("room", room)
             .build();
 

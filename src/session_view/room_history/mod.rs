@@ -1134,10 +1134,9 @@ mod imp {
                 return;
             };
 
-            let window =
-                RoomDetails::new(self.obj().root().and_downcast_ref(), &room, initial_view);
+            let dialog = RoomDetails::new(&room, initial_view);
 
-            window.present();
+            dialog.present(Some(&*self.obj()));
         }
 
         /// View the list of pending knock requests.
