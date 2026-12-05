@@ -1,7 +1,7 @@
 project(
     'fractal',
     'rust',
-    version: '14.3',
+    version: '15.beta',
     license: 'GPL-3.0-or-later',
     meson_version: '>= 1.4',
 )
@@ -14,8 +14,8 @@ base_id = 'org.gnome.Fractal'
 # Nuntius: own app id; source files keep upstream's base_id names.
 application_id = 'de.nexumia.Nuntius'
 
-major_version = '14.3'
-pre_release_version = ''
+major_version = '15'
+pre_release_version = 'beta'
 
 version = major_version
 if pre_release_version != ''

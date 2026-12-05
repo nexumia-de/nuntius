@@ -1,7 +1,6 @@
 [package]
 name = "fractal"
-version = "14.3.0"
-authors = ["Julian Sparber <julian@sparber.net>"]
+version = "15.0.0-beta"
 license = "GPL-3.0-or-later"
 edition = "2024"
 rust-version = "1.96"
