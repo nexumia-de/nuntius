@@ -75,8 +75,13 @@ media content viewer's bin is a `ZoomBin`
 (`src/components/media/zoom_bin.rs`, new): a pinch on the touch screen
 or touchpad and Ctrl+scroll zoom up to 8x around the fingers or the
 pointer, a drag pans the zoomed image, and the offset is clamped so the
-image stays on screen. Only a `GtkPicture` child is zoomed (not video or
-the location map). `MediaContentViewer::clear()` resets the zoom, so the
+image stays on screen, again whenever the bin's size changes (phone
+turned, fullscreen). The drag and the pinch are one gesture group, so a
+pinch still works after one finger started panning, and the drag pans
+only past GTK's drag threshold, so a long press still opens the context
+menu. Only a `GtkPicture` child is zoomed (not video or the location
+map); the attachment preview before sending uses the same viewer and
+zooms too. `MediaContentViewer::clear()` resets the zoom, so the
 next image starts fitted. While an image is zoomed the media viewer
 disables its swipe-to-close tracker (`src/session_view/media_viewer.rs`),
 so a vertical drag pans instead of closing. Upstream's double click

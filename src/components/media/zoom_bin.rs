@@ -33,10 +33,12 @@ mod imp {
         pinch_start: Cell<(f64, (f64, f64), (f64, f64))>,
         /// Whether a pinch is running.
         pinching: Cell<bool>,
+        /// Whether the running drag pans the child.
+        panning: Cell<bool>,
         /// The offset when a drag began, or `None` to take it again.
         drag_start: Cell<Option<(f64, f64)>>,
-        /// The last pointer position, for Ctrl+scroll.
-        pointer: Cell<(f64, f64)>,
+        /// The pointer position over the bin, for Ctrl+scroll.
+        pointer: Cell<Option<(f64, f64)>>,
     }
 
     impl Default for ZoomBin {
@@ -47,6 +49,7 @@ mod imp {
                 offset: Default::default(),
                 pinch_start: Cell::new((1.0, (0.0, 0.0), (0.0, 0.0))),
                 pinching: Default::default(),
+                panning: Default::default(),
                 drag_start: Default::default(),
                 pointer: Default::default(),
             }
@@ -102,18 +105,18 @@ mod imp {
                     imp.drag_start.set(None);
                 }
             ));
-            obj.add_controller(pinch);
+            obj.add_controller(pinch.clone());
 
             let drag = gtk::GestureDrag::new();
+            // Grouped with the pinch, so both see the same fingers. The drag
+            // never denies a finger: the pinch needs it while not zoomed.
+            drag.group_with(&pinch);
             drag.connect_drag_begin(clone!(
                 #[weak(rename_to = imp)]
                 self,
-                move |gesture, _, _| {
-                    if !imp.zoomed.get() {
-                        gesture.set_state(gtk::EventSequenceState::Denied);
-                        return;
-                    }
-                    imp.drag_start.set(Some(imp.offset.get()));
+                move |_, _, _| {
+                    imp.panning.set(false);
+                    imp.drag_start.set(None);
                 }
             ));
             drag.connect_drag_update(clone!(
@@ -123,7 +126,15 @@ mod imp {
                     if !imp.zoomed.get() || imp.pinching.get() {
                         return;
                     }
-                    gesture.set_state(gtk::EventSequenceState::Claimed);
+                    if !imp.panning.get() {
+                        // Leave a tap or long press (context menu) alone.
+                        let threshold = f64::from(imp.obj().settings().gtk_dnd_drag_threshold());
+                        if dx.hypot(dy) < threshold {
+                            return;
+                        }
+                        gesture.set_state(gtk::EventSequenceState::Claimed);
+                        imp.panning.set(true);
+                    }
                     let (x, y) = match imp.drag_start.get() {
                         Some(start) => start,
                         None => {
@@ -139,10 +150,20 @@ mod imp {
             obj.add_controller(drag);
 
             let motion = gtk::EventControllerMotion::new();
+            motion.connect_enter(clone!(
+                #[weak(rename_to = imp)]
+                self,
+                move |_, x, y| imp.pointer.set(Some((x, y)))
+            ));
             motion.connect_motion(clone!(
                 #[weak(rename_to = imp)]
                 self,
-                move |_, x, y| imp.pointer.set((x, y))
+                move |_, x, y| imp.pointer.set(Some((x, y)))
+            ));
+            motion.connect_leave(clone!(
+                #[weak(rename_to = imp)]
+                self,
+                move |_| imp.pointer.set(None)
             ));
             obj.add_controller(motion);
 
@@ -162,8 +183,18 @@ mod imp {
                     }
                     let scale = imp.scale.get();
                     let offset = imp.offset.get();
-                    let pointer = imp.pointer.get();
-                    imp.zoom(scale * SCROLL_STEP.powf(-dy), scale, offset, pointer, pointer);
+                    let obj = imp.obj();
+                    let pointer = imp
+                        .pointer
+                        .get()
+                        .unwrap_or((f64::from(obj.width()) / 2.0, f64::from(obj.height()) / 2.0));
+                    imp.zoom(
+                        scale * SCROLL_STEP.powf(-dy),
+                        scale,
+                        offset,
+                        pointer,
+                        pointer,
+                    );
                     glib::Propagation::Stop
                 }
             ));
@@ -177,18 +208,34 @@ mod imp {
                 return;
             };
 
-            let scale = self.scale.get() as f32;
-            let (x, y) = self.offset.get();
-            let (half_width, half_height) = (width as f32 / 2.0, height as f32 / 2.0);
-            let transform = gsk::Transform::new()
-                .translate(&graphene::Point::new(
-                    half_width + x as f32,
-                    half_height + y as f32,
-                ))
-                .scale(scale, scale)
-                .translate(&graphene::Point::new(-half_width, -half_height));
+            let scale = self.scale.get();
+            let allocate = |(x, y): (f64, f64)| {
+                let (half_width, half_height) = (width as f32 / 2.0, height as f32 / 2.0);
+                let transform = gsk::Transform::new()
+                    .translate(&graphene::Point::new(
+                        half_width + x as f32,
+                        half_height + y as f32,
+                    ))
+                    .scale(scale as f32, scale as f32)
+                    .translate(&graphene::Point::new(-half_width, -half_height));
+                child.allocate(width, height, baseline, Some(transform));
+            };
 
-            child.allocate(width, height, baseline, Some(transform));
+            let offset = self.offset.get();
+            allocate(offset);
+
+            // Keep the child on screen when the bin's size changes, e.g. when
+            // the phone is turned.
+            let clamped = clamp_offset(
+                scale,
+                offset,
+                (f64::from(child.width()), f64::from(child.height())),
+                (f64::from(width), f64::from(height)),
+            );
+            if clamped != offset {
+                self.offset.set(clamped);
+                allocate(clamped);
+            }
         }
     }
 
@@ -197,7 +244,9 @@ mod imp {
     impl ZoomBin {
         /// Whether the child is an image that can be zoomed.
         fn has_picture(&self) -> bool {
-            self.obj().child().is_some_and(|child| child.is::<gtk::Picture>())
+            self.obj()
+                .child()
+                .is_some_and(|child| child.is::<gtk::Picture>())
         }
 
         /// Zoom from the given zoom factor and offset to the given zoom
@@ -213,10 +262,8 @@ mod imp {
         ) {
             let scale = scale.clamp(1.0, MAX_SCALE);
             let obj = self.obj();
-            let (center_x, center_y) = (
-                f64::from(obj.width()) / 2.0,
-                f64::from(obj.height()) / 2.0,
-            );
+            let (center_x, center_y) =
+                (f64::from(obj.width()) / 2.0, f64::from(obj.height()) / 2.0);
             let ratio = scale / start_scale;
             let x = focal.0 - center_x - ratio * (start_focal.0 - center_x - start_offset.0);
             let y = focal.1 - center_y - ratio * (start_focal.1 - center_y - start_offset.1);
@@ -230,13 +277,12 @@ mod imp {
             let (scale, offset) = if scale <= 1.001 {
                 (1.0, (0.0, 0.0))
             } else {
-                let (child_width, child_height) = obj
+                let child_size = obj
                     .child()
                     .map(|child| (f64::from(child.width()), f64::from(child.height())))
                     .unwrap_or_default();
-                let max_x = ((scale * child_width - f64::from(obj.width())) / 2.0).max(0.0);
-                let max_y = ((scale * child_height - f64::from(obj.height())) / 2.0).max(0.0);
-                (scale, (x.clamp(-max_x, max_x), y.clamp(-max_y, max_y)))
+                let size = (f64::from(obj.width()), f64::from(obj.height()));
+                (scale, clamp_offset(scale, (x, y), child_size, size))
             };
 
             self.scale.set(scale);
@@ -251,6 +297,19 @@ mod imp {
             obj.queue_allocate();
         }
     }
+}
+
+/// Clamp the offset so the child, zoomed by `scale`, covers as much of the
+/// bin as it can.
+fn clamp_offset(
+    scale: f64,
+    (x, y): (f64, f64),
+    (child_width, child_height): (f64, f64),
+    (width, height): (f64, f64),
+) -> (f64, f64) {
+    let max_x = ((scale * child_width - width) / 2.0).max(0.0);
+    let max_y = ((scale * child_height - height) / 2.0).max(0.0);
+    (x.clamp(-max_x, max_x), y.clamp(-max_y, max_y))
 }
 
 glib::wrapper! {

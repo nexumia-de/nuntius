@@ -332,7 +332,6 @@ impl MediaContentViewer {
         self.imp().view_location(geo_uri);
     }
 
-    /// Get the texture displayed by this widget, if any.
     /// Nuntius: whether the image is zoomed in.
     pub(crate) fn is_zoomed(&self) -> bool {
         self.imp().viewer.zoomed()
@@ -351,6 +350,7 @@ impl MediaContentViewer {
         })
     }
 
+    /// Get the texture displayed by this widget, if any.
     pub(crate) fn texture(&self) -> Option<gdk::Texture> {
         let paintable = self
             .imp()
