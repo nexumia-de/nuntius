@@ -308,15 +308,27 @@ mod imp {
                 return;
             };
 
-            let Some(parent_window) = obj.root().and_downcast::<gtk::Window>() else {
-                return;
-            };
-
-            if let Some(main_window) = parent_window.transient_for().and_downcast::<Window>() {
+            if let Some(main_window) = self.close_dialog() {
                 main_window.session_view().select_room(room);
             }
+        }
 
-            parent_window.close();
+        /// Close the dialog showing this page and return the main window.
+        ///
+        /// Nuntius: room details are an `AdwDialog` in the main window like the
+        /// user profile, so the root is the main window and must stay open.
+        fn close_dialog(&self) -> Option<Window> {
+            let obj = self.obj();
+            let main_window = obj.root().and_downcast::<Window>();
+
+            if let Some(dialog) = obj
+                .ancestor(adw::Dialog::static_type())
+                .and_downcast::<adw::Dialog>()
+            {
+                dialog.close();
+            }
+
+            main_window
         }
 
         /// Update the room section.
@@ -723,17 +735,11 @@ mod imp {
                 return;
             };
 
-            let Some(parent_window) = obj.root().and_downcast::<gtk::Window>() else {
-                return;
-            };
-
-            if let Some(main_window) = parent_window.transient_for().and_downcast::<Window>() {
+            if let Some(main_window) = self.close_dialog() {
                 main_window
                     .session_view()
                     .select_identity_verification(verification);
             }
-
-            parent_window.close();
         }
 
         /// Update the ignored row.

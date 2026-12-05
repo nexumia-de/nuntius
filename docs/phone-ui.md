@@ -30,5 +30,8 @@ bigger than the dialog; its fullscreen button uses the main window's
 `win.toggle-fullscreen`. The callers changed with it:
 `open_room_details` in `src/session_view/room_history/mod.rs`, the
 Matrix link handler in `general_page.rs` (main window through `root()`),
-and closing the invite subpage (`invite_subpage/mod.rs`). Upstream's
+closing the invite subpage (`invite_subpage/mod.rs`), and a member's
+*Direct Chat* and *Verify* buttons (`close_dialog` in
+`src/components/user_page.rs`): upstream closed the page's root window,
+which is now the main window, so they closed the app window. Upstream's
 draft for the same port has not moved since 2026-08[^fractal-2199].
