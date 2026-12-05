@@ -652,7 +652,8 @@ mod imp {
             modifier: gdk::ModifierType,
         ) -> glib::Propagation {
             // Nuntius: Enter inserts a new line (the on-screen keyboard's Enter
-            // too), Ctrl+Enter sends the message.
+            // too), Ctrl+Enter sends the message, except while the completion
+            // popover is open: Enter or Tab picks its row first.
             let modifier = modifier - gdk::ModifierType::LOCK_MASK;
             if modifier == gdk::ModifierType::CONTROL_MASK
                 && matches!(
@@ -660,6 +661,10 @@ mod imp {
                     gdk::Key::Return | gdk::Key::KP_Enter | gdk::Key::ISO_Enter,
                 )
             {
+                if self.completion.is_visible() {
+                    return glib::Propagation::Stop;
+                }
+
                 spawn!(clone!(
                     #[weak(rename_to = imp)]
                     self,
