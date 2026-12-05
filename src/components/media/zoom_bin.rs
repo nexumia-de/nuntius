@@ -108,9 +108,6 @@ mod imp {
             obj.add_controller(pinch.clone());
 
             let drag = gtk::GestureDrag::new();
-            // Grouped with the pinch, so both see the same fingers. The drag
-            // never denies a finger: the pinch needs it while not zoomed.
-            drag.group_with(&pinch);
             drag.connect_drag_begin(clone!(
                 #[weak(rename_to = imp)]
                 self,
@@ -147,7 +144,11 @@ mod imp {
                     imp.set_view(imp.scale.get(), (x + dx, y + dy));
                 }
             ));
-            obj.add_controller(drag);
+            obj.add_controller(drag.clone());
+            // Grouped with the pinch, so both see the same fingers; GTK only
+            // groups gestures of the same widget. The drag never denies a
+            // finger: the pinch needs it while not zoomed.
+            drag.group_with(&pinch);
 
             let motion = gtk::EventControllerMotion::new();
             motion.connect_enter(clone!(
