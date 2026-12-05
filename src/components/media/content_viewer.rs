@@ -3,7 +3,7 @@ use geo_uri::GeoUri;
 use gettextrs::gettext;
 use gtk::{gdk, gio, glib};
 
-use super::{AnimatedImagePaintable, AudioPlayer, AudioPlayerSource, LocationViewer};
+use super::{AnimatedImagePaintable, AudioPlayer, AudioPlayerSource, LocationViewer, ZoomBin};
 use crate::{
     MEDIA_FILE_NOTIFIER,
     components::ContextMenuBin,
@@ -64,7 +64,7 @@ mod imp {
         #[template_child]
         stack: TemplateChild<gtk::Stack>,
         #[template_child]
-        viewer: TemplateChild<adw::Bin>,
+        pub(super) viewer: TemplateChild<ZoomBin>,
         #[template_child]
         fallback: TemplateChild<adw::StatusPage>,
         /// Whether to play the media content automatically.
@@ -82,6 +82,8 @@ mod imp {
         type ParentType = ContextMenuBin;
 
         fn class_init(klass: &mut Self::Class) {
+            ZoomBin::ensure_type();
+
             Self::bind_template(klass);
             Self::bind_template_callbacks(klass);
 
@@ -274,6 +276,7 @@ mod imp {
 
             self.paintable_animation_ref.take();
             self.file.take();
+            self.viewer.reset_zoom();
         }
     }
 }
@@ -327,6 +330,24 @@ impl MediaContentViewer {
     /// View the given location as a geo URI.
     pub(crate) fn view_location(&self, geo_uri: &GeoUri) {
         self.imp().view_location(geo_uri);
+    }
+
+    /// Nuntius: whether the image is zoomed in.
+    pub(crate) fn is_zoomed(&self) -> bool {
+        self.imp().viewer.zoomed()
+    }
+
+    /// Nuntius: connect to changes of whether the image is zoomed in.
+    pub(crate) fn connect_zoomed_notify<F: Fn(&Self) + 'static>(
+        &self,
+        f: F,
+    ) -> glib::SignalHandlerId {
+        let obj = self.downgrade();
+        self.imp().viewer.connect_zoomed_notify(move |_| {
+            if let Some(obj) = obj.upgrade() {
+                f(&obj);
+            }
+        })
     }
 
     /// Get the texture displayed by this widget, if any.

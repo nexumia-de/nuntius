@@ -2,7 +2,7 @@
 type: Concept
 title: Phone UI changes
 description: Changes to upstream's UI that the fork makes for touch phones on Phosh - what changed, where in the code, and why upstream does not have it.
-tags: [ui, phosh, touch, room-details, composer]
+tags: [ui, phosh, touch, room-details, composer, media-viewer]
 generated: { by: claude-code/2.1.332, at: 2026-12-05T00:00:00Z }
 sources:
   - id: fractal-2199
@@ -11,6 +11,12 @@ sources:
   - id: fractal-1709
     resource: https://gitlab.gnome.org/World/fractal/-/issues/1709
     title: Fractal issue 1709, Ctrl-Enter to send (closed without a change)
+  - id: fractal-387
+    resource: https://gitlab.gnome.org/World/fractal/-/issues/387
+    title: Fractal issue 387, allow zoom past 100 % in the image viewer (open)
+  - id: fractal-389
+    resource: https://gitlab.gnome.org/World/fractal/-/issues/389
+    title: Fractal issue 389, zoom with the mouse wheel in the image viewer (open)
 ---
 
 # Phone UI changes
@@ -40,6 +46,7 @@ the page's root window's `transient-for` and closed that root window.
 The root is now the main window itself, so the new direct chat or the
 verification did not open and only the dialog closed. Upstream's
 draft for the same port has not moved since 2026-08[^fractal-2199].
+
 ## Enter starts a new line (#32)
 
 On the phone the on-screen keyboard's Enter key arrives as a normal
@@ -58,3 +65,27 @@ dialog (`src/shortcuts-dialog.blp`) lists "Send Message" with
 Ctrl+Enter, using upstream's translated string of the send button's
 tooltip. Upstream has no option for it and closed its issue without a
 change[^fractal-1709]. Check on the phone: [owner checks](owner-checks.md#on-screen-keyboard).
+
+## Zooming images (#34)
+
+Upstream's media viewer shows an image only fitted to the window, so
+small text in a screenshot stays unreadable on the phone; its issues for
+zooming are open since 2022[^fractal-387][^fractal-389]. In Nuntius the
+media content viewer's bin is a `ZoomBin`
+(`src/components/media/zoom_bin.rs`, new): a pinch on the touch screen
+or touchpad and Ctrl+scroll zoom up to 8x around the fingers or the
+pointer, a drag pans the zoomed image, and the offset is clamped so the
+image stays on screen, again whenever the bin's size changes (phone
+turned, fullscreen). The drag and the pinch are one gesture group, so a
+pinch still works after one finger started panning, and the drag pans
+only past GTK's drag threshold, so a long press still opens the context
+menu. Only a `GtkPicture` child is zoomed (not video or the location
+map); the attachment preview before sending uses the same viewer and
+zooms too. `MediaContentViewer::clear()` resets the zoom, so the
+next image starts fitted. `ZoomBin` drops `AdwBin`'s layout manager
+(GTK never calls a widget's `size_allocate()` while it has one, so the
+zoom transform was never applied) and clips the zoomed image to the bin,
+off the header bar. While an image is zoomed the media viewer
+disables its swipe-to-close tracker (`src/session_view/media_viewer.rs`),
+so a vertical drag pans instead of closing. Upstream's double click
+(fullscreen) and single tap (header bar in fullscreen) stay as they are.

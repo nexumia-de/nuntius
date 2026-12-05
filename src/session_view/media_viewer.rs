@@ -113,6 +113,18 @@ mod imp {
 
             self.init_swipe_tracker();
 
+            // Nuntius: no swipe to close while the image is zoomed, a drag
+            // pans it then.
+            self.media.connect_zoomed_notify(clone!(
+                #[weak(rename_to = imp)]
+                self,
+                move |media| {
+                    if let Some(swipe_tracker) = imp.swipe_tracker.get() {
+                        swipe_tracker.set_enabled(!media.is_zoomed());
+                    }
+                }
+            ));
+
             // Bind `fullscreened` to the window property of the same name.
             obj.connect_root_notify(|obj| {
                 if let Some(window) = obj.root().and_downcast::<gtk::Window>() {
