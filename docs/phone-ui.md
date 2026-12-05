@@ -82,7 +82,10 @@ only past GTK's drag threshold, so a long press still opens the context
 menu. Only a `GtkPicture` child is zoomed (not video or the location
 map); the attachment preview before sending uses the same viewer and
 zooms too. `MediaContentViewer::clear()` resets the zoom, so the
-next image starts fitted. While an image is zoomed the media viewer
+next image starts fitted. `ZoomBin` drops `AdwBin`'s layout manager
+(GTK never calls a widget's `size_allocate()` while it has one, so the
+zoom transform was never applied) and clips the zoomed image to the bin,
+off the header bar. While an image is zoomed the media viewer
 disables its swipe-to-close tracker (`src/session_view/media_viewer.rs`),
 so a vertical drag pans instead of closing. Upstream's double click
 (fullscreen) and single tap (header bar in fullscreen) stay as they are.

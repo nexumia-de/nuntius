@@ -69,6 +69,12 @@ mod imp {
             self.parent_constructed();
             let obj = self.obj();
 
+            // `AdwBin`'s layout manager would allocate the child itself and
+            // GTK would never call `size_allocate()` below.
+            obj.set_layout_manager(None::<gtk::LayoutManager>);
+            // Keep the zoomed child inside the bin, off the header bar.
+            obj.set_overflow(gtk::Overflow::Hidden);
+
             let pinch = gtk::GestureZoom::new();
             pinch.connect_begin(clone!(
                 #[weak(rename_to = imp)]
@@ -204,6 +210,14 @@ mod imp {
     }
 
     impl WidgetImpl for ZoomBin {
+        fn measure(&self, orientation: gtk::Orientation, for_size: i32) -> (i32, i32, i32, i32) {
+            if let Some(child) = self.obj().child() {
+                return child.measure(orientation, for_size);
+            }
+
+            (0, 0, -1, -1)
+        }
+
         fn size_allocate(&self, width: i32, height: i32, baseline: i32) {
             let Some(child) = self.obj().child() else {
                 return;
