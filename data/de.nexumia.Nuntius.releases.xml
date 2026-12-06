@@ -8,6 +8,15 @@
 -->
 <component>
   <releases>
+    <release version="0.4.0" date="2026-12-06">
+      <description>
+        <ul>
+          <li>Images in the media viewer can be zoomed with a pinch or Ctrl+scroll and panned with a finger; swipe-to-close works again once the image is back at its normal size.</li>
+          <li>Enter in the message field now starts a new line, also on the on-screen keyboard; Ctrl+Enter or the send button sends the message.</li>
+          <li>Room details open as a dialog inside the main window instead of a second window, so Phosh no longer shows them as a separate app window.</li>
+        </ul>
+      </description>
+    </release>
     <release version="0.3.0" date="2026-11-24">
       <description>
         <ul>
