@@ -89,6 +89,11 @@ Every line changed in an upstream file can conflict in a later merge.
   working; the binary is still `fractal`.
 - Upstream's `AGENTS.md` is replaced by the fork's.
 - New features go into new files where possible.
+- Visible strings that name the app say "Nuntius" (#25): the word is
+  changed in upstream's msgid itself, the smallest diff. Their
+  translations fall back to English until the fork has its own.
+  Attribution to Fractal stays ("© The Fractal Team", the About text and
+  link); log lines and resource paths keep "Fractal".
 
 Changed upstream files so far: `meson.build` (app id; the fork's version
 from its release list), `data/meson.build` (the fork's releases replace
@@ -96,8 +101,8 @@ upstream's in the metainfo), `data/icons/meson.build` (the fork's icons), the de
 metainfo template, `src/application.rs` (name, About dialog, UnifiedPush
 hooks in `constructed` and `dbus_register`, action `report-problem`),
 `src/main.rs` (also `mod unifiedpush` and `mod feedback`),
-`src/session_view/sidebar/mod.blp` (menu item "Report a Problem…"), `meson.options` (option
-`build_label` at the end, for phosh-toolkit's nightly build), `src/login/local_server.rs`, `src/session_view/room_details/` (`mod.rs`, `mod.blp`, `general_page.rs`, `invite_subpage/mod.rs`), `src/session_view/room_history/mod.rs`, `src/components/user_page.rs`, `src/components/media/` (`mod.rs`, `content_viewer.rs`, `content_viewer.blp`) and `src/session_view/media_viewer.rs` ([phone UI](phone-ui.md)), `README.md` (a Nuntius
+`src/session_view/sidebar/mod.blp` (menu items "Report a Problem…" and "About Nuntius"), `meson.options` (option
+`build_label` at the end, for phosh-toolkit's nightly build), `src/login/local_server.rs`, `src/session_view/room_details/` (`mod.rs`, `mod.blp`, `general_page.rs`, `invite_subpage/mod.rs`), `src/session_view/room_history/mod.rs`, `src/components/user_page.rs`, `src/components/media/` (`mod.rs`, `content_viewer.rs`, `content_viewer.blp`) and `src/session_view/media_viewer.rs` ([phone UI](phone-ui.md)), `src/window.blp`, `src/error_page.blp`, `src/login/greeter.blp`, `src/login/session_setup_view.blp`, `src/identity_verification_view/no_supported_methods_page.rs` and `src/secret/linux.rs` (the visible name, #25), `README.md` (a Nuntius
 section on top), `REUSE.toml` (upstream's entry for its `AGENTS.md`,
 which it took from GoToSocial under AGPL-3.0-or-later, removed together
 with `LICENSES/AGPL-3.0-or-later.txt`; the fork's files get their own
