@@ -1,5 +1,9 @@
 # Directory Update Log
 
+## 2026-12-08
+* **Update**: [Fork workflow](fork-workflow.md) (#25): visible strings say "Nuntius" instead of "Fractal" (window and setup titles, greeter "Welcome to …", "About …" buttons and menu item, Secret Portal error page, unsupported verification methods, the keyring item label); the touched upstream files are listed.
+* **Fix**: [Fork workflow](fork-workflow.md) (#25, review): the two translator comments in `src/login/greeter.blp` say "Nuntius is the application name.", so translators keep the name instead of translating the Latin word.
+
 ## 2026-12-05
 * **Creation**: [Phone UI changes](phone-ui.md) (#33): room details are an `AdwPreferencesDialog` instead of the deprecated `AdwPreferencesWindow`, which Phosh showed as a second window. [Fork workflow](fork-workflow.md) lists the touched upstream files.
 * **Fix**: [Phone UI changes](phone-ui.md) (#33, review): a member's *Direct Chat* and *Verify* buttons in the room details closed the dialog without opening the new direct chat or the verification, because `UserPage` looked up the main window as its root's `transient-for`; it now takes the root as the main window and closes the surrounding dialog.
