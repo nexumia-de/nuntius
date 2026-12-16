@@ -208,6 +208,12 @@ choice.
   before #45 hold only the endpoint; they are read as a registration
   with an unknown distributor, which is unregistered from the first
   distributor on the bus, as before.
+- Both distributors see the same token (the session id), so after a
+  switch the old distributor's `Unregistered` would end the new
+  registration; the first `Unregistered` after leaving a distributor
+  for another one is ignored (found in review of #47). If the old
+  distributor never sends it, one later genuine `Unregistered` is
+  ignored instead; turning notifications off and on again recovers.
 - On `Message`, the application is held for 60 s: started by D-Bus
   activation it has no window, restores the sessions and syncs, and
   Fractal's notification handler shows the new messages; then it quits

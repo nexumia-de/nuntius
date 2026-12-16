@@ -60,6 +60,10 @@ struct RegistrationState {
     /// The distributor the session was last registered with by this process,
     /// `Some(None)` if it was last unregistered, `None` if unknown.
     applied: Option<Option<String>>,
+    /// Whether this process left a distributor to switch to another one, so
+    /// the old distributor's `Unregistered` must not end the new
+    /// registration (both use the session ID as token).
+    leaving: bool,
 }
 
 /// Store the given choice and apply it to all sessions.
@@ -243,6 +247,11 @@ async fn apply(session: &Session, token: &str, target: Option<String>) {
             pusher::delete(session, registration.endpoint).await;
             endpoints::remove(token);
         }
+        if target.is_some() {
+            STATES.with_borrow_mut(|states| {
+                states.entry(token.to_owned()).or_default().leaving = true;
+            });
+        }
         distributor::unregister(previous.as_deref(), token).await;
     }
 
@@ -324,6 +333,19 @@ async fn on_new_endpoint(token: String, endpoint: String) {
 
 /// Handle the end of the registration with the given token.
 async fn on_unregistered(token: String) {
+    let leaving = STATES.with_borrow_mut(|states| {
+        states
+            .get_mut(&token)
+            .is_some_and(|state| std::mem::take(&mut state.leaving))
+    });
+    if leaving {
+        debug!(
+            session = token,
+            "Ignoring Unregistered of the distributor that was left"
+        );
+        return;
+    }
+
     set_applied(&token, None);
 
     let Some(registration) = endpoints::get(&token) else {
