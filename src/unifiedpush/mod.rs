@@ -73,7 +73,8 @@ pub(crate) fn set_choice(choice: PushChoice) {
     }
     choice::set(choice);
 
-    let session_list = Application::default().session_list();
+    let application = Application::default();
+    let session_list = application.session_list();
     for index in 0..session_list.n_items() {
         if let Some(session) = session_list.item(index).and_downcast::<Session>()
             && session.state() == SessionState::Ready
