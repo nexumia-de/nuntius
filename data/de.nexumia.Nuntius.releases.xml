@@ -8,6 +8,14 @@
 -->
 <component>
   <releases>
+    <release version="0.5.0" date="2026-12-16">
+      <description>
+        <ul>
+          <li>Account Settings → Notifications has a Push row: choose Automatic, a UnifiedPush distributor such as KUnifiedPush, or Off, and see what is used now.</li>
+          <li>The welcome screen, error pages, About buttons and window title say Nuntius instead of Fractal.</li>
+        </ul>
+      </description>
+    </release>
     <release version="0.4.0" date="2026-12-06">
       <description>
         <ul>
