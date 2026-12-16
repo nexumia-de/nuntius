@@ -1,5 +1,9 @@
 # Directory Update Log
 
+## 2026-12-16
+* **Update**: [Push notifications](push-notifications.md#choosing-the-distributor) (#45): Account Settings → Notifications → Push chooses Automatic, a distributor on the bus or Off; the subtitle says what is used ("KUnifiedPush · unifiedpush.kde.org", "No push"); switching leaves the old distributor and deletes the old pusher; `unifiedpush-endpoints.json` also stores the distributor (old files still read). KUnifiedPush's server is set in its config file or its `org.kde.kunifiedpush.Management` D-Bus interface. The CI does not run the unit tests (#46). [Fork workflow](fork-workflow.md) lists the touched notifications page, [owner checks](owner-checks.md#push-notifications-on-the-phone) the check.
+* **Creation**: [Push through a distributor](decisions/push-through-distributor.md): no own ntfy subscription in Nuntius.
+
 ## 2026-12-08
 * **Update**: [Fork workflow](fork-workflow.md) (#25): visible strings say "Nuntius" instead of "Fractal" (window and setup titles, greeter "Welcome to …", "About …" buttons and menu item, Secret Portal error page, unsupported verification methods, the keyring item label); the touched upstream files are listed.
 * **Fix**: [Fork workflow](fork-workflow.md) (#25, review): the two translator comments in `src/login/greeter.blp` say "Nuntius is the application name.", so translators keep the name instead of translating the Latin word.

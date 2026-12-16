@@ -1,29 +1,40 @@
 //! Push notifications through UnifiedPush (Nuntius).
 //!
-//! Nuntius registers each session with a UnifiedPush distributor on the
-//! session bus ([`distributor`]) and sets a pusher on the homeserver with the
-//! endpoint the distributor returns ([`pusher`]). The distributor calls back
-//! on the connector exported on the application's own bus name
+//! Nuntius registers each session with the UnifiedPush distributor the user
+//! chose ([`choice`], [`distributor`]) and sets a pusher on the homeserver
+//! with the endpoint the distributor returns ([`pusher`]). The distributor
+//! calls back on the connector exported on the application's own bus name
 //! ([`connector`]), which also starts Nuntius by D-Bus activation when it is
-//! not running. The endpoint of each session is stored to delete its pusher
-//! later ([`endpoints`]).
+//! not running. The registration of each session is stored to delete its
+//! pusher and unregister from its distributor later ([`endpoints`]). The
+//! choice is shown and changed in the notification preferences
+//! ([`preferences`], [`status`]).
 //!
-//! This module keeps the registrations in sync with the sessions and their
-//! notification settings.
+//! This module keeps the registrations in sync with the sessions, their
+//! notification settings and the choice.
 //!
 //! See `docs/push-notifications.md`.
 
+mod choice;
 mod connector;
 mod distributor;
 mod endpoints;
+mod preferences;
 mod pusher;
+mod status;
 
 use std::{cell::RefCell, collections::HashMap};
 
 use gtk::{glib, prelude::*};
 use tracing::{debug, info, warn};
 
-pub(crate) use self::connector::export_connector;
+use self::{endpoints::Registration, status::notify_changed};
+pub(crate) use self::{
+    choice::PushChoice,
+    connector::export_connector,
+    preferences::PushGroup,
+    status::{connect_changed, summary},
+};
 use crate::{
     Application,
     application::APP_NAME,
@@ -46,9 +57,32 @@ struct RegistrationState {
     /// Whether the session should be registered, if this was requested while
     /// the task was busy.
     wanted: Option<bool>,
-    /// Whether the session was last registered or unregistered by this
-    /// process.
-    applied: Option<bool>,
+    /// The distributor the session was last registered with by this process,
+    /// `Some(None)` if it was last unregistered, `None` if unknown.
+    applied: Option<Option<String>>,
+    /// Whether this process left a distributor to switch to another one, so
+    /// the old distributor's `Unregistered` must not end the new
+    /// registration (both use the session ID as token).
+    leaving: bool,
+}
+
+/// Store the given choice and apply it to all sessions.
+pub(crate) fn set_choice(choice: PushChoice) {
+    if choice == choice::get() {
+        return;
+    }
+    choice::set(choice);
+
+    let application = Application::default();
+    let session_list = application.session_list();
+    for index in 0..session_list.n_items() {
+        if let Some(session) = session_list.item(index).and_downcast::<Session>()
+            && session.state() == SessionState::Ready
+        {
+            request_registration(&session, session.notifications().enabled());
+        }
+    }
+    notify_changed();
 }
 
 /// Watch the sessions of the given list and keep their UnifiedPush
@@ -93,10 +127,16 @@ fn watch_session(session: &Session) {
 
     session.connect_logged_out(|session| {
         let token = session.session_id().to_owned();
-        STATES.with_borrow_mut(|states| states.remove(&token));
+        let applied = STATES
+            .with_borrow_mut(|states| states.remove(&token))
+            .and_then(|state| state.applied.flatten());
         spawn!(async move {
-            distributor::unregister(&token).await;
+            let distributor = endpoints::get(&token)
+                .and_then(|registration| registration.distributor)
+                .or(applied);
+            distributor::unregister(distributor.as_deref(), &token).await;
             endpoints::remove(&token);
+            notify_changed();
         });
     });
 
@@ -146,36 +186,94 @@ async fn apply_requests(session: &Session) {
     let token = session.session_id().to_owned();
 
     loop {
-        let next = STATES.with_borrow_mut(|states| {
+        let wanted = STATES.with_borrow_mut(|states| {
             let state = states.entry(token.clone()).or_default();
-            match state.wanted.take() {
-                Some(wanted) if state.applied != Some(wanted) => {
-                    state.applied = Some(wanted);
-                    Some(wanted)
-                }
-                _ => {
-                    state.busy = false;
-                    None
-                }
+            let wanted = state.wanted.take();
+            if wanted.is_none() {
+                state.busy = false;
             }
+            wanted
         });
+        let Some(wanted) = wanted else {
+            break;
+        };
 
-        match next {
-            Some(true) => {
-                // The distributor answers with `NewEndpoint` on the connector.
-                let description = format!("{APP_NAME} ({})", session.user_id());
-                distributor::register(&token, &description).await;
-            }
-            Some(false) => {
-                if let Some(endpoint) = endpoints::get(&token) {
-                    pusher::delete(session, endpoint).await;
-                    endpoints::remove(&token);
-                }
-                distributor::unregister(&token).await;
-            }
-            None => break,
+        let choice = choice::get();
+        let target = if wanted && choice != PushChoice::Off {
+            let Some(distributor) = distributor::resolve(&choice).await else {
+                // Keep an existing registration: the distributor may only not
+                // be running yet, KUnifiedPush is not D-Bus activatable.
+                info!(
+                    session = token,
+                    "No UnifiedPush distributor found for {choice:?}, push notifications are off"
+                );
+                notify_changed();
+                continue;
+            };
+            Some(distributor)
+        } else {
+            None
+        };
+
+        apply(session, &token, target).await;
+        notify_changed();
+    }
+}
+
+/// Register the given session with the given distributor, or unregister it if
+/// it is `None`, leaving the previous distributor first.
+async fn apply(session: &Session, token: &str, target: Option<String>) {
+    let applied = STATES.with_borrow(|states| {
+        states.get(token).and_then(|state| state.applied.clone())
+    });
+    if applied.as_ref() == Some(&target) {
+        return;
+    }
+
+    // Leave the previous distributor, unless it is the target.
+    let stored = endpoints::get(token);
+    let previous = stored
+        .as_ref()
+        .and_then(|registration| registration.distributor.clone())
+        .or_else(|| applied.clone().flatten());
+    let leave = match (&previous, &target) {
+        (Some(previous), Some(target)) => previous != target,
+        // Unknown previous distributor: leave only when turning push off, as
+        // before the choice existed.
+        (None, Some(_)) => false,
+        (_, None) => true,
+    };
+    if leave {
+        if let Some(registration) = stored {
+            pusher::delete(session, registration.endpoint).await;
+            endpoints::remove(token);
+        }
+        if target.is_some() {
+            STATES.with_borrow_mut(|states| {
+                states.entry(token.to_owned()).or_default().leaving = true;
+            });
+        }
+        distributor::unregister(previous.as_deref(), token).await;
+    }
+
+    set_applied(token, Some(target.clone()));
+
+    if let Some(distributor) = target {
+        // The distributor answers with `NewEndpoint` on the connector.
+        let description = format!("{APP_NAME} ({})", session.user_id());
+        if !distributor::register(&distributor, token, &description).await {
+            // Try again on the next request.
+            set_applied(token, None);
         }
     }
+}
+
+/// Set the distributor the session with the given token was last registered
+/// with.
+fn set_applied(token: &str, applied: Option<Option<String>>) {
+    STATES.with_borrow_mut(|states| {
+        states.entry(token.to_owned()).or_default().applied = applied;
+    });
 }
 
 /// The session with the given ID, if it is logged in.
@@ -193,38 +291,73 @@ async fn on_new_endpoint(token: String, endpoint: String) {
         return;
     };
 
-    if !session.notifications().enabled() {
+    if !session.notifications().enabled() || choice::get() == PushChoice::Off {
         debug!(
             session = token,
-            "Ignoring UnifiedPush endpoint, notifications are off"
+            "Ignoring UnifiedPush endpoint, push notifications are off"
         );
         return;
     }
 
-    if let Some(old_endpoint) = endpoints::get(&token) {
-        if old_endpoint == endpoint {
+    let stored = endpoints::get(&token);
+    let applied = STATES.with_borrow(|states| {
+        states
+            .get(&token)
+            .and_then(|state| state.applied.clone().flatten())
+    });
+    let distributor = applied.or_else(|| {
+        stored
+            .as_ref()
+            .and_then(|registration| registration.distributor.clone())
+    });
+
+    if let Some(old) = stored {
+        if old.endpoint == endpoint {
             debug!(session = token, "UnifiedPush endpoint unchanged");
         } else {
-            pusher::delete(&session, old_endpoint).await;
+            pusher::delete(&session, old.endpoint).await;
         }
     }
 
     if pusher::set(&session, &endpoint).await {
         info!(session = token, "Push notifications are on");
-        endpoints::store(&token, &endpoint);
+        endpoints::store(
+            &token,
+            Registration {
+                endpoint,
+                distributor,
+            },
+        );
     }
+    notify_changed();
 }
 
 /// Handle the end of the registration with the given token.
 async fn on_unregistered(token: String) {
-    let Some(endpoint) = endpoints::get(&token) else {
+    let leaving = STATES.with_borrow_mut(|states| {
+        states
+            .get_mut(&token)
+            .is_some_and(|state| std::mem::take(&mut state.leaving))
+    });
+    if leaving {
+        debug!(
+            session = token,
+            "Ignoring Unregistered of the distributor that was left"
+        );
+        return;
+    }
+
+    set_applied(&token, None);
+
+    let Some(registration) = endpoints::get(&token) else {
         return;
     };
 
     if let Some(session) = session_for_token(&token) {
-        pusher::delete(&session, endpoint).await;
+        pusher::delete(&session, registration.endpoint).await;
     }
 
     endpoints::remove(&token);
     info!(session = token, "Push notifications are off");
+    notify_changed();
 }

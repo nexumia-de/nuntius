@@ -26,6 +26,8 @@ mod imp {
         #[template_child]
         session_row: TemplateChild<adw::SwitchRow>,
         #[template_child]
+        push_group: TemplateChild<crate::unifiedpush::PushGroup>,
+        #[template_child]
         global: TemplateChild<adw::PreferencesGroup>,
         #[template_child]
         global_all_row: TemplateChild<CheckLoadingRow>,
@@ -58,6 +60,8 @@ mod imp {
         type ParentType = adw::PreferencesPage;
 
         fn class_init(klass: &mut Self::Class) {
+            crate::unifiedpush::PushGroup::ensure_type();
+
             Self::bind_template(klass);
             Self::bind_template_callbacks(klass);
 
@@ -87,6 +91,11 @@ mod imp {
             }
 
             self.notifications_settings.disconnect_signals();
+            self.push_group.set_session(
+                notifications_settings
+                    .and_then(NotificationsSettings::session)
+                    .as_ref(),
+            );
 
             if let Some(settings) = notifications_settings {
                 let account_enabled_handler = settings.connect_account_enabled_notify(clone!(
