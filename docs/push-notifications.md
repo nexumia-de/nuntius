@@ -1,7 +1,7 @@
 ---
 type: Concept
 title: Push notifications
-description: "The fork's goal: Matrix notifications through UnifiedPush and ntfy while Nuntius is closed. Design, implementation in src/unifiedpush/ and what is left to check on the phone."
+description: "The fork's goal: Matrix notifications through UnifiedPush and ntfy while Nuntius is closed. Design, the Push setting, implementation in src/unifiedpush/ and what is left to check on the phone."
 tags: [notifications, unifiedpush, ntfy, matrix]
 generated: { by: claude-code/2.1.317, at: 2026-11-04T22:00:00Z }
 sources:
@@ -121,22 +121,70 @@ Nuntius uses version 1:
 `registrationResult` is `REGISTRATION_SUCCEEDED` or
 `REGISTRATION_FAILED`.
 
+## Choosing the distributor
+
+Decided by the owner on 2026-12-16 (#45, [decision](decisions/push-through-distributor.md)),
+with the same labels as Reperio's push setting. Account Settings →
+Notifications has a row **Push**:
+
+- **Automatic** (default): the first distributor on the bus, running
+  ones first, each group in alphabetical order (as before the setting).
+- Each distributor found on the bus (`ListNames` and
+  `ListActivatableNames`, prefix `org.unifiedpush.Distributor.`), by a
+  readable name: `kde` is KUnifiedPush, others show the part after the
+  prefix. A chosen distributor that is not on the bus stays in the
+  list.
+- **Off**: deletes the pusher and unregisters from the distributor.
+
+The subtitle says what the session uses now: the distributor and the
+host of its endpoint (e.g. "KUnifiedPush · unifiedpush.kde.org"), or
+"No push". When no distributor is on the bus, the group says to install
+and set up one; the push server is chosen there.
+
+The choice is the same for all sessions (it picks this device's
+distributor) and is stored in `unifiedpush-choice` in the data
+directory. Switching unregisters from the old distributor and deletes
+the old pusher, then registers with the new one. If the chosen
+distributor (or, with Automatic, any distributor) is not on the bus,
+the existing registration is kept: KUnifiedPush is started by XDG
+autostart and is not D-Bus activatable (checked on the phone,
+2026-12-16), so Nuntius may start before it.
+
+**The push server is chosen in the distributor**, as UnifiedPush
+intends: one connection per device, shared by all apps. KUnifiedPush
+has no settings page on Phosh (its settings are a Plasma System
+Settings module); its server is set in
+`~/.config/KDE/kunifiedpush-distributor.conf` (`[Ntfy] Url=…`).
+KUnifiedPush also has a D-Bus interface `org.kde.kunifiedpush.Management`
+(`pushProviderId`, `pushProviderConfiguration`, `setPushProvider`,
+seen with `busctl --user introspect` on the phone) that a settings UI
+could use; Nuntius does not.
+
+Not done: an own ntfy subscription inside Nuntius. It would receive only
+while Nuntius runs, and Nuntius quits when its window closes (upstream's
+`Window::close_request` lets the application end; Fractal has no
+background mode, upstream issue 228 and draft MR 2197), so it would add
+nothing to the sync that runs anyway.
+
 ## Implementation (`src/unifiedpush/`)
 
 One file per job: `connector.rs` (the D-Bus interface the distributor
-calls), `distributor.rs` (finding the distributor, `Register`,
-`Unregister`), `pusher.rs` (Matrix gateway check, pusher on the
-homeserver), `endpoints.rs` (stored endpoints), and `mod.rs`, which
-keeps the registrations in sync with the sessions and their settings.
+calls), `distributor.rs` (listing the distributors, readable names,
+`Register`, `Unregister`), `choice.rs` (the stored Push choice),
+`preferences.rs` (the Push row), `pusher.rs` (Matrix gateway check,
+pusher on the homeserver), `endpoints.rs` (stored endpoint and
+distributor of each session), and `mod.rs`, which keeps the
+registrations in sync with the sessions, their settings and the
+choice.
 
 - The connector is exported in `Application::dbus_register`, before the
   bus name is owned, so it exists when the distributor starts Nuntius
   by D-Bus activation.
 - Each ready session with notifications enabled (account and session
   switch of the existing notification settings) is registered with the
-  first distributor on the bus (`ListNames`, then
-  `ListActivatableNames`); the token is the session id. Turning
-  notifications off, or logging out, unregisters it.
+  chosen distributor ([above](#choosing-the-distributor)); the token is
+  the session id. Turning notifications off, choosing Off, or logging
+  out, unregisters it.
 - The account switch is loaded from the homeserver only after the
   session is ready and reads as off until then. So a ready session is
   only ever registered; unregistering happens only when a setting
@@ -154,8 +202,12 @@ keeps the registrations in sync with the sessions and their settings.
   `{"unifiedpush":{"gateway":"matrix"}}`; there is no fallback to a
   third-party gateway) and a pusher is set on the homeserver: pushkey =
   endpoint, app id = `de.nexumia.Nuntius`, `format: event_id_only`. The
-  endpoint per session is kept in `unifiedpush-endpoints.json` in the
-  data directory, to delete the pusher later.
+  endpoint and the distributor of each session are kept in
+  `unifiedpush-endpoints.json` in the data directory, to delete the
+  pusher and unregister from that distributor later. Files written
+  before #45 hold only the endpoint; they are read as a registration
+  with an unknown distributor, which is unregistered from the first
+  distributor on the bus, as before.
 - On `Message`, the application is held for 60 s: started by D-Bus
   activation it has no window, restores the sessions and syncs, and
   Fractal's notification handler shows the new messages; then it quits
@@ -190,7 +242,10 @@ functions with unit tests (`cargo test unifiedpush`, part of meson's
 `cargo-test`): the gateway URL of an endpoint (only `http` and `https`
 endpoints are accepted), the gateway answer (with the answer recorded
 from `unifiedpush.kde.org` on 2026-11-04), the language tag of the
-pusher, and the choice of the distributor among the bus names.
+pusher, the distributors among the bus names and their readable names,
+the stored choice, both formats of the stored endpoints, the subtitle
+and the items of the Push row. The Flatpak CI builds the app but does
+not run these tests (#46); run them in a local Flatpak build.
 
 What needs the phone is in [owner checks](owner-checks.md): the
 distributor starts Nuntius, notifications of the catch-up sync appear,

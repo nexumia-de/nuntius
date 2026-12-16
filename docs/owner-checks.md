@@ -29,6 +29,10 @@ tests; none of the following ran after the last fix (pull request #12).
       activation of Nuntius).
 - [ ] Turning notifications off in Nuntius' settings stops them, turning
       them on again brings them back.
+- [ ] Account Settings → Notifications → Push (#45): the subtitle says
+      "KUnifiedPush · unifiedpush.kde.org"; choosing "Off" turns push
+      off ("No push") and "Automatic" brings it back; a message with
+      Nuntius closed shows a notification again afterwards.
 - [ ] `unifiedpush.kde.org` may be used by a non-KDE app: KDE publishes
       no terms on the server itself (`config.js` shows anonymous use
       only, 2026-11-04). If KDE says no, set another ntfy server in
