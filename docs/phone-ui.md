@@ -2,7 +2,7 @@
 type: Concept
 title: Phone UI changes
 description: Changes to upstream's UI that the fork makes for touch phones on Phosh - what changed, where in the code, and why upstream does not have it.
-tags: [ui, phosh, touch, room-details, composer, media-viewer]
+tags: [ui, phosh, touch, room-details, composer, media-viewer, header-bar]
 generated: { by: claude-code/2.1.332, at: 2026-12-05T00:00:00Z }
 sources:
   - id: fractal-2199
@@ -89,3 +89,19 @@ off the header bar. While an image is zoomed the media viewer
 disables its swipe-to-close tracker (`src/session_view/media_viewer.rs`),
 so a vertical drag pans instead of closing. Upstream's double click
 (fullscreen) and single tap (header bar in fullscreen) stay as they are.
+
+## Room header fits 360 px (#39)
+
+Upstream's room header bar (`src/session_view/room_history/mod.blp`)
+uses `centering-policy: strict`: it keeps the room name exactly in the
+middle, so its minimum width is twice the wider side plus the title.
+With a decoration layout that adds Minimize and Maximize next to Close
+(GTK's default without a desktop's settings, and the default of some
+desktops) the end side holds the room menu and three window buttons,
+and the room view needs about 385 px: at a 360 px window the send
+button, the last header bar button and the media viewer above the room
+were cut off on the right. Nuntius uses `loose`, which still centres the
+name when there is room and moves it aside when there is not; the same
+header measured about 270 px. Measured with a stand-in header bar on
+GTK 4.14 and libadwaita 1.5 (Xvfb); with Phosh's usual layout (Close
+only) both policies fit.
