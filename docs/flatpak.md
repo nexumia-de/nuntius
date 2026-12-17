@@ -51,6 +51,16 @@ Fractal's Flathub manifest does[^flathub-fractal]:
   libshumate's licence is `../COPYING` (a plain `COPYING` failed the
   build, locally and in CI run 44031343579, 2026-11-17); autotools
   (protobuf-c) builds in the source tree.
+- The app module sets `CARGO_PROFILE_RELEASE_DEBUG=line-tables-only`.
+  Upstream's release profile (thin LTO, `codegen-units = 1`,
+  `debug = true`) let rustc grow to 13.6 GB on the last crate (see
+  Status), close to the 16 GB of GitHub's runners: the stable builds were
+  regularly killed with "Child process killed by signal 15" while
+  `Compiling fractal` (runs 47702864301 and 48028319516, PRs #35 and
+  #37; never the nightly build, which uses the debug profile), #43.
+  Line tables keep file and line numbers in backtraces and in the Debug
+  extension but drop variable and type information, which is most of
+  the debug info rustc keeps in memory. `Cargo.toml` stays upstream's.
 - Every git source has `x-checker-data` (phosh-toolkit's update check).
   After the checker bumps grass, regenerate the cargo sources.
 
