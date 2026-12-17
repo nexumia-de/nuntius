@@ -56,3 +56,8 @@ packages or the index instead).
 `build-aux/update-cargo-sources.sh`). The GNOME 51 SDK uses the
 freedesktop 26.08 base, so its Rust extension is
 `org.freedesktop.Sdk.Extension.rust-stable//26.08`.
+
+On 2026-12-17 the proxy of a cloud session refused `dl.flathub.org`
+(403), so the GNOME SDK could not be installed; `cargo clippy` then runs
+on the host instead ([Flatpak build](flatpak.md#rust-tests)). Builds in
+the SDK need the host allowed again.

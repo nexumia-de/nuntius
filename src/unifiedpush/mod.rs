@@ -57,13 +57,33 @@ struct RegistrationState {
     /// Whether the session should be registered, if this was requested while
     /// the task was busy.
     wanted: Option<bool>,
-    /// The distributor the session was last registered with by this process,
-    /// `Some(None)` if it was last unregistered, `None` if unknown.
-    applied: Option<Option<String>>,
+    /// What this process last applied to the session.
+    applied: Applied,
     /// Whether this process left a distributor to switch to another one, so
     /// the old distributor's `Unregistered` must not end the new
     /// registration (both use the session ID as token).
     leaving: bool,
+}
+
+/// What this process last applied to the UnifiedPush registration of a
+/// session.
+#[derive(Debug, Clone, Default, PartialEq, Eq)]
+enum Applied {
+    /// Not known: nothing applied yet, or the last attempt failed.
+    #[default]
+    Unknown,
+    /// Registered with the given distributor, or unregistered if `None`.
+    Known(Option<String>),
+}
+
+impl Applied {
+    /// The distributor the session was last registered with, if known.
+    fn distributor(&self) -> Option<String> {
+        match self {
+            Self::Unknown => None,
+            Self::Known(distributor) => distributor.clone(),
+        }
+    }
 }
 
 /// Store the given choice and apply it to all sessions.
@@ -129,7 +149,7 @@ fn watch_session(session: &Session) {
         let token = session.session_id().to_owned();
         let applied = STATES
             .with_borrow_mut(|states| states.remove(&token))
-            .and_then(|state| state.applied.flatten());
+            .and_then(|state| state.applied.distributor());
         spawn!(async move {
             let distributor = endpoints::get(&token)
                 .and_then(|registration| registration.distributor)
@@ -224,9 +244,12 @@ async fn apply_requests(session: &Session) {
 /// it is `None`, leaving the previous distributor first.
 async fn apply(session: &Session, token: &str, target: Option<String>) {
     let applied = STATES.with_borrow(|states| {
-        states.get(token).and_then(|state| state.applied.clone())
+        states
+            .get(token)
+            .map(|state| state.applied.clone())
+            .unwrap_or_default()
     });
-    if applied.as_ref() == Some(&target) {
+    if applied == Applied::Known(target.clone()) {
         return;
     }
 
@@ -235,7 +258,7 @@ async fn apply(session: &Session, token: &str, target: Option<String>) {
     let previous = stored
         .as_ref()
         .and_then(|registration| registration.distributor.clone())
-        .or_else(|| applied.clone().flatten());
+        .or_else(|| applied.distributor());
     let leave = match (&previous, &target) {
         (Some(previous), Some(target)) => previous != target,
         // Unknown previous distributor: leave only when turning push off, as
@@ -256,21 +279,20 @@ async fn apply(session: &Session, token: &str, target: Option<String>) {
         distributor::unregister(previous.as_deref(), token).await;
     }
 
-    set_applied(token, Some(target.clone()));
+    set_applied(token, Applied::Known(target.clone()));
 
     if let Some(distributor) = target {
         // The distributor answers with `NewEndpoint` on the connector.
         let description = format!("{APP_NAME} ({})", session.user_id());
         if !distributor::register(&distributor, token, &description).await {
             // Try again on the next request.
-            set_applied(token, None);
+            set_applied(token, Applied::Unknown);
         }
     }
 }
 
-/// Set the distributor the session with the given token was last registered
-/// with.
-fn set_applied(token: &str, applied: Option<Option<String>>) {
+/// Set what this process last applied to the session with the given token.
+fn set_applied(token: &str, applied: Applied) {
     STATES.with_borrow_mut(|states| {
         states.entry(token.to_owned()).or_default().applied = applied;
     });
@@ -303,7 +325,7 @@ async fn on_new_endpoint(token: String, endpoint: String) {
     let applied = STATES.with_borrow(|states| {
         states
             .get(&token)
-            .and_then(|state| state.applied.clone().flatten())
+            .and_then(|state| state.applied.distributor())
     });
     let distributor = applied.or_else(|| {
         stored
@@ -347,7 +369,7 @@ async fn on_unregistered(token: String) {
         return;
     }
 
-    set_applied(&token, None);
+    set_applied(&token, Applied::Unknown);
 
     let Some(registration) = endpoints::get(&token) else {
         return;

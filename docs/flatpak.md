@@ -126,7 +126,24 @@ tests (`src/unifiedpush/`, upstream's tests) ran only in local builds
   `dbus-run-session`, like upstream's GitLab job runs them in a headless
   mutter. Upstream's meson target `cargo-test` needs `cargo-nextest`,
   which the SDK does not have; plain `cargo test` runs the same tests.
-- Clippy (`cargo-clippy`) is not run in CI.
+- After the tests the script runs `cargo clippy --offline --locked
+  --all-targets -- -D warnings` (#55) with the SDK's clippy from the
+  `rust-stable` extension: the lints of `[lints.clippy]` in `Cargo.toml`
+  (upstream's, pedantic) fail the job. Upstream's meson target
+  `cargo-clippy` runs plain `cargo clippy` without `-D warnings`.
+- The whole crate is linted, upstream's files too: on 2026-12-17 they
+  had no warning (clippy 0.1.97), only fork files did, and those were
+  fixed. The fork's `clippy.toml` (new file) adds `UnifiedPush` to the
+  words `doc_markdown` accepts without backticks. If an upstream merge
+  brings warnings, fix them in fork files only; for upstream files
+  narrow the lint in `clippy.toml` or the job instead of editing them.
+
+To check clippy without the SDK (when `dl.flathub.org` is blocked), run
+it on the host with a recent stable Rust: write `src/config.rs` from
+`src/config.rs.in` (ignored by git) and point `PKG_CONFIG` at a script
+that answers `--modversion` with a high version and everything else with
+exit 0; `cargo clippy` only type-checks, so the missing GTK 4.20 and
+libadwaita 1.8 libraries do not matter.
 
 The job is not required by the ruleset; reviewers wait for it like for
 *Cargo sources* and *Build scripts* (`AGENTS.md`).
