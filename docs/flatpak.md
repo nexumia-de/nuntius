@@ -118,7 +118,10 @@ phosh-toolkit's workflow[^toolkit-releases]:
   `v<version>`; the tag run publishes the stable app. Both run with the
   secret `PUBLISH_TOKEN`, which also serves as the release token.
 - No screenshots are declared: a shot needs recorded data, which a
-  Matrix client does not have without a login.
+  Matrix client does not have without a login. The metainfo template
+  has no `<screenshots>` either, so software centres never show
+  upstream's Fractal screenshots (#44); `[[screenshots.shot]]` entries in
+  `release.toml` add Nuntius ones once a recorded-data mode exists.
 
 # First stable release
 
