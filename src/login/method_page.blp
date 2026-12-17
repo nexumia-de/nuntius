@@ -3,7 +3,7 @@ using Adw 1;
 
 template $LoginMethodPage: Adw.NavigationPage {
   tag: "method";
-  title: _("Log In");
+  title: _("Sign In");
 
   child: Adw.ToolbarView {
     [top]
@@ -122,7 +122,7 @@ template $LoginMethodPage: Adw.NavigationPage {
               ]
 
               sensitive: bind $invert_boolean(template.is-loading) as <bool>;
-              label: _("Login via SSO");
+              label: _("Sign In via SSO");
               can-shrink: true;
               halign: center;
               clicked => $log_in_with_sso() swapped;
