@@ -2,7 +2,7 @@ using Gtk 4.0;
 using Adw 1;
 
 template $LogOutSubpage: Adw.NavigationPage {
-  title: _("Log Out");
+  title: _("Sign Out");
 
   styles [
     "form-page",
@@ -13,7 +13,7 @@ template $LogOutSubpage: Adw.NavigationPage {
 
     Gtk.StackPage {
       name: "logout";
-      title: _("Log Out of This Session");
+      title: _("Sign Out of This Session");
 
       child: Adw.ToolbarView {
         [top]
@@ -99,7 +99,7 @@ template $LogOutSubpage: Adw.NavigationPage {
 
     Gtk.StackPage {
       name: "failed";
-      title: _("Logout Failed");
+      title: _("Sign Out Failed");
 
       child: Adw.ToolbarView {
         [top]

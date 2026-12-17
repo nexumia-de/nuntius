@@ -1,5 +1,8 @@
 # Directory Update Log
 
+## 2026-12-17
+* **Update**: "Log In / Log Out" became "Sign In / Sign Out" in the `.blp` files of the login and account settings (#49), following the toolkit rule; only the msgids change, so upstream translations of these strings fall back to English until updated and the patch is re-applied on every rebase.
+
 ## 2026-12-16
 * **Update**: [Push notifications](push-notifications.md#choosing-the-distributor) (#45): Account Settings → Notifications → Push chooses Automatic, a distributor on the bus or Off; the subtitle says what is used ("KUnifiedPush · unifiedpush.kde.org", "No push"); switching leaves the old distributor and deletes the old pusher; `unifiedpush-endpoints.json` also stores the distributor (old files still read). KUnifiedPush's server is set in its config file or its `org.kde.kunifiedpush.Management` D-Bus interface. The CI does not run the unit tests (#46). [Fork workflow](fork-workflow.md) lists the touched notifications page, [owner checks](owner-checks.md#push-notifications-on-the-phone) the check.
 * **Creation**: [Push through a distributor](decisions/push-through-distributor.md): no own ntfy subscription in Nuntius.
