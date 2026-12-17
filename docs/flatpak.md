@@ -105,6 +105,32 @@ The toolkit's nightly build passes `-Dbuild_label=…`; meson rejects
 unknown options, so `meson.options` defines `build_label` (unused,
 Fractal's development profile already shows the commit).
 
+## Rust tests
+
+The Flatpak build compiles only the release binary, so the crate's unit
+tests (`src/unifiedpush/`, upstream's tests) ran only in local builds
+(#46). The job *Rust tests* in `.github/workflows/flatpak.yml` runs
+`build-aux/run-rust-tests.sh`, which works locally too:
+
+- It writes `build-aux/.rust-tests.json` (ignored by git), the manifest
+  with the app module's build replaced by
+  `build-aux/rust-tests-in-sandbox.sh`, and runs `flatpak-builder
+  --build-only` on it into `_rust-tests/`. The other modules (grass for
+  the stylesheet) come from the cache in `.flatpak-builder`.
+- In the sandbox the script runs `meson setup`, compiles only the two
+  GResource bundles the tests load (`src/utils/tests.rs`) and then
+  `cargo test --offline --locked` with meson's `CARGO_HOME` and
+  `CARGO_TARGET_DIR`, the vendored crates and the debug profile.
+- `#[gtk::test]` needs a display: the script starts `gtk4-broadwayd`
+  from the SDK (`GDK_BACKEND=broadway`) and runs the tests in
+  `dbus-run-session`, like upstream's GitLab job runs them in a headless
+  mutter. Upstream's meson target `cargo-test` needs `cargo-nextest`,
+  which the SDK does not have; plain `cargo test` runs the same tests.
+- Clippy (`cargo-clippy`) is not run in CI.
+
+The job is not required by the ruleset; reviewers wait for it like for
+*Cargo sources* and *Build scripts* (`AGENTS.md`).
+
 # Releases
 
 Nuntius has its own version line

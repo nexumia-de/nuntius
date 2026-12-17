@@ -3,6 +3,7 @@
 ## 2026-12-17
 * **Fix**: [Flatpak build and releases](flatpak.md#manifest) (#43): the app module builds with `CARGO_PROFILE_RELEASE_DEBUG=line-tables-only`, so rustc needs less memory on the last crate; the stable CI builds were killed by signal 15 while compiling it.
 * **Fix**: [Phone UI changes](phone-ui.md#room-header-fits-360-px-39) (#39): the room header bar centres the name loosely instead of strictly, so the room view and the media viewer fit a 360 px window also with Minimize and Maximize buttons; [fork workflow](fork-workflow.md) lists the touched upstream file.
+* **Update**: [Flatpak build and releases](flatpak.md#rust-tests) (#46): the CI job *Rust tests* runs `cargo test` in the GNOME SDK with `build-aux/run-rust-tests.sh` (flatpak-builder, the app module replaced by `build-aux/rust-tests-in-sandbox.sh`, broadway display); `AGENTS.md` lists it with the checks reviewers wait for.
 * **Fix**: [Flatpak build and releases](flatpak.md) (#44): the metainfo template no longer lists upstream's Fractal screenshots and captions; Nuntius screenshots need recorded data and stay open.
 
 ## 2026-12-16
