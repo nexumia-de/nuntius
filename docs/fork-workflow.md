@@ -98,7 +98,7 @@ Every line changed in an upstream file can conflict in a later merge.
 Changed upstream files so far: `meson.build` (app id; the fork's version
 from its release list), `data/meson.build` (the fork's releases replace
 upstream's in the metainfo), `data/icons/meson.build` (the fork's icons), the desktop file and the
-metainfo template, `src/application.rs` (name, About dialog, UnifiedPush
+metainfo template (no upstream `<screenshots>`, #44), `src/application.rs` (name, About dialog, UnifiedPush
 hooks in `constructed` and `dbus_register`, action `report-problem`),
 `src/main.rs` (also `mod unifiedpush` and `mod feedback`),
 `src/session_view/sidebar/mod.blp` (menu items "Report a Problem…" and "About Nuntius"), `meson.options` (option
