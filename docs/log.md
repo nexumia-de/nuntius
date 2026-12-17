@@ -1,6 +1,7 @@
 # Directory Update Log
 
 ## 2026-12-17
+* **Update**: [Flatpak build and releases](flatpak.md#rust-tests) (#46): the CI job *Rust tests* runs `cargo test` in the GNOME SDK with `build-aux/run-rust-tests.sh` (flatpak-builder, the app module replaced by `build-aux/rust-tests-in-sandbox.sh`, broadway display); `AGENTS.md` lists it with the checks reviewers wait for.
 * **Fix**: [Flatpak build and releases](flatpak.md) (#44): the metainfo template no longer lists upstream's Fractal screenshots and captions; Nuntius screenshots need recorded data and stay open.
 
 ## 2026-12-16
