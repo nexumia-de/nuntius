@@ -45,8 +45,9 @@ jobs:
       - name: Test build-aux scripts
         run: python3 -m unittest discover -s build-aux/tests -v
 
-  # The crate's unit tests in the GNOME SDK (docs/flatpak.md#rust-tests);
-  # the Flatpak build compiles only the release binary.
+  # The crate's unit tests and clippy in the GNOME SDK
+  # (docs/flatpak.md#rust-tests); the Flatpak build compiles only the
+  # release binary.
   rust-tests:
     name: Rust tests
     runs-on: ubuntu-24.04
@@ -73,7 +74,7 @@ jobs:
           key: rust-tests-${{ hashFiles('build-aux/de.nexumia.Nuntius.json', 'build-aux/run-rust-tests.sh') }}
           restore-keys: rust-tests-
 
-      - name: Run the Rust tests
+      - name: Run the Rust tests and clippy
         run: build-aux/run-rust-tests.sh --disable-rofiles-fuse
 
   flatpak:

@@ -1,0 +1,3 @@
+# Nuntius: words the doc_markdown lint (pedantic) accepts without
+# backticks; ".." keeps clippy's defaults.
+doc-valid-idents = ["UnifiedPush", ".."]

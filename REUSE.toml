@@ -123,6 +123,7 @@ path = [
     ".github/**",
     "AGENTS.md",
     "CLAUDE.md",
+    "clippy.toml",
     "build-aux/cargo-sources-requirements.txt",
     "build-aux/de.nexumia.Nuntius.json",
     "build-aux/grass-cargo-sources.json",

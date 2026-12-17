@@ -1,7 +1,8 @@
 #!/bin/sh
 # The app module's build commands in build-aux/run-rust-tests.sh: compiles
-# the GResources the tests load (src/utils/tests.rs) and runs cargo test
-# with a headless GTK display (broadway) and its own D-Bus session.
+# the GResources the tests load (src/utils/tests.rs), runs cargo test
+# with a headless GTK display (broadway) and its own D-Bus session, then
+# clippy with the lints of Cargo.toml and clippy.toml as errors.
 set -eu
 
 meson setup _tests --prefix=/app
@@ -21,3 +22,5 @@ broadwayd=$!
 trap 'kill "$broadwayd"' EXIT
 
 dbus-run-session -- cargo test --offline --locked
+
+cargo clippy --offline --locked --all-targets -- -D warnings

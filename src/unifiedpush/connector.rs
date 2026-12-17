@@ -33,7 +33,7 @@ const CONNECTOR_XML: &str = r#"<node>
 </node>"#;
 /// How long the application is kept running after a push message, so that
 /// the sessions can sync and show the notifications.
-const MESSAGE_HOLD: Duration = Duration::from_secs(60);
+const MESSAGE_HOLD: Duration = Duration::from_mins(1);
 
 /// Export the UnifiedPush connector on the given connection.
 ///
