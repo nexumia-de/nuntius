@@ -8,6 +8,14 @@
 -->
 <component>
   <releases>
+    <release version="0.5.1" date="2026-12-17">
+      <description>
+        <ul>
+          <li>Software centres no longer show Fractal screenshots for Nuntius.</li>
+          <li>The room view and the media viewer fit a 360 px wide window also when the window has Minimize and Maximize buttons.</li>
+        </ul>
+      </description>
+    </release>
     <release version="0.5.0" date="2026-12-16">
       <description>
         <ul>
