@@ -1,6 +1,7 @@
 # Directory Update Log
 
 ## 2026-12-17
+* **Fix**: [Flatpak build and releases](flatpak.md#manifest) (#43): the app module builds with `CARGO_PROFILE_RELEASE_DEBUG=line-tables-only`, so rustc needs less memory on the last crate; the stable CI builds were killed by signal 15 while compiling it.
 * **Fix**: [Flatpak build and releases](flatpak.md) (#44): the metainfo template no longer lists upstream's Fractal screenshots and captions; Nuntius screenshots need recorded data and stay open.
 
 ## 2026-12-16
