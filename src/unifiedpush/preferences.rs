@@ -53,7 +53,7 @@ mod imp {
             ));
 
             // Look the distributors up again whenever the page is shown.
-            obj.connect_map(|obj| obj.refresh());
+            obj.connect_map(super::PushGroup::refresh);
 
             let weak = obj.downgrade();
             super::super::connect_changed(move || {

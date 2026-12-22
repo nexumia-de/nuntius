@@ -19,6 +19,9 @@ mod imp {
 
     use super::*;
 
+    /// The zoom factor, offset and focal point when a pinch began.
+    type PinchStart = (f64, (f64, f64), (f64, f64));
+
     #[derive(Debug, glib::Properties)]
     #[properties(wrapper_type = super::ZoomBin)]
     pub struct ZoomBin {
@@ -30,7 +33,7 @@ mod imp {
         /// The offset of the child's center from the bin's center.
         offset: Cell<(f64, f64)>,
         /// The zoom factor, offset and focal point when a pinch began.
-        pinch_start: Cell<(f64, (f64, f64), (f64, f64))>,
+        pinch_start: Cell<PinchStart>,
         /// Whether a pinch is running.
         pinching: Cell<bool>,
         /// Whether the running drag pans the child.
@@ -74,6 +77,63 @@ mod imp {
             obj.set_layout_manager(None::<gtk::LayoutManager>);
             // Keep the zoomed child inside the bin, off the header bar.
             obj.set_overflow(gtk::Overflow::Hidden);
+
+            self.setup_pinch_and_drag();
+            self.setup_pointer();
+        }
+    }
+
+    impl WidgetImpl for ZoomBin {
+        fn measure(&self, orientation: gtk::Orientation, for_size: i32) -> (i32, i32, i32, i32) {
+            if let Some(child) = self.obj().child() {
+                return child.measure(orientation, for_size);
+            }
+
+            (0, 0, -1, -1)
+        }
+
+        fn size_allocate(&self, width: i32, height: i32, baseline: i32) {
+            let Some(child) = self.obj().child() else {
+                return;
+            };
+
+            let scale = self.scale.get();
+            let allocate = |(x, y): (f64, f64)| {
+                let (half_width, half_height) = (width as f32 / 2.0, height as f32 / 2.0);
+                let transform = gsk::Transform::new()
+                    .translate(&graphene::Point::new(
+                        half_width + x as f32,
+                        half_height + y as f32,
+                    ))
+                    .scale(scale as f32, scale as f32)
+                    .translate(&graphene::Point::new(-half_width, -half_height));
+                child.allocate(width, height, baseline, Some(transform));
+            };
+
+            let offset = self.offset.get();
+            allocate(offset);
+
+            // Keep the child on screen when the bin's size changes, e.g. when
+            // the phone is turned.
+            let clamped = clamp_offset(
+                scale,
+                offset,
+                (f64::from(child.width()), f64::from(child.height())),
+                (f64::from(width), f64::from(height)),
+            );
+            if clamped != offset {
+                self.offset.set(clamped);
+                allocate(clamped);
+            }
+        }
+    }
+
+    impl BinImpl for ZoomBin {}
+
+    impl ZoomBin {
+        /// Zoom with a pinch and pan with a drag.
+        fn setup_pinch_and_drag(&self) {
+            let obj = self.obj();
 
             let pinch = gtk::GestureZoom::new();
             pinch.connect_begin(clone!(
@@ -138,15 +198,12 @@ mod imp {
                         gesture.set_state(gtk::EventSequenceState::Claimed);
                         imp.panning.set(true);
                     }
-                    let (x, y) = match imp.drag_start.get() {
-                        Some(start) => start,
-                        None => {
-                            let (x, y) = imp.offset.get();
-                            let start = (x - dx, y - dy);
-                            imp.drag_start.set(Some(start));
-                            start
-                        }
-                    };
+                    let (x, y) = imp.drag_start.get().unwrap_or_else(|| {
+                        let (x, y) = imp.offset.get();
+                        let start = (x - dx, y - dy);
+                        imp.drag_start.set(Some(start));
+                        start
+                    });
                     imp.set_view(imp.scale.get(), (x + dx, y + dy));
                 }
             ));
@@ -155,6 +212,11 @@ mod imp {
             // groups gestures of the same widget. The drag never denies a
             // finger: the pinch needs it while not zoomed.
             drag.group_with(&pinch);
+        }
+
+        /// Zoom with Ctrl+scroll around the pointer.
+        fn setup_pointer(&self) {
+            let obj = self.obj();
 
             let motion = gtk::EventControllerMotion::new();
             motion.connect_enter(clone!(
@@ -207,56 +269,7 @@ mod imp {
             ));
             obj.add_controller(scroll);
         }
-    }
 
-    impl WidgetImpl for ZoomBin {
-        fn measure(&self, orientation: gtk::Orientation, for_size: i32) -> (i32, i32, i32, i32) {
-            if let Some(child) = self.obj().child() {
-                return child.measure(orientation, for_size);
-            }
-
-            (0, 0, -1, -1)
-        }
-
-        fn size_allocate(&self, width: i32, height: i32, baseline: i32) {
-            let Some(child) = self.obj().child() else {
-                return;
-            };
-
-            let scale = self.scale.get();
-            let allocate = |(x, y): (f64, f64)| {
-                let (half_width, half_height) = (width as f32 / 2.0, height as f32 / 2.0);
-                let transform = gsk::Transform::new()
-                    .translate(&graphene::Point::new(
-                        half_width + x as f32,
-                        half_height + y as f32,
-                    ))
-                    .scale(scale as f32, scale as f32)
-                    .translate(&graphene::Point::new(-half_width, -half_height));
-                child.allocate(width, height, baseline, Some(transform));
-            };
-
-            let offset = self.offset.get();
-            allocate(offset);
-
-            // Keep the child on screen when the bin's size changes, e.g. when
-            // the phone is turned.
-            let clamped = clamp_offset(
-                scale,
-                offset,
-                (f64::from(child.width()), f64::from(child.height())),
-                (f64::from(width), f64::from(height)),
-            );
-            if clamped != offset {
-                self.offset.set(clamped);
-                allocate(clamped);
-            }
-        }
-    }
-
-    impl BinImpl for ZoomBin {}
-
-    impl ZoomBin {
         /// Whether the child is an image that can be zoomed.
         fn has_picture(&self) -> bool {
             self.obj()

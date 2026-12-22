@@ -45,6 +45,38 @@ jobs:
       - name: Test build-aux scripts
         run: python3 -m unittest discover -s build-aux/tests -v
 
+  # The crate's unit tests and clippy in the GNOME SDK
+  # (docs/flatpak.md#rust-tests); the Flatpak build compiles only the
+  # release binary.
+  rust-tests:
+    name: Rust tests
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: nexumia-de/phosh-toolkit/.github/actions/apt-install@a74da6925d529501d48faa96d03c0a419f0b905f # v0.14.0
+        with:
+          packages: flatpak flatpak-builder elfutils
+
+      - name: Set up Flatpak
+        run: |
+          # Ubuntu 24.04 restricts unprivileged user namespaces, which
+          # bubblewrap needs for the build sandbox.
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+          flatpak remote-add --user --if-not-exists flathub \
+            https://dl.flathub.org/repo/flathub.flatpakrepo
+
+      - name: Cache flatpak-builder state
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: .flatpak-builder
+          key: rust-tests-${{ hashFiles('build-aux/de.nexumia.Nuntius.json', 'build-aux/run-rust-tests.sh') }}
+          restore-keys: rust-tests-
+
+      - name: Run the Rust tests and clippy
+        run: build-aux/run-rust-tests.sh --disable-rofiles-fuse
+
   flatpak:
     permissions:
       contents: write

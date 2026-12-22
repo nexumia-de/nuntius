@@ -51,6 +51,16 @@ Fractal's Flathub manifest does[^flathub-fractal]:
   libshumate's licence is `../COPYING` (a plain `COPYING` failed the
   build, locally and in CI run 44031343579, 2026-11-17); autotools
   (protobuf-c) builds in the source tree.
+- The app module sets `CARGO_PROFILE_RELEASE_DEBUG=line-tables-only`.
+  Upstream's release profile (thin LTO, `codegen-units = 1`,
+  `debug = true`) let rustc grow to 13.6 GB on the last crate (see
+  Status), close to the 16 GB of GitHub's runners: the stable builds were
+  regularly killed with "Child process killed by signal 15" while
+  `Compiling fractal` (runs 47702864301 and 48028319516, PRs #35 and
+  #37; never the nightly build, which uses the debug profile), #43.
+  Line tables keep file and line numbers in backtraces and in the Debug
+  extension but drop variable and type information, which is most of
+  the debug info rustc keeps in memory. `Cargo.toml` stays upstream's.
 - Every git source has `x-checker-data` (phosh-toolkit's update check).
   After the checker bumps grass, regenerate the cargo sources.
 
@@ -95,6 +105,49 @@ The toolkit's nightly build passes `-Dbuild_label=…`; meson rejects
 unknown options, so `meson.options` defines `build_label` (unused,
 Fractal's development profile already shows the commit).
 
+## Rust tests
+
+The Flatpak build compiles only the release binary, so the crate's unit
+tests (`src/unifiedpush/`, upstream's tests) ran only in local builds
+(#46). The job *Rust tests* in `.github/workflows/flatpak.yml` runs
+`build-aux/run-rust-tests.sh`, which works locally too:
+
+- It writes `build-aux/.rust-tests.json` (ignored by git), the manifest
+  with the app module's build replaced by
+  `build-aux/rust-tests-in-sandbox.sh`, and runs `flatpak-builder
+  --build-only` on it into `_rust-tests/`. The other modules (grass for
+  the stylesheet) come from the cache in `.flatpak-builder`.
+- In the sandbox the script runs `meson setup`, compiles only the two
+  GResource bundles the tests load (`src/utils/tests.rs`) and then
+  `cargo test --offline --locked` with meson's `CARGO_HOME` and
+  `CARGO_TARGET_DIR`, the vendored crates and the debug profile.
+- `#[gtk::test]` needs a display: the script starts `gtk4-broadwayd`
+  from the SDK (`GDK_BACKEND=broadway`) and runs the tests in
+  `dbus-run-session`, like upstream's GitLab job runs them in a headless
+  mutter. Upstream's meson target `cargo-test` needs `cargo-nextest`,
+  which the SDK does not have; plain `cargo test` runs the same tests.
+- After the tests the script runs `cargo clippy --offline --locked
+  --all-targets -- -D warnings` (#55) with the SDK's clippy from the
+  `rust-stable` extension: the lints of `[lints.clippy]` in `Cargo.toml`
+  (upstream's, pedantic) fail the job. Upstream's meson target
+  `cargo-clippy` runs plain `cargo clippy` without `-D warnings`.
+- The whole crate is linted, upstream's files too: on 2026-12-17 they
+  had no warning (clippy 0.1.97), only fork files did, and those were
+  fixed. The fork's `clippy.toml` (new file) adds `UnifiedPush` to the
+  words `doc_markdown` accepts without backticks. If an upstream merge
+  brings warnings, fix them in fork files only; for upstream files
+  narrow the lint in `clippy.toml` or the job instead of editing them.
+
+To check clippy without the SDK (when `dl.flathub.org` is blocked), run
+it on the host with a recent stable Rust: write `src/config.rs` from
+`src/config.rs.in` (ignored by git) and point `PKG_CONFIG` at a script
+that answers `--modversion` with a high version and everything else with
+exit 0; `cargo clippy` only type-checks, so the missing GTK 4.20 and
+libadwaita 1.8 libraries do not matter.
+
+The job is not required by the ruleset; reviewers wait for it like for
+*Cargo sources* and *Build scripts* (`AGENTS.md`).
+
 # Releases
 
 Nuntius has its own version line
@@ -118,7 +171,10 @@ phosh-toolkit's workflow[^toolkit-releases]:
   `v<version>`; the tag run publishes the stable app. Both run with the
   secret `PUBLISH_TOKEN`, which also serves as the release token.
 - No screenshots are declared: a shot needs recorded data, which a
-  Matrix client does not have without a login.
+  Matrix client does not have without a login. The metainfo template
+  has no `<screenshots>` either, so software centres never show
+  upstream's Fractal screenshots (#44); `[[screenshots.shot]]` entries in
+  `release.toml` add Nuntius ones once a recorded-data mode exists.
 
 # First stable release
 

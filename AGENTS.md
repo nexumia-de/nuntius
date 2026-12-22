@@ -23,8 +23,8 @@ for contributions are in `CONTRIBUTING.md` and recorded in
   request ([fork workflow](docs/fork-workflow.md#merging)).
 - Merging follows the shared rule (`core.md`, "After the task"): another
   agent reviews a pull request and merges it once the required checks
-  are green, and *Cargo sources* and *Build scripts* too (not required
-  by the ruleset); release pull requests (`Release v…`) stay with the
+  are green, and *Cargo sources*, *Build scripts* and *Rust tests* too
+  (not required by the ruleset); release pull requests (`Release v…`) stay with the
   owner.
   Fork exceptions: `Merge upstream main` pull requests are merged with a
   **merge commit**, never squashed, and `main` is never deleted (no

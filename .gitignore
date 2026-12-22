@@ -19,3 +19,7 @@ target/
 # Dynamically-generated files
 src/config.rs
 hooks/checks-bin
+
+# build-aux/run-rust-tests.sh
+build-aux/.rust-tests.json
+_rust-tests/
