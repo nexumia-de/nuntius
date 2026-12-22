@@ -88,7 +88,7 @@ mod imp {
             let crypto_identity_state = security.crypto_identity_state();
 
             if crypto_identity_state == CryptoIdentityState::LastManStanding {
-                self.warning_description.set_label(&gettext("This is your last connected session. Make sure that you can still access your recovery key or passphrase, or to backup your encryption keys before logging out."));
+                self.warning_description.set_label(&gettext("This is your last connected session. Make sure that you can still access your recovery key or passphrase, or to backup your encryption keys before signing out."));
                 self.warning_box.set_visible(true);
                 return;
             }

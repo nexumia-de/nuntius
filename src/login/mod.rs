@@ -383,7 +383,7 @@ mod imp {
             };
 
             if self.discover_login_api(client).await.is_err() {
-                toast!(self.obj(), gettext("Could not set up login"));
+                toast!(self.obj(), gettext("Could not set up sign-in"));
             }
         }
 
@@ -540,7 +540,7 @@ mod imp {
         /// Log in with the given Matrix native flow.
         async fn log_in_with_matrix(&self, data: LoginMatrixData) {
             let Some(client) = self.client().await else {
-                toast!(self.obj(), gettext("Could not set up login"));
+                toast!(self.obj(), gettext("Could not set up sign-in"));
                 return;
             };
 
@@ -551,7 +551,7 @@ mod imp {
                 }
                 LoginMatrixData::Sso => {
                     if self.init_matrix_sso_login(client).await.is_err() {
-                        toast!(self.obj(), gettext("Could not set up login"));
+                        toast!(self.obj(), gettext("Could not set up sign-in"));
                     }
                 }
             }
@@ -641,7 +641,7 @@ mod imp {
         /// Finish the OAuth 2.0 login process.
         async fn finish_oauth_login(&self, query_string: QueryString) -> Result<(), ()> {
             let Some(client) = self.client().await else {
-                toast!(self.obj(), gettext("Could not set up login"));
+                toast!(self.obj(), gettext("Could not set up sign-in"));
                 return Err(());
             };
 
@@ -666,7 +666,7 @@ mod imp {
         /// Finish the Matrix SSO login process.
         async fn finish_matrix_sso_login(&self, query_string: QueryString) -> Result<(), ()> {
             let Some(client) = self.client().await else {
-                toast!(self.obj(), gettext("Could not set up login"));
+                toast!(self.obj(), gettext("Could not set up sign-in"));
                 return Err(());
             };
 

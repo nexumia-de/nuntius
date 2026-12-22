@@ -127,7 +127,7 @@ impl AcceptRequestPage {
 
         if verification.is_self_verification() {
             imp.title
-                .set_label(&gettext("Login Request From Another Session"));
+                .set_label(&gettext("Sign-In Request From Another Session"));
             imp.instructions
                 .set_label(&gettext("Verify the new session from the current session."));
         } else {

@@ -137,13 +137,20 @@ tests (`src/unifiedpush/`, upstream's tests) ran only in local builds
   words `doc_markdown` accepts without backticks. If an upstream merge
   brings warnings, fix them in fork files only; for upstream files
   narrow the lint in `clippy.toml` or the job instead of editing them.
+- Clippy 1.100 (the SDK's rust-stable in the CI run of 2026-12-17) added
+  `assert_is_empty`; it flags upstream's test in
+  `src/login/local_server.rs`, so the job allows that lint with
+  `-A clippy::assert_is_empty` (#51) for the whole crate; the fork's
+  tests use `assert_eq!` anyway. Clippy older than 1.100 rejects the
+  flag as an unknown lint.
 
 To check clippy without the SDK (when `dl.flathub.org` is blocked), run
 it on the host with a recent stable Rust: write `src/config.rs` from
 `src/config.rs.in` (ignored by git) and point `PKG_CONFIG` at a script
 that answers `--modversion` with a high version and everything else with
 exit 0; `cargo clippy` only type-checks, so the missing GTK 4.20 and
-libadwaita 1.8 libraries do not matter.
+libadwaita 1.8 libraries do not matter. Pass the job's flags:
+`cargo clippy --all-targets -- -D warnings -A clippy::assert_is_empty`.
 
 The job is not required by the ruleset; reviewers wait for it like for
 *Cargo sources* and *Build scripts* (`AGENTS.md`).
