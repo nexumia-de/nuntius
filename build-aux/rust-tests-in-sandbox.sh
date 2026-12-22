@@ -23,4 +23,7 @@ trap 'kill "$broadwayd"' EXIT
 
 dbus-run-session -- cargo test --offline --locked
 
-cargo clippy --offline --locked --all-targets -- -D warnings
+# assert_is_empty (new in clippy 1.100) flags upstream's test in
+# src/login/local_server.rs; upstream files stay untouched (docs/flatpak.md).
+cargo clippy --offline --locked --all-targets -- -D warnings \
+    -A clippy::assert_is_empty

@@ -208,11 +208,11 @@ mod tests {
                 "org.unifiedpush.Distributor.kde",
             ])
         );
-        assert!(
-            distributor_names(names(&["org.freedesktop.DBus", "org.unifiedpush.Connector"]))
-                .is_empty()
+        assert_eq!(
+            distributor_names(names(&["org.freedesktop.DBus", "org.unifiedpush.Connector"])),
+            Vec::<String>::new()
         );
-        assert!(distributor_names(names(&[])).is_empty());
+        assert_eq!(distributor_names(names(&[])), Vec::<String>::new());
     }
 
     #[test]
