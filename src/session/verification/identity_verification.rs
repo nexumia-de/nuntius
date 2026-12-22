@@ -393,7 +393,7 @@ mod imp {
 
             if user.is_own_user() {
                 // TODO: give this request a name based on the device
-                "Login Request".to_string()
+                "Sign-In Request".to_string()
             } else {
                 user.display_name()
             }

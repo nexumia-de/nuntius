@@ -137,6 +137,10 @@ tests (`src/unifiedpush/`, upstream's tests) ran only in local builds
   words `doc_markdown` accepts without backticks. If an upstream merge
   brings warnings, fix them in fork files only; for upstream files
   narrow the lint in `clippy.toml` or the job instead of editing them.
+- Clippy 1.100 (the SDK's rust-stable in the CI run of 2026-12-17) added
+  `assert_is_empty`; it flags upstream's test in
+  `src/login/local_server.rs`, so the job allows that lint with
+  `-A clippy::assert_is_empty` (#51); the fork's tests use `assert_eq!`.
 
 To check clippy without the SDK (when `dl.flathub.org` is blocked), run
 it on the host with a recent stable Rust: write `src/config.rs` from

@@ -139,7 +139,7 @@ impl NoSupportedMethodsPage {
                 gettext("None of the methods offered by the other client are supported by Nuntius.")
             } else {
                 gettext(
-                    "A login request was received, but none of the methods offered by the other client are supported by Nuntius.",
+                    "A sign-in request was received, but none of the methods offered by the other client are supported by Nuntius.",
                 )
             }
         } else {

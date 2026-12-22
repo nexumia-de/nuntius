@@ -93,14 +93,14 @@ mod imp {
                 gettext_f(
                     // Translators: Do NOT translate the content between '{' and
                     // '}', this is a variable name.
-                    "Log in to {domain_name}",
+                    "Sign in to {domain_name}",
                     &[(
                         "domain_name",
                         &format!("<span segment=\"word\">{domain_name}</span>"),
                     )],
                 )
             } else {
-                gettext("Log in")
+                gettext("Sign in")
             };
             self.title.set_markup(&title);
 

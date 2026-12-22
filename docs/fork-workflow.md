@@ -94,6 +94,11 @@ Every line changed in an upstream file can conflict in a later merge.
   translations fall back to English until the fork has its own.
   Attribution to Fractal stays ("© The Fractal Team", the About text and
   link); log lines and resource paths keep "Fractal".
+- Visible strings say "Sign In / Sign Out" instead of "Log In / Log
+  Out" (#49, toolkit rule): changed in upstream's msgids the same way,
+  also in descriptions, toasts and the "Sign-In Request From Another
+  Session" verification title; log lines, comments and code names keep
+  "login"/"logout".
 
 Changed upstream files so far: `meson.build` (app id; the fork's version
 from its release list), `data/meson.build` (the fork's releases replace
@@ -102,7 +107,7 @@ metainfo template (no upstream `<screenshots>`, #44), `src/application.rs` (name
 hooks in `constructed` and `dbus_register`, action `report-problem`),
 `src/main.rs` (also `mod unifiedpush` and `mod feedback`),
 `src/session_view/sidebar/mod.blp` (menu items "Report a Problem…" and "About Nuntius"), `meson.options` (option
-`build_label` at the end, for phosh-toolkit's nightly build), `src/login/local_server.rs`, `src/session_view/room_details/` (`mod.rs`, `mod.blp`, `general_page.rs`, `invite_subpage/mod.rs`), `src/session_view/room_history/mod.rs`, `src/session_view/room_history/mod.blp` (header centering, #39), `src/components/user_page.rs`, `src/components/media/` (`mod.rs`, `content_viewer.rs`, `content_viewer.blp`) and `src/session_view/media_viewer.rs` ([phone UI](phone-ui.md)), `src/window.blp`, `src/error_page.blp`, `src/login/greeter.blp`, `src/login/session_setup_view.blp`, `src/identity_verification_view/no_supported_methods_page.rs` and `src/secret/linux.rs` (the visible name, #25), `src/account_settings/notifications_page.blp` and `notifications_page.rs` (the Push row, #45, [push notifications](push-notifications.md#choosing-the-distributor)), `README.md` (a Nuntius
+`build_label` at the end, for phosh-toolkit's nightly build), `src/login/local_server.rs`, `src/session_view/room_details/` (`mod.rs`, `mod.blp`, `general_page.rs`, `invite_subpage/mod.rs`), `src/session_view/room_history/mod.rs`, `src/session_view/room_history/mod.blp` (header centering, #39), `src/components/user_page.rs`, `src/components/media/` (`mod.rs`, `content_viewer.rs`, `content_viewer.blp`) and `src/session_view/media_viewer.rs` ([phone UI](phone-ui.md)), `src/window.blp`, `src/error_page.blp`, `src/login/greeter.blp`, `src/login/session_setup_view.blp`, `src/identity_verification_view/no_supported_methods_page.rs` and `src/secret/linux.rs` (the visible name, #25), `src/account_settings/notifications_page.blp` and `notifications_page.rs` (the Push row, #45, [push notifications](push-notifications.md#choosing-the-distributor)), `src/login/method_page.blp`, `method_page.rs`, `mod.blp` and `mod.rs`, `src/account_settings/general_page/` (`mod.blp`, `log_out_subpage.blp`, `log_out_subpage.rs`), `src/account_settings/user_session/user_session_subpage.blp`, `src/components/crypto/identity_setup_view.blp`, `src/identity_verification_view/accept_request_page.rs`, `src/session/notifications/mod.rs` and `src/session/verification/identity_verification.rs` ("Sign In / Sign Out", #49; `src/window.blp`, `src/login/greeter.blp`, `no_supported_methods_page.rs` and the metainfo template too), `README.md` (a Nuntius
 section on top), `REUSE.toml` (upstream's entry for its `AGENTS.md`,
 which it took from GoToSocial under AGPL-3.0-or-later, removed together
 with `LICENSES/AGPL-3.0-or-later.txt`; the fork's files get their own

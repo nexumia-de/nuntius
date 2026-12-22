@@ -424,7 +424,7 @@ impl Notifications {
             .as_deref()
             .unwrap_or_else(|| other_device_id.as_str());
 
-        let title = gettext("Login Request From Another Session");
+        let title = gettext("Sign-In Request From Another Session");
         let body = gettext_f(
             // Translators: Do NOT translate the content between '{' and '}',
             // this is a variable name.
