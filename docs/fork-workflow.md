@@ -98,7 +98,7 @@ Every line changed in an upstream file can conflict in a later merge.
   Out" (#49, toolkit rule): changed in upstream's msgids the same way,
   also in descriptions, toasts and the "Sign-In Request From Another
   Session" verification title; log lines, comments and code names keep
-  "login"/"logout".
+  "login"/"logout". Their translations fall back to English too (#58).
 
 Changed upstream files so far: `meson.build` (app id; the fork's version
 from its release list), `data/meson.build` (the fork's releases replace

@@ -1,7 +1,7 @@
 # Directory Update Log
 
 ## 2026-12-22
-* **Update**: [Fork workflow](fork-workflow.md) (#49, review of #51): "Sign In / Sign Out" also in the sign-in page heading ("Sign in to …"), the Sign Out page's descriptions, the "Could not set up sign-in" toast, the "Sign-In Request From Another Session" verification title, the crypto setup question and the metainfo description; the touched upstream files are listed.
+* **Update**: [Fork workflow](fork-workflow.md) (#49, review of #51): "Sign In / Sign Out" also in the sign-in page heading ("Sign in to …"), the Sign Out page's descriptions, the "Could not set up sign-in" toast, the "Sign-In Request From Another Session" verification title, the crypto setup question and the metainfo description; the touched upstream files are listed. The changed msgids show in English in every language until #58 (no edits in upstream's `po/`, which changes too often for the daily merges).
 * **Fix**: [Flatpak build and releases](flatpak.md#rust-tests) (#51): *Rust tests* was red on `phosh` since clippy 1.100's new `assert_is_empty`; the fork's test in `src/unifiedpush/distributor.rs` uses `assert_eq!`, the job allows the lint for upstream's `src/login/local_server.rs`.
 
 ## 2026-12-17
