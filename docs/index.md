@@ -17,7 +17,7 @@ apps is in `../phosh-toolkit/docs/index.md`.
 * [Push notifications](push-notifications.md) - The goal of the fork: notifications through UnifiedPush and ntfy while the app is closed.
 * [Development environment](dev-environment.md) - How to build (Flatpak only), blocked hosts.
 * [Flatpak build and releases](flatpak.md) - Offline build with vendored crates, keeping them in step with upstream, stable/nightly/rolling channels, releases from changelog fragments and the first stable release.
-* [Owner checks](owner-checks.md) - What only the owner can do or confirm: checks on the phone, secrets, the first stable release.
+* [Owner checks](owner-checks.md) - What only the owner can do or confirm: checks on the phone, secrets, repository settings.
 * [Phone UI changes](phone-ui.md) - Changes to upstream's UI for touch phones on Phosh: Enter in the composer, room details as a dialog, zooming images.
 * [Report a problem](feedback.md) - Report a Problem… in the main menu: GitHub issues with the user's own token or through the filled-in issue form, code in `src/feedback/`.
 * [Bundled dependencies](dependencies.md) - Modules, vendored crates and generator tools with versions and licences.
@@ -31,4 +31,5 @@ apps is in `../phosh-toolkit/docs/index.md`.
 
 ## Log
 
-* [Update log](log.md)
+* Update log: one file per entry in [log.d/](log.d/), entries until
+  2026-12-22 in [log.md](log.md)

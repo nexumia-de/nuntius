@@ -63,8 +63,9 @@ Facts that decide it:
 - Releases use the toolkit's workflow like the other apps:
   `release.toml` points `metainfo` at the release list,
   `changelog.d/<slug>.<feature|improvement|fix>.md` per pull request,
-  a weekly release pull request, a tag when the owner merges it
-  (`.github/workflows/release.yml`).
+  a weekly release pull request, a tag when it is merged
+  (`.github/workflows/release.yml`; the firm merges it, until 2026-12-22
+  the owner did).
 - The daily pull request `main` -> `phosh` gets the label
   `no-changelog` from the sync workflow; its head is the mirror and
   cannot carry a fragment. When a merge brings in an upstream

@@ -48,9 +48,11 @@ release, the next fork pull request adds a fragment naming it
 
 ## Merging
 
-Agents merge reviewed pull requests once the required checks are green
-(phosh-toolkit `agents/core.md`); the author never merges their own. The
-owner keeps the release pull requests (`Release v…`).
+The firm (GitHub account `identical7`) reviews pull requests and merges
+them once the required checks are green, release pull requests
+(`Release v…`) included (phosh-toolkit `agents/core.md`,
+[decision](https://github.com/nexumia-de/phosh-toolkit/blob/main/docs/decisions/agents-merge.md));
+the run that wrote a pull request never merges it.
 
 | Pull request | Merge | Branch |
 |---|---|---|
