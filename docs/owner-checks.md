@@ -1,7 +1,7 @@
 ---
 type: Playbook
 title: Owner checks
-description: What only the owner can do or confirm for Nuntius - checks on the phone, secrets, and the first stable release; nothing here was run by an agent.
+description: What only the owner can do or confirm for Nuntius - checks on the phone, secrets and repository settings; nothing here was run by an agent.
 tags: [checklist, owner, device, release]
 generated: { by: claude-code/2.1.330, at: 2026-11-22T00:00:00Z }
 ---
@@ -49,10 +49,10 @@ flatpak run --env=RUST_LOG=fractal=debug,warn de.nexumia.Nuntius
 
 From #16; how releases work: [Flatpak build and releases](flatpak.md#releases).
 
-- [ ] After merging the pull request that added this file: *Actions →
-      Release → Run workflow*, review and merge "Release v0.2.0", then
-      follow steps 3 and 4 of
-      [the first stable release](flatpak.md#first-stable-release).
+The firm merges the release pull requests
+([fork workflow](fork-workflow.md#merging)); the first stable release,
+v0.2.0, is out. Its last step, removing the rolling release, is #60.
+
 - [ ] Branch protection: see [below](#branch-protection).
 
 ## On-screen keyboard

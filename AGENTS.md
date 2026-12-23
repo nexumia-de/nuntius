@@ -21,11 +21,10 @@ for contributions are in `CONTRIBUTING.md` and recorded in
 - `phosh` is the default branch: upstream plus the fork's files and
   changes. Work happens on branches from `phosh` and comes in by pull
   request ([fork workflow](docs/fork-workflow.md#merging)).
-- Merging follows the shared rule (`core.md`, "After the task"): another
-  agent reviews a pull request and merges it once the required checks
-  are green, and *Cargo sources*, *Build scripts* and *Rust tests* too
-  (not required by the ruleset); release pull requests (`Release v…`) stay with the
-  owner.
+- Merging follows the shared rule (`core.md`, "After the task"): the firm
+  reviews and merges, release pull requests (`Release v…`) included, once
+  the required checks are green, and *Cargo sources*, *Build scripts* and
+  *Rust tests* too (not required by the ruleset).
   Fork exceptions: `Merge upstream main` pull requests are merged with a
   **merge commit**, never squashed, and `main` is never deleted (no
   `--delete-branch` on them). Everything else is squashed.
