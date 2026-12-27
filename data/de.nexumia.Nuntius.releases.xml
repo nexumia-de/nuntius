@@ -8,6 +8,13 @@
 -->
 <component>
   <releases>
+    <release version="0.5.2" date="2026-12-27">
+      <description>
+        <ul>
+          <li>Sign-in and sign-out texts now say "Sign In" and "Sign Out" instead of "Log In" and "Log Out".</li>
+        </ul>
+      </description>
+    </release>
     <release version="0.5.1" date="2026-12-17">
       <description>
         <ul>
