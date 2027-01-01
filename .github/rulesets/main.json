@@ -44,6 +44,18 @@
           {
             "context": "release / Changelog",
             "integration_id": 15368
+          },
+          {
+            "context": "Cargo sources",
+            "integration_id": 15368
+          },
+          {
+            "context": "Build scripts",
+            "integration_id": 15368
+          },
+          {
+            "context": "Rust tests",
+            "integration_id": 15368
           }
         ]
       }

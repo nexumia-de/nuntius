@@ -29,15 +29,10 @@ and tag `v<version>`.
 
 ## Distribution
 
-Channels and the first stable release: [Flatpak build and
-releases](flatpak.md). Until then, every push to `phosh` replaces the bundles of the GitHub release
-`rolling` (tag moved to the pushed commit) and, with the secret
-`PUBLISH_TOKEN`, notifies `nexumia-de/phosh-apps`. phosh-apps lists
-Nuntius as `nexumia-de/nuntius rolling` in `apps.txt` and publishes it
-as `de.nexumia.Nuntius` in the nexumia Flatpak repository; the release
-must exist before that line is added, or phosh-apps' publish run fails.
-Stable tag releases and the nightly `.Devel` app come from
-phosh-toolkit's reusable workflow (#3).
+Channels and releases: [Flatpak build and
+releases](flatpak.md#ci-and-channels). phosh-apps publishes the newest
+tag release as `de.nexumia.Nuntius` and the `nightly` pre-release as
+`.Devel`.
 
 ## Hosts (cloud environment, 2026-11-04)
 

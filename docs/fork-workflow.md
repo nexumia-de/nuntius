@@ -63,8 +63,9 @@ Squashing an upstream merge would rewrite upstream's commits and make
 the next merge conflict on the same changes.
 
 `.github/rulesets/main.json` protects `phosh`: no deletion, no force
-push, a pull request, and the checks `flatpak / Flatpak OK` and
-`release / Changelog`, with no bypass actors, so even the owner's
+push, a pull request, and the checks `flatpak / Flatpak OK`,
+`release / Changelog`, `Cargo sources`, `Build scripts` and
+`Rust tests`, with no bypass actors, so even the owner's
 account merges through a pull request. Unlike the other apps' rulesets
 it does not require the branch to be up to date
 (`strict_required_status_checks_policy: false`): the sync pull
@@ -75,8 +76,7 @@ catches what two pull requests break together. Agents cannot read or change
 repository settings: the owner imports the file once
 ([owner checks](owner-checks.md#branch-protection)). Renaming the
 calling job `flatpak` or `release` renames a required check; change the
-file in the same pull request. *Cargo sources* and *Build scripts* are
-not required, so check them on a pull request before merging. The
+file in the same pull request, and likewise for a renamed test job. The
 ruleset allows only merge commits and squash: *Rebase and merge* would
 rewrite upstream's commits like a squash does.
 

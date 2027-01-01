@@ -1,7 +1,7 @@
 ---
 type: Playbook
 title: Flatpak build and releases
-description: How Nuntius builds offline with vendored crates on phosh-toolkit's Flatpak workflow, keeps the crates in step with upstream, and publishes stable, nightly and rolling releases for phosh-apps.
+description: How Nuntius builds offline with vendored crates on phosh-toolkit's Flatpak workflow, keeps the crates in step with upstream, and publishes stable and nightly releases for phosh-apps.
 tags: [flatpak, build, ci, release, cargo]
 generated: { by: claude-code/2.1.317, at: 2026-11-16T23:00:00Z }
 sources:
@@ -99,18 +99,25 @@ nexumia-de/phosh-toolkit#51 (merged 2026-11-17).
 |---|---|---|
 | Stable | `de.nexumia.Nuntius` | tag `v<version>`; the first `<release>` of the installed metainfo must have that version |
 | Nightly | `de.nexumia.Nuntius.Devel` (meson `-Dprofile=development`, debug cargo build) | every push to `phosh` |
-| Rolling (until the first stable release) | `de.nexumia.Nuntius` | every push to `phosh`, release `rolling` |
 
 The toolkit's nightly build passes `-Dbuild_label=…`; meson rejects
 unknown options, so `meson.options` defines `build_label` (unused,
 Fractal's development profile already shows the commit).
+
+The reusable workflows are pinned to the commit of a phosh-toolkit tag
+(`@<sha> # v0.28.0`); Dependabot (`.github/dependabot.yml`) proposes the
+next one. The test jobs run `scripts/check.sh`, which runs them locally
+too: `scripts/check.sh build-scripts`, `cargo-sources` or `rust-tests`;
+without an argument all three (the Rust tests only with
+`flatpak-builder` installed, and it says so when it skips them).
 
 ## Rust tests
 
 The Flatpak build compiles only the release binary, so the crate's unit
 tests (`src/unifiedpush/`, upstream's tests) ran only in local builds
 (#46). The job *Rust tests* in `.github/workflows/flatpak.yml` runs
-`build-aux/run-rust-tests.sh`, which works locally too:
+`scripts/check.sh rust-tests`, which calls
+`build-aux/run-rust-tests.sh`:
 
 - It writes `build-aux/.rust-tests.json` (ignored by git), the manifest
   with the app module's build replaced by
@@ -152,8 +159,7 @@ exit 0; `cargo clippy` only type-checks, so the missing GTK 4.20 and
 libadwaita 1.8 libraries do not matter. Pass the job's flags:
 `cargo clippy --all-targets -- -D warnings -A clippy::assert_is_empty`.
 
-The job is not required by the ruleset; reviewers wait for it like for
-*Cargo sources* and *Build scripts* (`AGENTS.md`).
+The ruleset requires this job, *Cargo sources* and *Build scripts*.
 
 # Releases
 
@@ -185,15 +191,11 @@ phosh-toolkit's workflow[^toolkit-releases]:
 
 # First stable release
 
-1. Run *Release* by hand (it uses the secret `PUBLISH_TOKEN`); it opens
-   "Release v0.2.0" from the fragments in `changelog.d/`.
-2. Merge it when its checks are green. *Tag release* creates `v0.2.0`,
-   the tag run attaches the bundles, source bundles and the Flathub
-   manifest to the release.
-3. In phosh-apps' `apps.txt` replace `nexumia-de/nuntius rolling` with
-   `nexumia-de/nuntius`.
-4. Remove the jobs `rolling` and `notify` from `flatpak.yml` and delete
-   the release and tag `rolling`.
+v0.2.0 was the first. Until then every push to `phosh` also replaced the
+bundles of a release `rolling` (jobs `rolling` and `notify` of
+`flatpak.yml`). phosh-apps lists `nexumia-de/nuntius` since, so the jobs
+are gone (#60); the release and tag `rolling` are deleted by hand
+([owner checks](owner-checks.md#releases)).
 
 # Status (2026-11-16)
 
