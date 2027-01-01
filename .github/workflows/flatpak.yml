@@ -51,7 +51,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
-      - uses: nexumia-de/phosh-toolkit/.github/actions/apt-install@a74da6925d529501d48faa96d03c0a419f0b905f # v0.14.0
+      - uses: nexumia-de/phosh-toolkit/.github/actions/apt-install@01bda6125dcda2f923bcce79d87865821278eff1 # v0.28.0
         with:
           packages: flatpak flatpak-builder elfutils
 
