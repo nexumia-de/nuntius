@@ -137,6 +137,7 @@ path = [
     "data/de.nexumia.Nuntius.releases.xml",
     "docs/**",
     "release.toml",
+    "scripts/check.sh",
 ]
 SPDX-FileCopyrightText = "Nuntius Contributors"
 SPDX-License-Identifier = "GPL-3.0-or-later"

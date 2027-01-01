@@ -1,0 +1,13 @@
+# Weekly pull requests for new versions of the GitHub Actions and of
+# phosh-toolkit's reusable workflows used here (phosh-toolkit
+# docs/dependency-updates.md). The crates follow upstream's Cargo.lock
+# and are not updated here.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      actions:
+        patterns: ['*']

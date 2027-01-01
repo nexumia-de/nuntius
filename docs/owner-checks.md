@@ -51,8 +51,10 @@ From #16; how releases work: [Flatpak build and releases](flatpak.md#releases).
 
 The firm merges the release pull requests
 ([fork workflow](fork-workflow.md#merging)); the first stable release,
-v0.2.0, is out. Its last step, removing the rolling release, is #60.
+v0.2.0, is out.
 
+- [ ] Delete the old release `rolling` (*Releases → Nuntius (rolling) →
+      delete*) and its tag (*Tags → rolling → Delete tag*).
 - [ ] Branch protection: see [below](#branch-protection).
 
 ## On-screen keyboard
@@ -84,3 +86,7 @@ From #24; [fork workflow](fork-workflow.md#merging).
       `.github/rulesets/main.json`: *Settings → Rules → Rulesets → New
       ruleset → Import a ruleset*, choose the file (download it first),
       and delete any older hand-made ruleset for `phosh`.
+- [ ] After the pull request that added the checks *Cargo sources*,
+      *Build scripts* and *Rust tests* to `main.json` is merged: import
+      the file again the same way and delete the old `protect phosh`
+      ruleset.
